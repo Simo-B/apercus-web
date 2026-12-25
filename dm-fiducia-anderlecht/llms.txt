@@ -1,0 +1,14 @@
+# DM Fiducia
+
+> DM Fiducia à Anderlecht vous accompagne pour vos documents comptables et fiscaux. Création d’entreprise, contrôle fiscal : faites appel à DM Fiducia !
+
+## Informations principales
+- Activité : expert-comptable
+- Type Schema.org : AccountingService
+- Ville : Anderlecht
+- Site officiel : https://www.dmfiducia.be/
+
+## Contact
+- Adresse : 12, Allée de la Recherche, 1070 Anderlecht
+- Téléphone : +32 476 310 701
+- Email : contact@dmfiducia.be

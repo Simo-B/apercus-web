@@ -1,0 +1,14 @@
+# Menuiserie Fayt-Rousseaux SPRL
+
+> Menuiserie Fayt-Rousseaux s’adapte à vos demandes & à votre budget pour réaliser tous vos projets; portes, châssis, escaliers, parquets,... Contactez-nous!
+
+## Informations principales
+- Activité : menuiserie
+- Type Schema.org : HomeAndConstructionBusiness
+- Ville : Philippeville
+- Site officiel : https://www.menuiserierousseaux.be/
+
+## Contact
+- Adresse : Ancienne Gare 20, 5600 Jamagne (Philippeville)
+- Téléphone : +32 71 66 77 45
+- Email : info@fayt-rousseaux.be

@@ -1,0 +1,14 @@
+# Dema Company SRL
+
+> L'entreprise de construction générale Dema Company SRL bâtit vos immeubles et maisons à Waterloo, Bruxelles et toute la Belgique. Demandez votre devis !
+
+## Informations principales
+- Activité : construction
+- Type Schema.org : HomeAndConstructionBusiness
+- Ville : Waterloo
+- Site officiel : https://www.dema-company.be/
+
+## Contact
+- Adresse : Avenue Reine Astrid 209, 1410 Waterloo
+- Téléphone : +32 493 99 89 35
+- Email : info@dema-company.be

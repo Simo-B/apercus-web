@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fiduciaire Arbo SA | Comptabilité, fiscalité &amp; secrétariat social à Wiltz</title>
+  <meta name="description" content="Fiduciaire Arbo SA à Wiltz (Luxembourg) : cabinet indépendant fondé en 1989. Comptabilité, conseil fiscal, secrétariat social et fiscalité transfrontalière Belgique–Luxembourg.">
+  <meta property="og:title" content="Fiduciaire Arbo SA — Comptabilité &amp; fiscalité à Wiltz">
+  <meta property="og:description" content="Cabinet fiduciaire indépendant fondé en 1989 au Luxembourg. Comptabilité, conseil en fiscalité, secrétariat social et constitution de sociétés.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "Fiduciaire Arbo SA",
+    "description": "Cabinet indépendant à taille humaine fondé en 1989 actif dans la comptabilité, le conseil en fiscalité et le secrétariat social pour sociétés, indépendants et particuliers luxembourgeois et frontaliers.",
+    "url": "https://www.arbo.lu/",
+    "email": "info@arbo.lu",
+    "telephone": "+352 95 97 86",
+    "foundingDate": "1989-07",
+    "vatID": "LU14208238",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "21, rue du Fossé",
+      "postalCode": "L-9522",
+      "addressLocality": "Wiltz",
+      "addressCountry": "LU"
+    },
+    "areaServed": "Luxembourg"
+  }
+  </script>
+  <style>
+    :root {
+      --ivory: #F7F5F0;
+      --surface: #FFFFFF;
+      --spruce: #14312B;
+      --spruce-deep: #0D211D;
+      --brass: #B8935A;
+      --brass-dark: #8C6A36;
+      --ink: #1B2321;
+      --muted: #4D5955;
+      --rule: #DFD8CB;
+      --font-serif: "Cormorant Garamond", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--ivory); color: var(--ink); }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.65;
+      background: var(--ivory);
+      color: var(--ink);
+      overflow-x: clip;
+    }
+    img, svg { display: block; max-inline-size: 100%; }
+    a { color: var(--spruce); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    :where(a:any-link, button, input, textarea):focus-visible {
+      outline: 3px solid var(--brass);
+      outline-offset: 3px;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+    .skip-link:focus-visible {
+      position: fixed;
+      inset-block-start: 1rem;
+      inset-inline-start: 1rem;
+      z-index: 100;
+      background: var(--spruce);
+      color: #FFFFFF;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .container {
+      inline-size: min(100% - 2.5rem, var(--max));
+      margin-inline: auto;
+    }
+
+    .topbar {
+      background: var(--spruce-deep);
+      color: #E7E1D5;
+      font-size: 0.84rem;
+    }
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem 1.5rem;
+      padding-block: 0.55rem;
+    }
+    .topbar a { color: #F2E9D8; text-decoration: none; }
+    .topbar a:hover { text-decoration: underline; }
+
+    .site-header {
+      background: var(--surface);
+      border-block-end: 1px solid var(--rule);
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 30;
+    }
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding-block: 0.9rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.85rem;
+      text-decoration: none;
+      color: var(--spruce);
+      min-block-size: 44px;
+    }
+    .brand img {
+      inline-size: auto;
+      block-size: 46px;
+      object-fit: contain;
+    }
+    .nav-list {
+      display: flex;
+      flex-wrap: wrap;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 0.25rem 1.5rem;
+      align-items: center;
+    }
+    .nav-list a:not(.btn) {
+      color: var(--ink);
+    }
+    .nav-list a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .nav-list a:not(.btn):hover { color: var(--brass-dark); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-block-size: 48px;
+      padding: 0.75rem 1.5rem;
+      border-radius: 2px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: 1px solid transparent;
+      transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+    }
+    .btn-primary {
+      background: var(--spruce);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover { background: var(--spruce-deep); }
+    .btn-outline {
+      background: transparent;
+      color: var(--spruce);
+      border-color: var(--spruce);
+    }
+    .btn-outline:hover { background: var(--spruce); color: #FFFFFF; }
+    .btn-brass {
+      background: var(--brass);
+      color: #14221E;
+    }
+    .btn-brass:hover { background: #C8A46C; }
+
+    .hero {
+      padding-block: clamp(2.75rem, 6vw, 5.25rem) clamp(2.5rem, 5vw, 4.5rem);
+      border-block-end: 1px solid var(--rule);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--brass-dark);
+      margin-block-end: 1rem;
+    }
+    .eyebrow::before {
+      content: "";
+      inline-size: 28px;
+      block-size: 1px;
+      background: var(--brass);
+    }
+    h1, h2, h3 {
+      font-family: var(--font-serif);
+      line-height: 1.1;
+      margin-block: 0;
+      color: var(--spruce-deep);
+      font-weight: 600;
+    }
+    h1 {
+      font-size: clamp(2.35rem, 1.5rem + 3vw, 4.1rem);
+      letter-spacing: -0.01em;
+    }
+    h2 { font-size: clamp(1.9rem, 1.4rem + 1.8vw, 2.9rem); }
+    h3 { font-size: clamp(1.35rem, 1.15rem + 0.6vw, 1.65rem); }
+
+    .hero-lead {
+      font-size: 1.06rem;
+      color: var(--muted);
+      margin-block: 1.25rem 2rem;
+      max-inline-size: 56ch;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem 2.25rem;
+      margin-block-start: 2rem;
+      padding-block-start: 1.5rem;
+      border-block-start: 1px solid var(--rule);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .hero-meta strong {
+      display: block;
+      color: var(--spruce-deep);
+      font-size: 0.96rem;
+    }
+    .hero-media {
+      margin: 0;
+      position: relative;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      padding: 0.6rem;
+    }
+    .hero-media img {
+      inline-size: 100%;
+      block-size: auto;
+      aspect-ratio: 1440 / 505;
+      object-fit: cover;
+      object-position: right center;
+    }
+    .hero-media figcaption {
+      padding: 0.75rem 0.5rem 0.25rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .section {
+      padding-block: clamp(3rem, 6vw, 5.25rem);
+    }
+    .section-surface {
+      background: var(--surface);
+      border-block: 1px solid var(--rule);
+    }
+    .section-dark {
+      background: var(--spruce);
+      color: #F4EFE6;
+    }
+    .section-dark h2, .section-dark h3 { color: #FFFFFF; }
+    .section-dark .eyebrow { color: #DFBE82; }
+    .section-dark .eyebrow::before { background: #DFBE82; }
+    .section-dark p { color: #D9E2DE; }
+
+    .section-head {
+      max-inline-size: 62ch;
+      margin-block-end: clamp(2rem, 4vw, 3rem);
+    }
+    .section-head p {
+      color: var(--muted);
+      margin-block: 0.9rem 0;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .service-card {
+      background: var(--ivory);
+      border: 1px solid var(--rule);
+      border-block-start: 3px solid var(--spruce);
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .service-index {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--brass-dark);
+    }
+    .service-card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .service-card ul {
+      margin: 0.25rem 0 0;
+      padding-inline-start: 1.15rem;
+      color: var(--ink);
+      font-size: 0.9rem;
+    }
+    .service-card li + li { margin-block-start: 0.35rem; }
+
+    .split-cabinet {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: center;
+    }
+    .cabinet-photo {
+      margin: 0;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      padding: 0.5rem;
+    }
+    .cabinet-photo img {
+      inline-size: 100%;
+      block-size: auto;
+      aspect-ratio: 623 / 260;
+      object-fit: cover;
+    }
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.5rem;
+    }
+    .value-item {
+      border-block-start: 1px solid rgba(223, 190, 130, 0.45);
+      padding-block-start: 1.25rem;
+    }
+    .value-item h3 { margin-block-end: 0.5rem; }
+    .value-item p { margin: 0; font-size: 0.94rem; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: clamp(2rem, 4vw, 3.5rem);
+      align-items: start;
+    }
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      padding: clamp(1.5rem, 3vw, 2.25rem);
+    }
+    .info-list {
+      display: grid;
+      gap: 1.1rem;
+      margin: 1.25rem 0 0;
+    }
+    .info-list dt {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--brass-dark);
+      font-weight: 700;
+    }
+    .info-list dd { margin: 0.2rem 0 0; font-size: 1rem; color: var(--ink); }
+
+    .site-footer {
+      background: var(--spruce-deep);
+      color: #D7D1C6;
+      padding-block: 2.5rem;
+      font-size: 0.88rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem 2rem;
+    }
+    .site-footer a { color: #EFE7D8; }
+
+    @media (max-width: 860px) {
+      .hero-grid, .split-cabinet, .contact-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>21, rue du Fossé, L-9522 Wiltz · Fondée en juillet 1989</span>
+      <span><a href="tel:+352959786">+352 95 97 86</a> · <a href="mailto:info@arbo.lu">info@arbo.lu</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#contenu" aria-label="Fiduciaire Arbo SA — Accueil">
+        <img src="https://static.wixstatic.com/media/34bf0d_57a787a03e14456babb711a9df502b59~mv2.png/v1/fill/w_304,h_100,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo-arbo-horiz.png" alt="Logo Fiduciaire Arbo SA" width="152" height="50">
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#cabinet">Le cabinet</a></li>
+          <li><a href="#valeurs">Valeurs</a></li>
+          <li><a href="#contact" class="btn btn-primary">Prendre contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Cabinet fiduciaire · Wiltz, Luxembourg</p>
+          <h1 id="contenu" tabindex="-1">Fiduciaire Arbo SA</h1>
+          <p class="hero-lead">
+            Cabinet indépendant à taille humaine fondé en 1989 : nous accompagnons les sociétés, les indépendants et les particuliers luxembourgeois et frontaliers en comptabilité, fiscalité et secrétariat social.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+352959786">Appeler le +352 95 97 86</a>
+            <a class="btn btn-outline" href="mailto:info@arbo.lu">Écrire au cabinet</a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>Depuis 1989</strong>Ancrage durable à Wiltz</div>
+            <div><strong>RCS B97573</strong>TVA LU14208238</div>
+            <div><strong>Transfrontalier</strong>Belgique–Luxembourg</div>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="https://static.wixstatic.com/media/34bf0d_b6467f56efaa4e26b2df77e733e68566~mv2.jpg/v1/fill/w_1440,h_505,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/34bf0d_b6467f56efaa4e26b2df77e733e68566~mv2.jpg" alt="Suivi comptable et analyse financière au sein de la Fiduciaire Arbo SA" width="1440" height="505" fetchpriority="high">
+          <figcaption>
+            <span>Comptabilité · Conseil en fiscalité · Secrétariat social</span>
+            <span>Wiltz · Grand-Duché de Luxembourg</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="services" class="section section-surface">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Expertises</p>
+          <h2>Un accompagnement structuré au cœur du droit luxembourgeois</h2>
+          <p>Du choix de la structure juridique jusqu'à la gestion sociale et fiscale des collaborateurs résidents et non-résidents.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-index">01</span>
+            <h3>Comptabilité &amp; bilans</h3>
+            <p>Tenue rigoureuse et suivi administratif des sociétés, indépendants et structures établies au Luxembourg.</p>
+            <ul>
+              <li>Tenue de comptabilité courante</li>
+              <li>Assistance à la constitution de société</li>
+              <li>Choix de la structure juridique et fiscale</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <span class="service-index">02</span>
+            <h3>Conseil en fiscalité</h3>
+            <p>Au carrefour des aspects juridiques et comptables, un conseil sécurisant adapté aux résidents et frontaliers.</p>
+            <ul>
+              <li>Impositions transfrontalières Belgique–Luxembourg</li>
+              <li>Demandes d'assimilation fiscale des non-résidents</li>
+              <li>Assistance lors de la vérification de la retenue à la source</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <span class="service-index">03</span>
+            <h3>Secrétariat social &amp; salaires</h3>
+            <p>Gestion des salaires et conseil en droit du travail national et en sécurité sociale.</p>
+            <ul>
+              <li>Gestion des salaires et formalités sociales</li>
+              <li>Détermination du statut de sécurité sociale</li>
+              <li>Avantages en nature et calculs de salary splits</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cabinet" class="section">
+      <div class="container split-cabinet">
+        <figure class="cabinet-photo">
+          <img src="https://static.wixstatic.com/media/34bf0d_dcf9660921b94f7b8ac64ffcc017a949~mv2.jpg/v1/fill/w_623,h_260,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Compta%2002.jpg" alt="Dossiers de comptabilité et conseil fiscal gérés par Fiduciaire Arbo SA" width="623" height="260" loading="lazy">
+        </figure>
+        <div>
+          <p class="eyebrow">Le cabinet</p>
+          <h2>Une équipe indépendante tournée vers le conseil sur mesure</h2>
+          <p>
+            Depuis juillet 1989, la Fiduciaire Arbo SA accompagne des sociétés, des indépendants et des particuliers dans l'environnement juridique, fiscal et social du Grand-Duché de Luxembourg, à proximité immédiate de la frontière belge.
+          </p>
+          <p>
+            Nos collaborateurs s'appuient sur un réseau de spécialistes luxembourgeois reconnus pour sécuriser vos décisions comptables, fiscales et sociales, y compris pour l'organisation des élections de délégation du personnel et la rémunération des équipes.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="valeurs" class="section section-dark">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Ligne de conduite</p>
+          <h2>Quatre principes au service de nos clients</h2>
+        </div>
+        <div class="values-grid">
+          <article class="value-item">
+            <h3>Disponibilité</h3>
+            <p>À l'écoute de chaque dirigeant et particulier, le cabinet propose des solutions adaptées à vos besoins concrets.</p>
+          </article>
+          <article class="value-item">
+            <h3>Qualité</h3>
+            <p>Des collaborateurs qualifiés accompagnés d'un réseau de spécialistes luxembourgeois reconnus.</p>
+          </article>
+          <article class="value-item">
+            <h3>Respect</h3>
+            <p>Une relation fondée sur la confiance mutuelle, la communication ouverte et la transparence.</p>
+          </article>
+          <article class="value-item">
+            <h3>Confidentialité</h3>
+            <p>Une discipline stricte appuyée sur la fiabilité de nos outils et la discrétion de l'équipe.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contact direct</p>
+          <h2>Échanger avec un conseiller à Wiltz</h2>
+          <p style="color: var(--muted);">
+            Vous souhaitez constituer une société au Luxembourg, déléguer votre secrétariat social ou clarifier une situation fiscale transfrontalière ? Contactez directement nos bureaux.
+          </p>
+          <div class="hero-actions" style="margin-block-start: 1.75rem;">
+            <a class="btn btn-primary" href="tel:+352959786">Appeler le +352 95 97 86</a>
+            <a class="btn btn-brass" href="mailto:info@arbo.lu">Envoyer un e-mail</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>Coordonnées du cabinet</h3>
+          <dl class="info-list">
+            <div>
+              <dt>Adresse</dt>
+              <dd>21, rue du Fossé, L-9522 Wiltz, Luxembourg</dd>
+            </div>
+            <div>
+              <dt>Téléphone</dt>
+              <dd><a href="tel:+352959786">+352 95 97 86</a></dd>
+            </div>
+            <div>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:info@arbo.lu">info@arbo.lu</a></dd>
+            </div>
+            <div>
+              <dt>Mentions d'identification</dt>
+              <dd>RCS Luxembourg B97573 · TVA LU14208238 · Activités comptables (NACE 69200)</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© Fiduciaire Arbo SA — 21, rue du Fossé, L-9522 Wiltz</span>
+      <span>Fondée en juillet 1989 · RCS B97573 · TVA LU14208238</span>
+    </div>
+  </footer>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="fiduciaire-arbo-sa-wiltz" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=fiduciaire-arbo-sa-wiltz" data-cta-label="WhatsApp / Tél : +33 6 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Fiduciaire Arbo SA", "ctaLabel": "WhatsApp / Tél : +33 6 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=fiduciaire-arbo-sa-wiltz", "slug": "fiduciaire-arbo-sa-wiltz"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

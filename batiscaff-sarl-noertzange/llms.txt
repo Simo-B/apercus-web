@@ -1,0 +1,15 @@
+# Batiscaff Sàrl
+
+> Grand stock de matériel le plus couramment utilisé sur chantier : échafaudages à cadre ou modulaire, échelles, accessoires.
+
+## Informations principales
+- Activité : construction
+- Type Schema.org : HomeAndConstructionBusiness
+- Ville : Noertzange
+- Site officiel : https://www.batiscaff.lu/
+
+## Contact
+- Adresse : 13, route de Kayl, L-3385 Noertzange
+- Téléphone : (+352) 52 16 44
+- Email : info@batiscaff.lu
+- Horaires : Lun-Jeu 7h30-12h00 / 13h00-17h00; Ven 7h30-12h00 / 13h00-16h30

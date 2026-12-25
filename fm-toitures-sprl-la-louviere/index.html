@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FM Toitures SPRL | Toitures plates, zinguerie &amp; bardages à La Louvière</title>
+  <meta name="description" content="FM Toitures SPRL à La Louvière (Hainaut) : tuiles, ardoises, toitures plates, zinc à joint debout, zinguerie, charpentes, isolation et bardages. Patron présent sur chantier, devis gratuit.">
+  <meta property="og:title" content="FM Toitures SPRL — Couverture, plateformes &amp; zinguerie à La Louvière">
+  <meta property="og:description" content="Rénovations et réparations de toitures plates, tuiles, ardoises, zinguerie et bardages à La Louvière, dans le Hainaut et en Wallonie. Devis gratuit.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RoofingContractor",
+    "name": "FM Toitures SPRL",
+    "description": "Travaux de rénovations et réparations de toitures plates, tuiles, ardoises, zinguerie, zinc à joint debout, charpentes, isolation et bardages à La Louvière et en Wallonie.",
+    "url": "https://www.fmtoiturelalouviere.be/",
+    "email": "info@fmtoiture.be",
+    "telephone": "+32 64 84 19 49",
+    "vatID": "BE0877920868",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rue de la Paix 49",
+      "postalCode": "7100",
+      "addressLocality": "La Louvière",
+      "addressCountry": "BE"
+    },
+    "areaServed": "La Louvière, Hainaut, Wallonie"
+  }
+  </script>
+  <style>
+    :root {
+      --zinc-bg: #F2F4F7;
+      --surface: #FFFFFF;
+      --anthracite: #1A1F26;
+      --anthracite-soft: #252C36;
+      --tile: #B5421F;
+      --tile-dark: #923316;
+      --ink: #1C2127;
+      --muted: #4E5661;
+      --rule: #D7DCE3;
+      --font-display: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--zinc-bg); color: var(--ink); }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.62;
+      background: var(--zinc-bg);
+      color: var(--ink);
+      overflow-x: clip;
+    }
+    img, svg { display: block; max-inline-size: 100%; }
+    a { color: var(--tile-dark); text-underline-offset: 3px; }
+    :where(a:any-link, button):focus-visible { outline: 3px solid var(--tile); outline-offset: 3px; }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important; clip-path: inset(50%) !important; overflow: hidden !important;
+      width: 1px !important; height: 1px !important; margin: -1px !important; padding: 0 !important;
+      border: 0 !important; white-space: nowrap !important;
+    }
+    .skip-link:focus-visible {
+      position: fixed; inset-block-start: 1rem; inset-inline-start: 1rem; z-index: 100;
+      background: var(--tile); color: #FFFFFF; padding: 0.75rem 1.25rem; text-decoration: none; font-weight: 600;
+    }
+    .container { inline-size: min(100% - 2.5rem, var(--max)); margin-inline: auto; }
+
+    .site-header {
+      background: var(--surface);
+      border-block-end: 1px solid var(--rule);
+      position: sticky; inset-block-start: 0; z-index: 30;
+    }
+    .header-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 0.75rem 1.5rem; padding-block: 0.65rem;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 0.75rem;
+      text-decoration: none; color: var(--anthracite); min-block-size: 44px;
+    }
+    .brand img { inline-size: auto; block-size: 44px; object-fit: contain; }
+    .nav-list {
+      display: flex; flex-wrap: wrap; align-items: center;
+      list-style: none; margin: 0; padding: 0; gap: 0.25rem 1.4rem;
+    }
+    .nav-list a {
+      display: inline-flex; align-items: center; min-block-size: 44px;
+      text-decoration: none; color: var(--anthracite); font-size: 0.93rem; font-weight: 500;
+    }
+    .nav-list a:hover { color: var(--tile); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+      min-block-size: 48px; padding: 0.75rem 1.45rem; border-radius: 3px;
+      font-weight: 600; font-size: 0.94rem; text-decoration: none;
+      border: 1px solid transparent; transition: background-color 180ms ease;
+    }
+    .btn-tile { background: var(--tile); color: #FFFFFF; }
+    .btn-tile:hover { background: var(--tile-dark); }
+    .btn-ghost-light { background: transparent; color: #FFFFFF; border-color: rgba(255, 255, 255, 0.38); }
+    .btn-ghost-light:hover { background: rgba(255, 255, 255, 0.12); }
+
+    .hero {
+      background: var(--anthracite);
+      color: #F4F6F9;
+      padding-block: clamp(2.5rem, 5.5vw, 4.5rem);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: clamp(2rem, 5vw, 3.25rem);
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.76rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+      color: #F6BBA7; background: rgba(181, 66, 31, 0.24); border: 1px solid rgba(181, 66, 31, 0.55);
+      padding: 0.35rem 0.75rem; border-radius: 2px; margin-block-end: 1.1rem;
+    }
+    h1, h2, h3 { font-family: var(--font-display); margin: 0; line-height: 1.12; }
+    h1 { font-size: clamp(2.25rem, 1.45rem + 2.6vw, 3.7rem); color: #FFFFFF; font-weight: 700; }
+    h2 { font-size: clamp(1.75rem, 1.35rem + 1.4vw, 2.45rem); color: var(--anthracite); font-weight: 700; }
+    h3 { font-size: 1.18rem; color: var(--anthracite); font-weight: 600; }
+    .hero-lead {
+      color: #D1D7DF; font-size: 1.05rem; margin: 1.15rem 0 1.85rem; max-inline-size: 54ch;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+    .hero-figure {
+      margin: 0; border-radius: 4px; overflow: clip;
+      border: 1px solid rgba(255, 255, 255, 0.16); background: var(--anthracite-soft);
+    }
+    .hero-figure img {
+      inline-size: 100%; block-size: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: 65% center;
+    }
+
+    .section { padding-block: clamp(3rem, 6vw, 4.75rem); }
+    .section-white { background: var(--surface); border-block: 1px solid var(--rule); }
+    .kicker {
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.13em;
+      text-transform: uppercase; color: var(--tile-dark); margin: 0 0 0.55rem;
+    }
+    .section-intro { max-inline-size: 62ch; color: var(--muted); margin: 0.65rem 0 0; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+      gap: 1.15rem;
+      margin-block-start: 2.1rem;
+    }
+    .service-card {
+      background: var(--zinc-bg);
+      border: 1px solid var(--rule);
+      border-inline-start: 3px solid var(--tile);
+      padding: 1.5rem;
+    }
+    .service-card p { margin: 0.5rem 0 0; color: var(--muted); font-size: 0.94rem; }
+
+    .approach-band {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+    .approach-item {
+      background: var(--surface); border: 1px solid var(--rule); padding: 1.5rem;
+    }
+    .approach-item strong {
+      display: block; font-family: var(--font-display); font-size: 1.08rem;
+      color: var(--anthracite); margin-block-end: 0.35rem;
+    }
+    .approach-item p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: clamp(2rem, 5vw, 3.5rem);
+      align-items: start;
+    }
+    .info-box {
+      background: var(--anthracite); color: #F1F4F8; padding: 2rem; border-radius: 4px;
+    }
+    .info-box h3 { color: #FFFFFF; font-size: 1.32rem; margin-block-end: 1.2rem; }
+    .info-box dl { margin: 0; display: grid; gap: 0.95rem; }
+    .info-box dt {
+      font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.12em;
+      color: #F6BBA7; font-weight: 700;
+    }
+    .info-box dd { margin: 0.15rem 0 0; font-size: 0.98rem; }
+    .info-box a { color: #FFFFFF; }
+
+    .site-footer {
+      background: #12161B; color: #BCC5D0; padding-block: 1.9rem; font-size: 0.86rem;
+    }
+    .footer-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem 2rem;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .contact-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#contenu" aria-label="FM Toitures SPRL — Accueil">
+        <img src="https://static.wixstatic.com/media/71ec36_f0da0af2630249c9ac43f0a838694357~mv2.jpg/v1/fill/w_301,h_183,al_c,q_80,enc_avif,quality_auto/FM-Toitures.jpg" alt="Logo FM Toiture" width="72" height="44">
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#engagement">Sur chantier</a></li>
+          <li><a href="#contact" class="btn btn-tile">Devis gratuit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">La Louvière · Hainaut &amp; Wallonie</span>
+          <h1 id="contenu" tabindex="-1">FM Toitures SPRL</h1>
+          <p class="hero-lead">
+            Rénovations et réparations de toitures plates, tuiles, ardoises, zinguerie et bardages. Rosario Faraci, présent sur chantier, vous conseille pour un devis détaillé et gratuit.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-tile" href="tel:+3264841949">Appeler le +32 64 84 19 49</a>
+            <a class="btn btn-ghost-light" href="mailto:info@fmtoiture.be">Demander un devis gratuit</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://static.wixstatic.com/media/71ec36_3e83286f642e42529dfde30294ab0beb~mv2.jpg/v1/fill/w_1440,h_463,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/71ec36_3e83286f642e42529dfde30294ab0beb~mv2.jpg" alt="Toiture en tuiles terre cuite avec fenêtre de toit posée sous ciel bleu" width="1440" height="463" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <section id="services" class="section section-white">
+      <div class="container">
+        <p class="kicker">6 domaines d’intervention</p>
+        <h2>Couverture, étanchéité et façade dans les règles de l’art</h2>
+        <p class="section-intro">Travaux réalisés dans le respect des normes en vigueur à La Louvière, dans tout le Hainaut et en Wallonie.</p>
+        <div class="services-grid">
+          <article class="service-card">
+            <h3>Tuiles &amp; ardoises</h3>
+            <p>Couverture neuve, rénovation et réparation en tuiles ou ardoises naturelles et artificielles.</p>
+          </article>
+          <article class="service-card">
+            <h3>Toitures plates &amp; plateformes</h3>
+            <p>Rénovation, réparation et étanchéité complète de vos toitures plates et plateformes.</p>
+          </article>
+          <article class="service-card">
+            <h3>Zinc &amp; zinguerie</h3>
+            <p>Travaux de zinguerie et systèmes en zinc à joint debout pour une finition durable.</p>
+          </article>
+          <article class="service-card">
+            <h3>Charpentes &amp; combles</h3>
+            <p>Charpentes, pose de fenêtres de toit, aménagement de combles et de greniers.</p>
+          </article>
+          <article class="service-card">
+            <h3>Isolation</h3>
+            <p>Solutions d’isolation de toiture pour renforcer le confort et la protection du bâtiment.</p>
+          </article>
+          <article class="service-card">
+            <h3>Bardages de façades</h3>
+            <p>Application de différents types de bardages pour la protection durable de vos murs et façades.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="engagement" class="section">
+      <div class="container">
+        <p class="kicker">Méthode de travail</p>
+        <h2>Un suivi direct sur toute la Wallonie</h2>
+        <div class="approach-band" style="margin-block-start: 2rem;">
+          <div class="approach-item">
+            <strong>Patron présent sur chantier</strong>
+            <p>Rosario Faraci vous conseille et veille au bon déroulement des travaux du diagnostic aux finitions.</p>
+          </div>
+          <div class="approach-item">
+            <strong>Devis détaillé &amp; gratuit</strong>
+            <p>Estimation claire, sans engagement, avec des tarifs compétitifs adaptés à votre toiture.</p>
+          </div>
+          <div class="approach-item">
+            <strong>Intervention rapide</strong>
+            <p>Déplacement sur La Louvière, la région du Centre, le Hainaut et l’ensemble de la Wallonie.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-white">
+      <div class="container contact-grid">
+        <div>
+          <p class="kicker">Parler de votre toiture</p>
+          <h2>Demandez votre devis détaillé</h2>
+          <p style="color: var(--muted);">
+            Un projet de plateforme, de zinguerie, d’isolation ou de bardage ? Contactez directement FM Toitures SPRL par téléphone ou par e-mail pour échanger sur votre chantier.
+          </p>
+          <div class="hero-actions" style="margin-block-start: 1.65rem;">
+            <a class="btn btn-tile" href="tel:+32496513421">GSM : +32 496 51 34 21</a>
+            <a class="btn" style="border-color: var(--anthracite); color: var(--anthracite);" href="mailto:info@fmtoiture.be">info@fmtoiture.be</a>
+          </div>
+        </div>
+        <aside class="info-box" aria-label="Coordonnées FM Toitures SPRL">
+          <h3>Coordonnées</h3>
+          <dl>
+            <div>
+              <dt>Adresse</dt>
+              <dd>Rue de la Paix 49, 7100 La Louvière</dd>
+            </div>
+            <div>
+              <dt>Téléphone fixe</dt>
+              <dd><a href="tel:+3264841949">+32 64 84 19 49</a></dd>
+            </div>
+            <div>
+              <dt>Mobile</dt>
+              <dd><a href="tel:+32496513421">+32 496 51 34 21</a></dd>
+            </div>
+            <div>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:info@fmtoiture.be">info@fmtoiture.be</a></dd>
+            </div>
+            <div>
+              <dt>TVA</dt>
+              <dd>BE0877920868</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© FM Toitures SPRL — Rue de la Paix 49, 7100 La Louvière</span>
+      <span>TVA BE0877920868 · Hainaut &amp; Wallonie</span>
+    </div>
+  </footer>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="fm-toitures-sprl-la-louviere" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=fm-toitures-sprl-la-louviere" data-cta-label="WhatsApp / Tél : +33 6 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "FM Toitures SPRL", "ctaLabel": "WhatsApp / Tél : +33 6 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=fm-toitures-sprl-la-louviere", "slug": "fm-toitures-sprl-la-louviere"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

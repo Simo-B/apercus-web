@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DM Fiducia | Expert-comptable &amp; fiscalité à Anderlecht (Bruxelles)</title>
+  <meta name="description" content="DM Fiducia à Anderlecht (Bruxelles) : plus de 20 ans d'expérience en comptabilité, déclarations TVA et fiscales, création d'entreprise, contrôles fiscaux et gestion dématérialisée.">
+  <meta property="og:title" content="DM Fiducia — Expert-comptable à Anderlecht (Bruxelles)">
+  <meta property="og:description" content="Accompagnement comptable et fiscal des indépendants, sociétés et particuliers à Bruxelles. Gestion via plateforme numérique.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "DM Fiducia",
+    "description": "Cabinet d'expertise comptable à Anderlecht (Bruxelles) avec plus de vingt ans d'expérience en comptabilité, TVA, fiscalité, création d'entreprise et accompagnement lors de contrôles fiscaux.",
+    "url": "https://www.dmfiducia.be/",
+    "email": "contact@dmfiducia.be",
+    "telephone": "+32 476 310 701",
+    "vatID": "BE0878034595",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12, Allée de la Recherche",
+      "postalCode": "1070",
+      "addressLocality": "Anderlecht",
+      "addressCountry": "BE"
+    },
+    "areaServed": "Anderlecht, Bruxelles"
+  }
+  </script>
+  <style>
+    :root {
+      --stone: #F5F2EC;
+      --paper: #FFFFFF;
+      --charcoal: #1E242B;
+      --sage: #1F5C4D;
+      --sage-dark: #164439;
+      --lime-accent: #A3D179;
+      --muted: #4C555E;
+      --rule: #DDD6C9;
+      --font-serif: "Playfair Display", Georgia, serif;
+      --font-sans: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1160px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--stone); color: var(--charcoal); }
+    body {
+      margin: 0; font-family: var(--font-sans); font-size: 1.05rem; line-height: 1.62;
+      background: var(--stone); color: var(--charcoal); overflow-x: clip;
+    }
+    img, svg { display: block; max-inline-size: 100%; }
+    a { color: var(--sage); text-underline-offset: 3px; }
+    :where(a:any-link, button):focus-visible { outline: 3px solid var(--sage); outline-offset: 3px; }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important; clip-path: inset(50%) !important; overflow: hidden !important;
+      width: 1px !important; height: 1px !important; margin: -1px !important; padding: 0 !important;
+      border: 0 !important; white-space: nowrap !important;
+    }
+    .skip-link:focus-visible {
+      position: fixed; inset-block-start: 1rem; inset-inline-start: 1rem; z-index: 100;
+      background: var(--sage); color: #FFFFFF; padding: 0.75rem 1.25rem; text-decoration: none; font-weight: 700;
+    }
+    .container { inline-size: min(100% - 2.5rem, var(--max)); margin-inline: auto; }
+
+    .site-header {
+      background: var(--charcoal);
+      border-block-end: 2px solid var(--sage);
+      position: sticky; inset-block-start: 0; z-index: 30;
+    }
+    .header-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 1rem; padding-block: 0.8rem;
+    }
+    .brand { display: inline-flex; align-items: center; min-block-size: 44px; text-decoration: none; }
+    .brand img { inline-size: auto; block-size: 38px; object-fit: contain; }
+    .nav-list {
+      display: flex; flex-wrap: wrap; align-items: center;
+      list-style: none; margin: 0; padding: 0; gap: 0.25rem 1.5rem;
+    }
+    .nav-list a {
+      display: inline-flex; align-items: center; min-block-size: 44px;
+      text-decoration: none; color: #E8ECEF; font-weight: 600; font-size: 0.96rem;
+    }
+    .nav-list a:hover { color: var(--lime-accent); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-block-size: 48px; padding: 0.75rem 1.5rem; border-radius: 3px;
+      font-weight: 700; font-size: 0.96rem; text-decoration: none;
+      border: 1px solid transparent; transition: background-color 180ms ease;
+    }
+    .btn-sage { background: var(--sage); color: #FFFFFF; }
+    .btn-sage:hover { background: var(--sage-dark); }
+    .btn-outline { background: transparent; color: var(--charcoal); border-color: var(--charcoal); }
+    .btn-outline:hover { background: var(--charcoal); color: #FFFFFF; }
+
+    .hero {
+      padding-block: clamp(2.75rem, 6vw, 4.75rem);
+      border-block-end: 1px solid var(--rule);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: clamp(2rem, 5vw, 3.75rem);
+      align-items: center;
+    }
+    .kicker {
+      font-size: 0.8rem; font-weight: 700; letter-spacing: 0.13em;
+      text-transform: uppercase; color: var(--sage); margin-block: 0 0.85rem;
+    }
+    h1, h2, h3 { font-family: var(--font-serif); line-height: 1.14; margin-block: 0; font-weight: 600; color: var(--charcoal); }
+    h1 { font-size: clamp(2.25rem, 1.5rem + 2.5vw, 3.7rem); }
+    h2 { font-size: clamp(1.8rem, 1.35rem + 1.5vw, 2.5rem); }
+    h3 { font-size: 1.32rem; }
+    .hero-lead { color: var(--muted); font-size: 1.1rem; margin-block: 1.15rem 1.85rem; max-inline-size: 54ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+    .hero-photo {
+      margin: 0; background: var(--paper); border: 1px solid var(--rule); padding: 0.5rem;
+    }
+    .hero-photo img {
+      inline-size: 100%; block-size: auto; aspect-ratio: 1105 / 452; object-fit: cover;
+    }
+    .hero-photo figcaption {
+      padding: 0.7rem 0.5rem 0.25rem; font-size: 0.88rem; color: var(--muted);
+    }
+
+    .section { padding-block: clamp(3rem, 6vw, 5rem); }
+    .section-paper { background: var(--paper); border-block: 1px solid var(--rule); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.35rem;
+      margin-block-start: 2rem;
+    }
+    .service-card {
+      background: var(--stone);
+      border: 1px solid var(--rule);
+      border-block-start: 3px solid var(--sage);
+      padding: 1.65rem;
+    }
+    .service-card p { margin: 0.55rem 0 0; color: var(--muted); font-size: 0.98rem; }
+
+    .digital-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: clamp(2rem, 5vw, 3.5rem);
+      align-items: center;
+    }
+    .side-photo { margin: 0; border: 1px solid var(--rule); background: var(--paper); padding: 0.45rem; }
+    .side-photo img { inline-size: 100%; block-size: auto; aspect-ratio: 594 / 452; object-fit: cover; }
+
+    .contact-panel {
+      background: var(--charcoal); color: #F2F4F7; padding: clamp(1.75rem, 3.5vw, 2.5rem);
+      border-radius: 4px;
+    }
+    .contact-panel h3 { color: #FFFFFF; margin-block-end: 1.1rem; }
+    .contact-panel dl { margin: 0; display: grid; gap: 0.9rem; }
+    .contact-panel dt { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--lime-accent); font-weight: 700; }
+    .contact-panel dd { margin: 0.15rem 0 0; font-size: 1.02rem; }
+    .contact-panel a { color: #FFFFFF; }
+
+    .site-footer {
+      background: #14191E; color: #B8C0C8; padding-block: 2rem; font-size: 0.9rem;
+    }
+    .footer-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem 2rem;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .digital-split { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#contenu" aria-label="DM Fiducia — Accueil">
+        <img src="https://static.wixstatic.com/media/71ec36_2bfee26831d940ef8eae193ea4f00a71~mv2.png/v1/fill/w_379,h_73,al_c,lg_1,q_85,enc_avif,quality_auto/logo.png" alt="Logo DM Fiducia" width="197" height="38">
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#approche">Plateforme numérique</a></li>
+          <li><a href="#contact" class="btn btn-sage">Prendre contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker">Expert-comptable · Anderlecht (Bruxelles)</p>
+          <h1 id="contenu" tabindex="-1">DM Fiducia</h1>
+          <p class="hero-lead">
+            Plus de vingt ans d'expérience auprès des indépendants, sociétés et particuliers à Anderlecht : comptabilité rigoureuse, fiscalité, création d'entreprise et accompagnement lors de contrôles fiscaux.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-sage" href="tel:+32476310701">+32 476 310 701</a>
+            <a class="btn btn-outline" href="mailto:contact@dmfiducia.be">contact@dmfiducia.be</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="https://static.wixstatic.com/media/71ec36_aade99c4cb1e417293af7e155fb1a303~mv2.jpeg/v1/fill/w_1105,h_452,al_c,q_85,enc_avif,quality_auto/71ec36_aade99c4cb1e417293af7e155fb1a303~mv2.jpeg" alt="Conseil comptable et fiscal DM Fiducia à Anderlecht" width="1105" height="452" fetchpriority="high">
+          <figcaption>12, Allée de la Recherche, 1070 Anderlecht · TVA BE0878034595</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="services" class="section section-paper">
+      <div class="container">
+        <p class="kicker">Accompagnement</p>
+        <h2>Comptabilité claire et conseil fiscal de proximité</h2>
+        <div class="services-grid">
+          <article class="service-card">
+            <h3>Comptabilité &amp; comptes annuels</h3>
+            <p>Préparation de vos documents comptables et analyse de vos comptes annuels pour une vision saine de votre activité.</p>
+          </article>
+          <article class="service-card">
+            <h3>Déclarations d'impôts &amp; TVA</h3>
+            <p>Établissement et optimisation de vos déclarations fiscales simples ou complexes et suivi des obligations TVA.</p>
+          </article>
+          <article class="service-card">
+            <h3>Création &amp; plan financier</h3>
+            <p>Accompagnement des créateurs d'entreprise et préparation d'un plan financier solide pour vos échanges bancaires.</p>
+          </article>
+          <article class="service-card">
+            <h3>Contrôles fiscaux</h3>
+            <p>Préparation de votre dossier comptable et fiscal et appui technique pour faciliter les échanges en cas de contrôle.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="approche" class="section">
+      <div class="container digital-split">
+        <div>
+          <p class="kicker">Organisation</p>
+          <h2>Gestion dématérialisée &amp; veille fiscale continue</h2>
+          <p style="color: var(--muted);">
+            Nous gérons vos documents comptables via une plateforme numérique afin de limiter vos déplacements et d'éviter les pertes de pièces justificatives.
+          </p>
+          <p style="color: var(--muted);">
+            En participant régulièrement à des formations et séminaires comptables et fiscaux, le cabinet maintient une veille constante pour vous apporter des conseils fiables et à jour.
+          </p>
+        </div>
+        <figure class="side-photo">
+          <img src="https://static.wixstatic.com/media/71ec36_6cddbc1e166b4f7fa7e39a645ce1d65a~mv2.jpeg/v1/fill/w_594,h_452,al_c,q_80,enc_avif,quality_auto/71ec36_6cddbc1e166b4f7fa7e39a645ce1d65a~mv2.jpeg" alt="Suivi des dossiers numériques chez DM Fiducia" width="594" height="452" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-paper">
+      <div class="container digital-split">
+        <div>
+          <p class="kicker">Rendez-vous</p>
+          <h2>Discuter de votre dossier à Anderlecht</h2>
+          <p style="color: var(--muted);">
+            Indépendant, dirigeant de société ou particulier à Bruxelles : appelez directement le cabinet ou envoyez-nous un e-mail pour convenir d'un échange.
+          </p>
+          <div class="hero-actions" style="margin-block-start: 1.5rem;">
+            <a class="btn btn-sage" href="tel:+32476310701">Appeler le +32 476 310 701</a>
+            <a class="btn btn-outline" href="mailto:contact@dmfiducia.be">Écrire un e-mail</a>
+          </div>
+        </div>
+        <aside class="contact-panel" aria-label="Coordonnées DM Fiducia">
+          <h3>Coordonnées</h3>
+          <dl>
+            <div>
+              <dt>Adresse</dt>
+              <dd>12, Allée de la Recherche, 1070 Anderlecht, Belgique</dd>
+            </div>
+            <div>
+              <dt>Téléphone</dt>
+              <dd><a href="tel:+32476310701">+32 476 310 701</a></dd>
+            </div>
+            <div>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:contact@dmfiducia.be">contact@dmfiducia.be</a></dd>
+            </div>
+            <div>
+              <dt>TVA</dt>
+              <dd>BE0878034595</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© DM Fiducia — 12, Allée de la Recherche, 1070 Anderlecht</span>
+      <span>TVA BE0878034595</span>
+    </div>
+  </footer>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="dm-fiducia-anderlecht" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=dm-fiducia-anderlecht" data-cta-label="WhatsApp / Tél : +33 6 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "DM Fiducia", "ctaLabel": "WhatsApp / Tél : +33 6 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=dm-fiducia-anderlecht", "slug": "dm-fiducia-anderlecht"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Luxembourg Electricité Foetz
+
+> L.E.F., experts en électricité, climatisation, domotique, alarmes et réseaux. Interventions rapides et solutions sur mesure pour tous les secteurs au Luxembourg .
+
+## Informations principales
+- Activité : électricité
+- Type Schema.org : Electrician
+- Ville : Dudelange
+- Site officiel : https://www.lef-electricite.lu/
+
+## Contact
+- Adresse : 70, route de Burange, L-3429 Dudelange
+- Téléphone : (+352) 27 62 01 27
+- Email : secretariat@lef.lu

@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fiduciaire Feyder &amp; Associés Sàrl | Expert-comptable à Junglinster</title>
+  <meta name="description" content="Fiduciaire Feyder & Associés Sàrl à Junglinster (Luxembourg) : expertise comptable, fiscalité, constitution de sociétés, salaires, ASBL et déclarations privées.">
+  <meta property="og:title" content="Fiduciaire Feyder &amp; Associés Sàrl — Junglinster">
+  <meta property="og:description" content="Partenaire comptable et fiscal à taille humaine pour PME, artisans, ASBL et particuliers dans la zone Um Lënsterbierg à Junglinster.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "Fiduciaire Feyder & Associés Sàrl",
+    "description": "Fiduciaire constituée en octobre 2017 à Junglinster (Luxembourg) accompagnant PME, artisans, ASBL et particuliers en expertise comptable, conseil fiscal, constitution de sociétés et gestion des salaires.",
+    "url": "https://www.fsf.lu/",
+    "email": "info@fsf.lu",
+    "telephone": "+352 24 55 88 35 1",
+    "foundingDate": "2017-10",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "11, Zone artisanale Um Lënsterbierg",
+      "postalCode": "L-6125",
+      "addressLocality": "Junglinster",
+      "addressCountry": "LU"
+    },
+    "areaServed": "Junglinster, Luxembourg"
+  }
+  </script>
+  <style>
+    :root {
+      --parchment: #FAF7F2;
+      --paper: #FFFFFF;
+      --anthracite: #1C1F22;
+      --burgundy: #6B2D38;
+      --burgundy-dark: #502029;
+      --olive: #4F6B2E;
+      --muted: #52575C;
+      --rule: #E3DBD0;
+      --font-serif: "Newsreader", Georgia, serif;
+      --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1140px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--parchment); color: var(--anthracite); }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.65;
+      background: var(--parchment);
+      color: var(--anthracite);
+      overflow-x: clip;
+    }
+    img, svg { display: block; max-inline-size: 100%; }
+    a { color: var(--burgundy); text-underline-offset: 3px; }
+    :where(a:any-link, button):focus-visible { outline: 3px solid var(--burgundy); outline-offset: 3px; }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important; clip-path: inset(50%) !important; overflow: hidden !important;
+      width: 1px !important; height: 1px !important; margin: -1px !important; padding: 0 !important;
+      border: 0 !important; white-space: nowrap !important;
+    }
+    .skip-link:focus-visible {
+      position: fixed; inset-block-start: 1rem; inset-inline-start: 1rem; z-index: 100;
+      background: var(--burgundy); color: #FFFFFF; padding: 0.75rem 1.25rem; text-decoration: none; font-weight: 600;
+    }
+    .container { inline-size: min(100% - 2.5rem, var(--max)); margin-inline: auto; }
+
+    .site-header {
+      background: var(--paper);
+      border-block-end: 1px solid var(--rule);
+      position: sticky; inset-block-start: 0; z-index: 30;
+    }
+    .header-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 1rem; padding-block: 0.9rem;
+    }
+    .brand { display: inline-flex; align-items: center; min-block-size: 44px; text-decoration: none; }
+    .brand img { inline-size: auto; block-size: 46px; object-fit: contain; }
+    .nav-list {
+      display: flex; flex-wrap: wrap; align-items: center;
+      list-style: none; margin: 0; padding: 0; gap: 0.25rem 1.6rem;
+    }
+    .nav-list a {
+      display: inline-flex; align-items: center; min-block-size: 44px;
+      text-decoration: none; color: var(--anthracite); font-weight: 500; font-size: 0.94rem;
+    }
+    .nav-list a:hover { color: var(--burgundy); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-block-size: 48px; padding: 0.75rem 1.5rem; border-radius: 3px;
+      font-weight: 600; font-size: 0.94rem; text-decoration: none;
+      border: 1px solid transparent; transition: background-color 180ms ease, color 180ms ease;
+    }
+    .btn-primary { background: var(--burgundy); color: #FFFFFF; }
+    .btn-primary:hover { background: var(--burgundy-dark); }
+    .btn-outline { background: transparent; color: var(--anthracite); border-color: var(--anthracite); }
+    .btn-outline:hover { background: var(--anthracite); color: #FFFFFF; }
+
+    .hero {
+      padding-block: clamp(3rem, 7vw, 5.5rem) clamp(2.75rem, 6vw, 4.75rem);
+      border-block-end: 1px solid var(--rule);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: end;
+    }
+    .eyebrow {
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--olive); margin-block: 0 1rem;
+    }
+    h1, h2, h3 { font-family: var(--font-serif); line-height: 1.12; margin-block: 0; color: var(--anthracite); font-weight: 600; }
+    h1 { font-size: clamp(2.25rem, 1.55rem + 2.5vw, 3.85rem); letter-spacing: -0.015em; }
+    h2 { font-size: clamp(1.85rem, 1.4rem + 1.5vw, 2.55rem); }
+    h3 { font-size: 1.45rem; }
+
+    .hero-lead {
+      font-size: 1.1rem; color: var(--muted);
+      margin-block: 1.35rem 2rem; max-inline-size: 56ch;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+    .hero-ledger {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-block-start: 3px solid var(--burgundy);
+      padding: 1.5rem 1.75rem;
+    }
+    .hero-ledger p { margin: 0 0 0.75rem; font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--burgundy); }
+    .hero-ledger ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.65rem; font-size: 0.94rem; }
+    .hero-ledger li { padding-block-end: 0.65rem; border-block-end: 1px solid var(--rule); }
+    .hero-ledger li:last-child { padding-block-end: 0; border-block-end: 0; }
+
+    .section { padding-block: clamp(3rem, 6vw, 5rem); }
+    .section-paper { background: var(--paper); border-block: 1px solid var(--rule); }
+    .dual-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2rem;
+    }
+    .track {
+      background: var(--parchment);
+      border: 1px solid var(--rule);
+      padding: clamp(1.75rem, 3vw, 2.5rem);
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .track-ent { border-block-start: 4px solid var(--burgundy); }
+    .track-priv { border-block-start: 4px solid var(--olive); }
+    .track-tag {
+      font-size: 0.76rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--muted);
+    }
+    .track ul {
+      margin: 0.25rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.65rem;
+    }
+    .track li {
+      padding-inline-start: 1.4rem;
+      position: relative;
+      font-size: 0.98rem;
+    }
+    .track li::before {
+      content: "—";
+      position: absolute;
+      inset-inline-start: 0;
+      color: var(--burgundy);
+      font-weight: 700;
+    }
+    .track-priv li::before { color: var(--olive); }
+
+    .location-band {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: center;
+    }
+    .contact-panel {
+      background: var(--anthracite);
+      color: #F4EFE7;
+      padding: clamp(1.75rem, 3.5vw, 2.75rem);
+      border-radius: 3px;
+    }
+    .contact-panel h3 { color: #FFFFFF; margin-block-end: 1.15rem; }
+    .contact-panel dl { margin: 0; display: grid; gap: 1rem; }
+    .contact-panel dt { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.12em; color: #CBB0B5; font-weight: 700; }
+    .contact-panel dd { margin: 0.15rem 0 0; font-size: 1rem; }
+    .contact-panel a { color: #FFFFFF; }
+
+    .site-footer {
+      border-block-start: 1px solid var(--rule);
+      padding-block: 2.2rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .footer-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem 2rem;
+    }
+
+    @media (max-width: 820px) {
+      .hero-grid, .dual-grid, .location-band { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#contenu" aria-label="Fiduciaire Feyder &amp; Associés Sàrl — Accueil">
+        <img src="https://static.wixstatic.com/media/bbf7ab_1c4c8325de8c447e8fdb6b2ed92ec922~mv2.png/v1/fill/w_388,h_113,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/bbf7ab_1c4c8325de8c447e8fdb6b2ed92ec922~mv2.png" alt="Logo Fiduciaire Feyder &amp; Associés Sàrl" width="158" height="46">
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#parcours">Entreprises &amp; Privés</a></li>
+          <li><a href="#cabinet">Le cabinet</a></li>
+          <li><a href="#contact" class="btn btn-primary">Nous contacter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Expert-comptable · Junglinster, Luxembourg</p>
+          <h1 id="contenu" tabindex="-1">Fiduciaire Feyder &amp; Associés Sàrl</h1>
+          <p class="hero-lead">
+            Constituée en octobre 2017 à taille humaine, notre fiduciaire accompagne les petites et moyennes entreprises, les artisans, les ASBL et les personnes privées dans la zone artisanale « Um Lënsterbierg ».
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+352245588351">Appeler le 24 55 88 35 - 1</a>
+            <a class="btn btn-outline" href="mailto:info@fsf.lu">Écrire à info@fsf.lu</a>
+          </div>
+        </div>
+        <aside class="hero-ledger" aria-label="Repères du cabinet">
+          <p>Repères du cabinet</p>
+          <ul>
+            <li><strong>Création :</strong> octobre 2017</li>
+            <li><strong>Adresse :</strong> 11, Zone artisanale Um Lënsterbierg, L-6125 Junglinster</li>
+            <li><strong>Accès :</strong> près des mâts d'RTL</li>
+            <li><strong>Clientèle :</strong> PME, artisans, ASBL et particuliers</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="parcours" class="section section-paper">
+      <div class="container">
+        <div style="max-inline-size: 60ch; margin-block-end: 2.5rem;">
+          <p class="eyebrow">Nos prestations</p>
+          <h2>Deux parcours clairs, un interlocuteur qualifié</h2>
+        </div>
+        <div class="dual-grid">
+          <article class="track track-ent">
+            <span class="track-tag">Professionnels &amp; Structures</span>
+            <h3>Entreprises, artisans &amp; ASBL</h3>
+            <p style="color: var(--muted); margin: 0;">Suivi comptable, fiscal et salarial complet tout au long de la vie de votre société ou association.</p>
+            <ul>
+              <li>Expertise comptable et conseils fiscaux</li>
+              <li>Constitution de sociétés</li>
+              <li>Comptabilité courante, TVA et bilans</li>
+              <li>Conseil fiscal</li>
+              <li>Gestion et calcul des salaires</li>
+              <li>Accompagnement des associations sans but lucratif (ASBL)</li>
+            </ul>
+          </article>
+          <article class="track track-priv">
+            <span class="track-tag">Particuliers</span>
+            <h3>Personnes privées</h3>
+            <p style="color: var(--muted); margin: 0;">Préparation rigoureuse de vos obligations fiscales annuelles au Grand-Duché de Luxembourg.</p>
+            <ul>
+              <li>Déclaration d'impôt</li>
+              <li>Décompte annuel</li>
+            </ul>
+            <p style="color: var(--muted); font-size: 0.94rem; margin-block-start: auto; padding-block-start: 1.5rem; border-block-start: 1px solid var(--rule);">
+              Notre équipe se tient à votre disposition pour analyser votre situation et vous renseigner par téléphone ou par e-mail.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cabinet" class="section">
+      <div class="container location-band">
+        <div>
+          <p class="eyebrow">Implantation</p>
+          <h2>Proche des artisans et dirigeants de l'Est luxembourgeois</h2>
+          <p style="color: var(--muted);">
+            Installés au 11, Zone artisanale « Um Lënsterbierg » à Junglinster (près des mâts d'RTL), nous privilégions la proximité, la clarté et un suivi direct pour les petites et moyennes entreprises, les artisans et les particuliers.
+          </p>
+          <p style="color: var(--muted);">
+            Vous créez une société, recherchez un suivi de paie fiable ou souhaitez confier votre déclaration d'impôt ? Prenez contact directement avec le bureau.
+          </p>
+        </div>
+        <aside id="contact" class="contact-panel" aria-label="Coordonnées de contact">
+          <h3>Contact direct</h3>
+          <dl>
+            <div>
+              <dt>Adresse</dt>
+              <dd>11, Zone artisanale Um Lënsterbierg<br>L-6125 Junglinster, Luxembourg</dd>
+            </div>
+            <div>
+              <dt>Téléphone</dt>
+              <dd><a href="tel:+352245588351">+352 24 55 88 35 - 1</a></dd>
+            </div>
+            <div>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:info@fsf.lu">info@fsf.lu</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© Fiduciaire Feyder &amp; Associés Sàrl — Junglinster, Luxembourg</span>
+      <span>11, Zone artisanale Um Lënsterbierg · <a href="mailto:info@fsf.lu">info@fsf.lu</a></span>
+    </div>
+  </footer>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="fiduciaire-feyder-associes-sarl-junglinster" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=fiduciaire-feyder-associes-sarl-junglinster" data-cta-label="WhatsApp / Tél : +33 6 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Fiduciaire Feyder \u0026 Associés Sàrl", "ctaLabel": "WhatsApp / Tél : +33 6 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=fiduciaire-feyder-associes-sarl-junglinster", "slug": "fiduciaire-feyder-associes-sarl-junglinster"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

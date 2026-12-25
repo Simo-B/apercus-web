@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fiduciaire Lux-Partners | Expertise comptable &amp; conseil fiscal à Strassen</title>
+  <meta name="description" content="Fiduciaire Lux-Partners à Strassen (Luxembourg) : comptabilité, fiscalité, assistance juridique et gestion administrative en 5 langues (FR, DE, EN, IT, LU).">
+  <meta property="og:title" content="Fiduciaire Lux-Partners — Strassen, Luxembourg">
+  <meta property="og:description" content="Accompagnement comptable, fiscal, juridique et administratif pour sociétés et particuliers à Strassen. Conseil en 5 langues.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "Fiduciaire Lux-Partners",
+    "legalName": "Fiduciaire Lux-Partners SARL",
+    "description": "Fiduciaire à Strassen au Luxembourg spécialisée en comptabilité, conseil fiscal, assistance juridique et gestion administrative en allemand, anglais, français, italien et luxembourgeois.",
+    "url": "https://www.fidulux-partners.lu/",
+    "email": "info@fidulux.lu",
+    "telephone": "+352 26 92 58 41",
+    "vatID": "LU33241286",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "163, rue du Kiem",
+      "postalCode": "L-8030",
+      "addressLocality": "Strassen",
+      "addressCountry": "LU"
+    },
+    "openingHours": "Mo-Fr 09:00-17:00",
+    "availableLanguage": ["fr", "de", "en", "it", "lb"],
+    "areaServed": "Luxembourg"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --navy: #0F1B2D;
+      --navy-soft: #1B2C45;
+      --blue: #1D4ED8;
+      --blue-dark: #1E40AF;
+      --ink: #162032;
+      --muted: #4A5A70;
+      --rule: #DCE4EE;
+      --font-display: "Fraunces", Georgia, serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--ink); }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.62;
+      background: var(--bg);
+      color: var(--ink);
+      overflow-x: clip;
+    }
+    img, svg { display: block; max-inline-size: 100%; }
+    a { color: var(--blue-dark); text-underline-offset: 3px; }
+    :where(a:any-link, button):focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+    .skip-link:focus-visible {
+      position: fixed; inset-block-start: 1rem; inset-inline-start: 1rem; z-index: 100;
+      background: var(--navy); color: #FFFFFF; padding: 0.75rem 1.25rem; text-decoration: none; font-weight: 600;
+    }
+    .container { inline-size: min(100% - 2.5rem, var(--max)); margin-inline: auto; }
+
+    .site-header {
+      background: var(--surface);
+      border-block-end: 1px solid var(--rule);
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 30;
+    }
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding-block: 0.85rem;
+    }
+    .brand { display: inline-flex; align-items: center; min-block-size: 44px; text-decoration: none; }
+    .brand img { inline-size: auto; block-size: 42px; object-fit: contain; }
+    .nav-list {
+      display: flex; flex-wrap: wrap; align-items: center;
+      list-style: none; margin: 0; padding: 0; gap: 0.25rem 1.5rem;
+    }
+    .nav-list a {
+      display: inline-flex; align-items: center; min-block-size: 44px;
+      text-decoration: none; color: var(--navy); font-weight: 500; font-size: 0.92rem;
+    }
+    .nav-list a:hover { color: var(--blue); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+      min-block-size: 48px; padding: 0.75rem 1.45rem; border-radius: 4px;
+      font-weight: 600; font-size: 0.94rem; text-decoration: none;
+      border: 1px solid transparent; transition: background-color 180ms ease, color 180ms ease;
+    }
+    .btn-primary { background: var(--blue); color: #FFFFFF; }
+    .btn-primary:hover { background: var(--blue-dark); }
+    .btn-ghost { background: transparent; color: var(--navy); border-color: var(--rule); background-color: var(--surface); }
+    .btn-ghost:hover { border-color: var(--navy); }
+    .btn-light { background: #FFFFFF; color: var(--navy); }
+    .btn-light:hover { background: #E9EFF8; }
+
+    .hero {
+      background: var(--navy);
+      color: #F4F7FC;
+      padding-block: clamp(3rem, 6vw, 5.25rem);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: clamp(2rem, 5vw, 3.75rem);
+      align-items: center;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #93C5FD;
+      border: 1px solid rgba(147, 197, 253, 0.35);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      margin-block-end: 1.25rem;
+    }
+    h1, h2, h3 { font-family: var(--font-display); line-height: 1.12; margin-block: 0; font-weight: 600; }
+    h1 { color: #FFFFFF; font-size: clamp(2.25rem, 1.5rem + 2.6vw, 3.65rem); }
+    h2 { color: var(--navy); font-size: clamp(1.85rem, 1.35rem + 1.6vw, 2.6rem); }
+    h3 { color: var(--navy); font-size: 1.3rem; }
+
+    .hero-lead {
+      color: #D2DCEB;
+      font-size: 1.05rem;
+      margin-block: 1.2rem 1.85rem;
+      max-inline-size: 54ch;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+    .lang-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-block-start: 2rem;
+      padding-block-start: 1.4rem;
+      border-block-start: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .lang-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: #E2EBF8;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 0.3rem 0.7rem;
+      border-radius: 3px;
+    }
+    .hero-photo {
+      margin: 0;
+      border-radius: 6px;
+      overflow: clip;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: var(--navy-soft);
+    }
+    .hero-photo img {
+      inline-size: 100%;
+      block-size: auto;
+      aspect-ratio: 1440 / 913;
+      object-fit: cover;
+    }
+
+    .section { padding-block: clamp(3rem, 6vw, 5rem); }
+    .section-white { background: var(--surface); border-block: 1px solid var(--rule); }
+    .section-head { max-inline-size: 62ch; margin-block-end: 2.5rem; }
+    .kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-block-end: 0.65rem;
+    }
+    .section-head p { color: var(--muted); margin-block: 0.8rem 0; }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.25rem;
+    }
+    .pillar {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      padding: 1.7rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .pillar-num {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--blue);
+      letter-spacing: 0.1em;
+    }
+    .pillar p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: start;
+    }
+    .facts-box {
+      background: var(--bg);
+      border: 1px solid var(--rule);
+      border-inline-start: 4px solid var(--blue);
+      border-radius: 4px;
+      padding: 1.75rem;
+    }
+    .facts-box dl { margin: 1rem 0 0; display: grid; gap: 0.9rem; }
+    .facts-box dt { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.09em; color: var(--blue-dark); }
+    .facts-box dd { margin: 0.15rem 0 0; font-size: 0.96rem; color: var(--navy); font-weight: 500; }
+
+    .cta-band {
+      background: var(--navy-soft);
+      color: #FFFFFF;
+      border-radius: 8px;
+      padding: clamp(2rem, 4vw, 3rem);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .cta-band h2 { color: #FFFFFF; font-size: clamp(1.55rem, 1.25rem + 1.1vw, 2.2rem); }
+    .cta-band p { color: #CED9EA; margin: 0.5rem 0 0; max-inline-size: 52ch; }
+
+    .site-footer {
+      border-block-start: 1px solid var(--rule);
+      padding-block: 2.25rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+      background: var(--surface);
+    }
+    .footer-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem 2rem; align-items: center;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#contenu" aria-label="Fiduciaire Lux-Partners — Accueil">
+        <img src="https://static.wixstatic.com/media/b70b95_b5a285cb5df8438db5222a8d7e881669~mv2.png/v1/fill/w_400,h_102,al_c,q_85,enc_avif,quality_auto/W11217427FIA_edited.png" alt="Logo Fiduciaire Lux-Partners" width="165" height="42">
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#services">Nos services</a></li>
+          <li><a href="#cabinet">À propos</a></li>
+          <li><a href="#contact" class="btn btn-primary">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill">Strassen · Luxembourg · 5 langues</span>
+          <h1 id="contenu" tabindex="-1">Fiduciaire Lux-Partners</h1>
+          <p class="hero-lead">
+            Intégrité et accompagnement dans toutes vos démarches comptables, fiscales, juridiques et administratives au Luxembourg — pour entrepreneurs, sociétés et particuliers.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+35226925841">Appeler le +352 26 92 58 41</a>
+            <a class="btn btn-light" href="mailto:info@fidulux.lu">info@fidulux.lu</a>
+          </div>
+          <div class="lang-strip" aria-label="Langues de conseil">
+            <span class="lang-tag">Français</span>
+            <span class="lang-tag">Allemand</span>
+            <span class="lang-tag">Anglais</span>
+            <span class="lang-tag">Italien</span>
+            <span class="lang-tag">Luxembourgeois</span>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="https://static.wixstatic.com/media/b70b95_a07f2386a26143a49637176776902cc0~mv2.jpg/v1/fill/w_1440,h_913,al_b,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/b70b95_a07f2386a26143a49637176776902cc0~mv2.jpg" alt="Accompagnement comptable et financier chez Fiduciaire Lux-Partners à Strassen" width="1440" height="913" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Nos 4 pôles</p>
+          <h2>Une expertise complète pour piloter votre activité au Grand-Duché</h2>
+          <p>Que vous créiez votre société ou recherchiez un suivi rigoureux de vos obligations annuelles, nos experts vous accompagnent du lundi au vendredi de 9h à 17h.</p>
+        </div>
+        <div class="pillars">
+          <article class="pillar">
+            <span class="pillar-num">01 · COMPTABILITÉ</span>
+            <h3>Bilans, TVA &amp; trésorerie</h3>
+            <p>Tenue comptable, établissement des bilans, documents officiels, déclarations de TVA et suivi de la trésorerie selon la taille de votre activité.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-num">02 · FISCALITÉ</span>
+            <h3>Déclarations &amp; conseil fiscal</h3>
+            <p>Conseils et stratégie pour vos déclarations d'impôts au Luxembourg, aussi bien pour les sociétés que pour les particuliers.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-num">03 · JURIDIQUE</span>
+            <h3>Assistance juridique</h3>
+            <p>Conseils et accompagnement dans vos démarches juridiques, de la création d'entreprise à la gestion courante de la société.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-num">04 · ADMINISTRATION</span>
+            <h3>Gestion administrative &amp; salaires</h3>
+            <p>Prise en charge de la gestion administrative quotidienne et du traitement des salaires pour vos collaborateurs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cabinet" class="section section-white">
+      <div class="container about-grid">
+        <div>
+          <p class="kicker">Le cabinet</p>
+          <h2>Un interlocuteur multilingue établi à Strassen</h2>
+          <p style="color: var(--muted);">
+            Implantée au 163 rue du Kiem à Strassen, Fiduciaire Lux-Partners SARL accompagne depuis juillet 2021 les dirigeants, créateurs d'entreprise et particuliers dans l'ensemble de leurs obligations comptables, fiscales et sociales au Luxembourg.
+          </p>
+          <p style="color: var(--muted);">
+            Notre équipe vous reçoit et vous conseille en <strong>français, allemand, anglais, italien et luxembourgeois</strong> pour fluidifier vos échanges avec les administrations, vos banques et vos partenaires internationaux.
+          </p>
+        </div>
+        <aside class="facts-box" aria-label="Informations pratiques">
+          <h3>Informations clés</h3>
+          <dl>
+            <div>
+              <dt>Raison sociale</dt>
+              <dd>Fiduciaire Lux-Partners SARL</dd>
+            </div>
+            <div>
+              <dt>Adresse</dt>
+              <dd>163, rue du Kiem, L-8030 Strassen</dd>
+            </div>
+            <div>
+              <dt>Horaires</dt>
+              <dd>Lundi au vendredi : 9h00 – 17h00</dd>
+            </div>
+            <div>
+              <dt>Immatriculation</dt>
+              <dd>RCS B256612 · TVA LU33241286 · NACE 69200</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2>Parler à un conseiller à Strassen</h2>
+            <p>Contactez Fiduciaire Lux-Partners du lundi au vendredi de 9h00 à 17h00 par téléphone ou par e-mail pour présenter votre situation.</p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+35226925841">+352 26 92 58 41</a>
+            <a class="btn btn-light" href="mailto:info@fidulux.lu">info@fidulux.lu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© Fiduciaire Lux-Partners SARL — 163, rue du Kiem, L-8030 Strassen</span>
+      <span>RCS B256612 · TVA LU33241286 · <a href="mailto:info@fidulux.lu">info@fidulux.lu</a></span>
+    </div>
+  </footer>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="fiduciaire-lux-partners-strassen" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=fiduciaire-lux-partners-strassen" data-cta-label="WhatsApp / Tél : +33 6 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Fiduciaire Lux-Partners", "ctaLabel": "WhatsApp / Tél : +33 6 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=fiduciaire-lux-partners-strassen", "slug": "fiduciaire-lux-partners-strassen"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

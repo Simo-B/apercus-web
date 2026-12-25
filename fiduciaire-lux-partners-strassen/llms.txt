@@ -1,0 +1,15 @@
+# Fiduciaire Lux-Partners
+
+> Comptabilité & conseil fiscal, Accompagnement dans vos démarches admnistratives (bilans, déclaration TVA et d'impôts, etc.)
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Strassen
+- Site officiel : https://www.fidulux-partners.lu/
+
+## Contact
+- Adresse : 163, rue du Kiem, L-8030 Strassen
+- Téléphone : +352 26 92 58 41
+- Email : info@fidulux.lu
+- Horaires : Lun-Ven 9h00-17h00

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxembourg Electricité Foetz | Électricité, domotique VELBUS &amp; climatisation à Dudelange</title>
+  <meta name="description" content="Luxembourg Electricité Foetz (L.E.F.) à Dudelange : électricité générale, domotique VELBUS, climatisation réversible, alarme, câblage informatique et travaux électriques spécifiques au Luxembourg.">
+  <meta property="og:title" content="Luxembourg Electricité Foetz (L.E.F.) — Dudelange">
+  <meta property="og:description" content="Solutions complètes en électricité générale, climatisation réversible, alarme, réseaux et domotique VELBUS pour tous secteurs au Luxembourg.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Electrician",
+    "name": "Luxembourg Electricité Foetz",
+    "alternateName": "L.E.F.",
+    "description": "Experts en électricité générale, climatisation réversible, domotique VELBUS, alarmes intrusion/incendie et câblage informatique au Luxembourg.",
+    "url": "https://www.lef-electricite.lu/",
+    "email": "secretariat@lef.lu",
+    "telephone": "+352 27 62 01 27",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "70, route de Burange",
+      "postalCode": "L-3429",
+      "addressLocality": "Dudelange",
+      "addressCountry": "LU"
+    },
+    "areaServed": "Luxembourg"
+  }
+  </script>
+  <style>
+    :root {
+      --ice: #F3F6F9;
+      --white: #FFFFFF;
+      --navy: #0D1B2A;
+      --navy-mid: #162B42;
+      --teal: #0D9488;
+      --teal-dark: #0F766E;
+      --ink: #132234;
+      --muted: #4B5B6E;
+      --rule: #D6E0EB;
+      --font-display: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--ice); color: var(--ink); }
+    body {
+      margin: 0; font-family: var(--font-sans); font-size: 1rem; line-height: 1.62;
+      background: var(--ice); color: var(--ink); overflow-x: clip;
+    }
+    img, svg { display: block; max-inline-size: 100%; }
+    a { color: var(--teal-dark); text-underline-offset: 3px; }
+    :where(a:any-link, button):focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important; clip-path: inset(50%) !important; overflow: hidden !important;
+      width: 1px !important; height: 1px !important; margin: -1px !important; padding: 0 !important;
+      border: 0 !important; white-space: nowrap !important;
+    }
+    .skip-link:focus-visible {
+      position: fixed; inset-block-start: 1rem; inset-inline-start: 1rem; z-index: 100;
+      background: var(--navy); color: #FFFFFF; padding: 0.75rem 1.25rem; text-decoration: none; font-weight: 600;
+    }
+    .container { inline-size: min(100% - 2.5rem, var(--max)); margin-inline: auto; }
+
+    .site-header {
+      background: var(--white); border-block-end: 1px solid var(--rule);
+      position: sticky; inset-block-start: 0; z-index: 30;
+    }
+    .header-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 1rem; padding-block: 0.8rem;
+    }
+    .brand { display: inline-flex; align-items: center; min-block-size: 44px; text-decoration: none; }
+    .brand img { inline-size: auto; block-size: 48px; object-fit: contain; }
+    .nav-list {
+      display: flex; flex-wrap: wrap; align-items: center;
+      list-style: none; margin: 0; padding: 0; gap: 0.25rem 1.5rem;
+    }
+    .nav-list a {
+      display: inline-flex; align-items: center; min-block-size: 44px;
+      text-decoration: none; color: var(--navy); font-weight: 500; font-size: 0.93rem;
+    }
+    .nav-list a:hover { color: var(--teal-dark); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-block-size: 48px; padding: 0.75rem 1.45rem; border-radius: 4px;
+      font-weight: 600; font-size: 0.94rem; text-decoration: none;
+      border: 1px solid transparent; transition: background-color 180ms ease;
+    }
+    .btn-teal { background: var(--teal); color: #FFFFFF; }
+    .btn-teal:hover { background: var(--teal-dark); }
+    .btn-navy { background: var(--navy); color: #FFFFFF; }
+    .btn-navy:hover { background: var(--navy-mid); }
+    .btn-outline-light { background: transparent; color: #FFFFFF; border-color: rgba(255, 255, 255, 0.35); }
+    .btn-outline-light:hover { background: rgba(255, 255, 255, 0.1); }
+
+    .hero {
+      background:
+        linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        var(--navy);
+      background-size: 36px 36px;
+      color: #FFFFFF;
+      padding-block: clamp(2.75rem, 6vw, 5rem);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+      gap: clamp(2rem, 5vw, 3.5rem);
+      align-items: center;
+    }
+    .kicker {
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.13em;
+      text-transform: uppercase; color: #5EEAD4; margin-block: 0 0.85rem;
+    }
+    h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; margin-block: 0; font-weight: 700; }
+    h1 { font-size: clamp(2.2rem, 1.45rem + 2.6vw, 3.65rem); color: #FFFFFF; }
+    h2 { font-size: clamp(1.85rem, 1.35rem + 1.5vw, 2.55rem); color: var(--navy); }
+    h3 { font-size: 1.2rem; color: var(--navy); }
+    .hero-lead { color: #D1DCE8; font-size: 1.05rem; margin-block: 1.15rem 1.85rem; max-inline-size: 54ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+    .hero-media {
+      margin: 0; border-radius: 6px; overflow: clip;
+      border: 1px solid rgba(94, 234, 212, 0.25); background: var(--navy-mid);
+    }
+    .hero-media img {
+      inline-size: 100%; block-size: auto; aspect-ratio: 1440 / 709; object-fit: cover;
+    }
+
+    .section { padding-block: clamp(3rem, 6vw, 5rem); }
+    .section-white { background: var(--white); border-block: 1px solid var(--rule); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+      margin-block-start: 2rem;
+    }
+    .service-card {
+      background: var(--ice);
+      border: 1px solid var(--rule);
+      border-block-start: 3px solid var(--teal);
+      border-radius: 4px;
+      padding: 1.6rem;
+    }
+    .service-num { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.12em; color: var(--teal-dark); display: block; margin-block-end: 0.5rem; }
+    .service-card p { margin: 0.55rem 0 0; color: var(--muted); font-size: 0.94rem; }
+
+    .banner-photo {
+      margin: 2rem 0 0; border-radius: 6px; overflow: clip; border: 1px solid var(--rule);
+    }
+    .banner-photo img { inline-size: 100%; block-size: auto; aspect-ratio: 1440 / 422; object-fit: cover; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: clamp(2rem, 5vw, 3.5rem);
+      align-items: start;
+    }
+    .contact-box {
+      background: var(--navy); color: #F1F5F9; padding: 2rem; border-radius: 6px;
+    }
+    .contact-box h3 { color: #FFFFFF; font-size: 1.3rem; margin-block-end: 1rem; }
+    .contact-box dl { margin: 0; display: grid; gap: 0.9rem; }
+    .contact-box dt { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.12em; color: #5EEAD4; font-weight: 700; }
+    .contact-box dd { margin: 0.15rem 0 0; font-size: 0.98rem; }
+    .contact-box a { color: #FFFFFF; }
+
+    .site-footer {
+      background: #09131E; color: #B4C2D2; padding-block: 2rem; font-size: 0.86rem;
+    }
+    .footer-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem 2rem;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .contact-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#contenu" aria-label="Luxembourg Electricité Foetz — Accueil">
+        <img src="https://static.wixstatic.com/media/d91b8a_0d6c79f5e3d3471694f805485fdb4342~mv2.png/v1/fill/w_254,h_84,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo%20(2).png" alt="Logo Luxembourg Electricité Foetz" width="145" height="48">
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact" class="btn btn-teal">Demander un devis</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker">Dudelange · Grand-Duché de Luxembourg</p>
+          <h1 id="contenu" tabindex="-1">Luxembourg Electricité Foetz</h1>
+          <p class="hero-lead">
+            La pluridisciplinarité et la polyvalence des techniciens L.E.F. permettent d'intervenir rapidement en électricité générale, domotique VELBUS, climatisation réversible, alarmes et câblage informatique.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-teal" href="tel:+35227620127">(+352) 27 62 01 27</a>
+            <a class="btn btn-outline-light" href="mailto:secretariat@lef.lu">secretariat@lef.lu</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="https://static.wixstatic.com/media/d91b8a_d0bd5b6a56da489bbe333251a1637cc7~mv2.png/v1/fill/w_1440,h_709,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/d91b8a_d0bd5b6a56da489bbe333251a1637cc7~mv2.png" alt="Technicien électricien intervenant sur un tableau électrique pour L.E.F." width="1440" height="709" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <section id="services" class="section section-white">
+      <div class="container">
+        <p class="kicker" style="color: var(--teal-dark);">6 pôles techniques</p>
+        <h2>Solutions électriques &amp; techniques pour tous secteurs</h2>
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-num">01</span>
+            <h3>Électricité générale</h3>
+            <p>Réalisation de vos projets en neuf ou rénovation, avec adaptabilité et respect des normes techniques.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-num">02</span>
+            <h3>Domotique VELBUS</h3>
+            <p>Conception de systèmes domotiques sur mesure pour piloter confort et équipements électriques.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-num">03</span>
+            <h3>Climatisation réversible</h3>
+            <p>Analyse de vos besoins, installation et entretien de systèmes de climatisation réversible, été comme hiver.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-num">04</span>
+            <h3>Alarme &amp; sécurité</h3>
+            <p>Protection des habitations et entreprises contre les intrusions et les risques d'incendie.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-num">05</span>
+            <h3>Câblage informatique</h3>
+            <p>Conception, installation et maintenance des réseaux informatiques, téléphoniques et électriques.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-num">06</span>
+            <h3>Travaux électriques spécifiques</h3>
+            <p>Interventions techniques dédiées à partir de votre cahier des charges ou dossier d'architecture.</p>
+          </article>
+        </div>
+        <figure class="banner-photo">
+          <img src="https://static.wixstatic.com/media/d91b8a_b7517ba5d931434d9fd0c058750f6529~mv2.png/v1/fill/w_1440,h_422,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/d91b8a_b7517ba5d931434d9fd0c058750f6529~mv2.png" alt="Réalisation technique et câblage installés par Luxembourg Electricité Foetz" width="1440" height="422" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <p class="kicker" style="color: var(--teal-dark);">Devis &amp; interventions</p>
+          <h2>Confier vos travaux à L.E.F.</h2>
+          <p style="color: var(--muted);">
+            Pour une installation neuve, une mise en conformité, un réseau informatique ou une climatisation réversible au Luxembourg, contactez le secrétariat de Luxembourg Electricité Foetz à Dudelange.
+          </p>
+          <div class="hero-actions" style="margin-block-start: 1.5rem;">
+            <a class="btn btn-teal" href="tel:+35227620127">(+352) 27 62 01 27</a>
+            <a class="btn btn-navy" href="mailto:secretariat@lef.lu">secretariat@lef.lu</a>
+          </div>
+        </div>
+        <aside class="contact-box" aria-label="Coordonnées L.E.F.">
+          <h3>Coordonnées</h3>
+          <dl>
+            <div>
+              <dt>Adresse</dt>
+              <dd>70, route de Burange, L-3429 Dudelange, Luxembourg</dd>
+            </div>
+            <div>
+              <dt>Téléphone</dt>
+              <dd><a href="tel:+35227620127">(+352) 27 62 01 27</a></dd>
+            </div>
+            <div>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:secretariat@lef.lu">secretariat@lef.lu</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© Luxembourg Electricité Foetz — 70, route de Burange, L-3429 Dudelange</span>
+      <span><a href="mailto:secretariat@lef.lu">secretariat@lef.lu</a></span>
+    </div>
+  </footer>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="luxembourg-electricite-foetz-dudelange" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=luxembourg-electricite-foetz-dudelange" data-cta-label="WhatsApp / Tél : +33 6 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Luxembourg Electricité Foetz", "ctaLabel": "WhatsApp / Tél : +33 6 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=luxembourg-electricite-foetz-dudelange", "slug": "luxembourg-electricite-foetz-dudelange"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

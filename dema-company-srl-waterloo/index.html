@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dema Company SRL | Construction générale &amp; rénovation à Waterloo</title>
+  <meta name="description" content="Dema Company SRL à Waterloo : entreprise de construction générale (15 personnes, 5 ans d'expérience). Gros œuvre, toiture, chauffage, plomberie, électricité, aménagements intérieurs et extérieurs.">
+  <meta property="og:title" content="Dema Company SRL — Construction générale à Waterloo">
+  <meta property="og:description" content="Votre partenaire tous corps de métier à Waterloo, Bruxelles et dans toute la Belgique. Gros œuvre, rénovation, extension, toiture, électricité, chauffage et aménagements.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Dema Company SRL",
+    "description": "Entreprise de construction générale à Waterloo employant 15 personnes issues de divers corps de métier : gros œuvre, chauffage et plomberie, aménagements intérieurs et extérieurs, toiture et électricité.",
+    "url": "https://www.dema-company.be/",
+    "email": "info@dema-company.be",
+    "telephone": "+32 493 99 89 35",
+    "vatID": "BE 0738574628",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Avenue Reine Astrid 209",
+      "postalCode": "1410",
+      "addressLocality": "Waterloo",
+      "addressCountry": "BE"
+    },
+    "areaServed": "Waterloo, Bruxelles, Belgique"
+  }
+  </script>
+  <style>
+    :root {
+      --sand: #F6F4EF;
+      --white: #FFFFFF;
+      --graphite: #1B1E23;
+      --obsidian: #121417;
+      --bronze: #9A7443;
+      --bronze-light: #D4B483;
+      --muted: #50565E;
+      --rule: #DDD7CB;
+      --font-display: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--sand); color: var(--graphite); }
+    body {
+      margin: 0; font-family: var(--font-sans); font-size: 1rem; line-height: 1.62;
+      background: var(--sand); color: var(--graphite); overflow-x: clip;
+    }
+    img, svg { display: block; max-inline-size: 100%; }
+    a { color: var(--bronze); text-underline-offset: 3px; }
+    :where(a:any-link, button):focus-visible { outline: 3px solid var(--bronze-light); outline-offset: 3px; }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important; clip-path: inset(50%) !important; overflow: hidden !important;
+      width: 1px !important; height: 1px !important; margin: -1px !important; padding: 0 !important;
+      border: 0 !important; white-space: nowrap !important;
+    }
+    .skip-link:focus-visible {
+      position: fixed; inset-block-start: 1rem; inset-inline-start: 1rem; z-index: 100;
+      background: var(--bronze); color: #FFFFFF; padding: 0.75rem 1.25rem; text-decoration: none; font-weight: 700;
+    }
+    .container { inline-size: min(100% - 2.5rem, var(--max)); margin-inline: auto; }
+
+    .site-header {
+      background: var(--obsidian);
+      border-block-end: 1px solid rgba(212, 180, 131, 0.28);
+      position: sticky; inset-block-start: 0; z-index: 30;
+    }
+    .header-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 1rem; padding-block: 0.8rem;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 0.75rem; text-decoration: none; color: #FFFFFF; min-block-size: 44px; }
+    .brand img { inline-size: auto; block-size: 36px; object-fit: contain; }
+    .nav-list {
+      display: flex; flex-wrap: wrap; align-items: center;
+      list-style: none; margin: 0; padding: 0; gap: 0.25rem 1.5rem;
+    }
+    .nav-list a {
+      display: inline-flex; align-items: center; min-block-size: 44px;
+      text-decoration: none; color: #E5E0D5; font-weight: 500; font-size: 0.92rem;
+    }
+    .nav-list a:hover { color: var(--bronze-light); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-block-size: 48px; padding: 0.75rem 1.5rem; border-radius: 2px;
+      font-weight: 700; font-size: 0.94rem; text-decoration: none;
+      border: 1px solid transparent; transition: background-color 180ms ease;
+    }
+    .btn-bronze { background: var(--bronze); color: #FFFFFF; }
+    .btn-bronze:hover { background: #7D5D33; }
+    .btn-outline-light { background: transparent; color: #F5EFE4; border-color: rgba(212, 180, 131, 0.55); }
+    .btn-outline-light:hover { background: rgba(212, 180, 131, 0.14); }
+
+    .hero {
+      background: var(--graphite); color: #F5F2EB;
+      padding-block: clamp(3rem, 6vw, 5.25rem);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: center;
+    }
+    .kicker {
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.15em;
+      text-transform: uppercase; color: var(--bronze-light); margin-block: 0 0.85rem;
+    }
+    h1, h2, h3 { font-family: var(--font-display); line-height: 1.08; margin-block: 0; font-weight: 800; }
+    h1 { font-size: clamp(2.35rem, 1.5rem + 2.8vw, 4rem); color: #FFFFFF; }
+    h2 { font-size: clamp(1.85rem, 1.35rem + 1.5vw, 2.55rem); color: var(--graphite); }
+    h3 { font-size: 1.18rem; color: var(--graphite); }
+    .hero-lead { color: #D4CFC5; font-size: 1.06rem; margin-block: 1.15rem 1.9rem; max-inline-size: 54ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+    .hero-stats {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(212, 180, 131, 0.3);
+      padding: 1.75rem;
+      display: grid; gap: 1.15rem;
+    }
+    .stat-row { border-block-end: 1px solid rgba(255, 255, 255, 0.12); padding-block-end: 1rem; }
+    .stat-row:last-child { border-block-end: 0; padding-block-end: 0; }
+    .stat-row strong { display: block; font-family: var(--font-display); font-size: 1.5rem; color: var(--bronze-light); }
+    .stat-row span { font-size: 0.9rem; color: #D4CFC5; }
+
+    .section { padding-block: clamp(3rem, 6vw, 5rem); }
+    .section-white { background: var(--white); border-block: 1px solid var(--rule); }
+    .trades-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 1.15rem;
+      margin-block-start: 2rem;
+    }
+    .trade-card {
+      background: var(--sand); border: 1px solid var(--rule);
+      border-block-start: 3px solid var(--bronze); padding: 1.5rem;
+    }
+    .trade-card p { margin: 0.45rem 0 0; color: var(--muted); font-size: 0.93rem; }
+
+    .portrait-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+      margin-block-start: 2rem;
+    }
+    .portrait-card {
+      margin: 0; background: var(--white); border: 1px solid var(--rule); padding: 0.5rem;
+    }
+    .portrait-card img {
+      inline-size: 100%; block-size: auto; aspect-ratio: 3 / 4; object-fit: cover;
+    }
+    .portrait-card figcaption {
+      padding: 0.65rem 0.35rem 0.25rem; font-size: 0.85rem; color: var(--muted);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: clamp(2rem, 5vw, 3.5rem);
+      align-items: start;
+    }
+    .contact-card {
+      background: var(--obsidian); color: #F5F2EB; padding: 2rem;
+      border-inline-start: 4px solid var(--bronze);
+    }
+    .contact-card h3 { color: #FFFFFF; margin-block-end: 1rem; font-size: 1.3rem; }
+    .contact-card dl { margin: 0; display: grid; gap: 0.9rem; }
+    .contact-card dt { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--bronze-light); font-weight: 700; }
+    .contact-card dd { margin: 0.15rem 0 0; font-size: 0.98rem; }
+    .contact-card a { color: #FFFFFF; }
+
+    .site-footer {
+      background: #0D0F12; color: #B9B4AA; padding-block: 2rem; font-size: 0.86rem;
+    }
+    .footer-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem 2rem;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .contact-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#contenu" aria-label="Dema Company SRL — Accueil" style="display:inline-flex;align-items:center;gap:0.75rem;text-decoration:none;color:#F6F3ED;">
+        <span style="display:inline-flex;align-items:center;justify-content:center;inline-size:38px;block-size:38px;border:1.5px solid #C89B5B;border-radius:2px;font-weight:700;font-size:0.88rem;letter-spacing:0.08em;color:#E2C08D;" aria-hidden="true">DC</span>
+        <span style="font-weight:700;font-size:0.98rem;letter-spacing:0.12em;text-transform:uppercase;">Dema Company</span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#metiers">Corps de métier</a></li>
+          <li><a href="#realisations">Chantiers</a></li>
+          <li><a href="#contact" class="btn btn-bronze">Demander un devis</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker">Construction générale · Waterloo &amp; Bruxelles</p>
+          <h1 id="contenu" tabindex="-1">Dema Company SRL</h1>
+          <p class="hero-lead">
+            Votre partenaire pour tous vos travaux de construction, rénovation, extension et aménagement intérieur ou extérieur à Waterloo, Bruxelles et dans toute la Belgique.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-bronze" href="tel:+32493998935">+32 493 99 89 35</a>
+            <a class="btn btn-outline-light" href="mailto:info@dema-company.be">info@dema-company.be</a>
+          </div>
+        </div>
+        <aside class="hero-stats" aria-label="Chiffres clés Dema Company SRL">
+          <div class="stat-row">
+            <strong>15 personnes</strong>
+            <span>Équipe issue de divers corps de métier du bâtiment</span>
+          </div>
+          <div class="stat-row">
+            <strong>5 ans d'expérience</strong>
+            <span>Construction, rénovation et extension de logements et commerces</span>
+          </div>
+          <div class="stat-row">
+            <strong>7 spécialités</strong>
+            <span>Du gros œuvre aux finitions, toiture et techniques spéciales</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="metiers" class="section section-white">
+      <div class="container">
+        <p class="kicker" style="color: var(--bronze);">Tous corps de métier</p>
+        <h2>Nos 7 domaines d'intervention</h2>
+        <div class="trades-grid">
+          <article class="trade-card">
+            <h3>Gros œuvre &amp; travaux généraux</h3>
+            <p>Construction de bâtiments, extensions et rénovations structurelles.</p>
+          </article>
+          <article class="trade-card">
+            <h3>Toiture</h3>
+            <p>Couverture, pose de tuiles et réfection de toitures pour maisons et immeubles.</p>
+          </article>
+          <article class="trade-card">
+            <h3>Chauffage &amp; plomberie</h3>
+            <p>Installation et rénovation des réseaux thermiques et sanitaires.</p>
+          </article>
+          <article class="trade-card">
+            <h3>Électricité</h3>
+            <p>Installations électriques intégrées à vos chantiers de construction ou rénovation.</p>
+          </article>
+          <article class="trade-card">
+            <h3>Aménagement intérieur résidentiel</h3>
+            <p>Transformation complète des espaces de vie, salles de bains et parachèvements.</p>
+          </article>
+          <article class="trade-card">
+            <h3>Aménagement intérieur commercial</h3>
+            <p>Agencement et mise en valeur de locaux professionnels et surfaces commerciales.</p>
+          </article>
+          <article class="trade-card">
+            <h3>Aménagement extérieur</h3>
+            <p>Travaux d'abords, escaliers extérieurs et finitions autour de votre bâtiment.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="realisations" class="section">
+      <div class="container">
+        <p class="kicker" style="color: var(--bronze);">Sur chantier</p>
+        <h2>Exemples de travaux réalisés</h2>
+        <div class="portrait-grid">
+          <figure class="portrait-card">
+            <img src="https://static.wixstatic.com/media/400b80_a5d22008d01e4ab9a0de0c91ba389980~mv2.webp/v1/fit/w_577,h_892,q_90,enc_avif,quality_auto/400b80_a5d22008d01e4ab9a0de0c91ba389980~mv2.webp" alt="Aménagement de salle de bains réalisé par Dema Company SRL" width="577" height="892" loading="lazy">
+            <figcaption>Aménagement intérieur résidentiel</figcaption>
+          </figure>
+          <figure class="portrait-card">
+            <img src="https://static.wixstatic.com/media/400b80_96949061fb744e959593ce6030fb06a2~mv2.webp/v1/fit/w_577,h_892,q_90,enc_avif,quality_auto/400b80_96949061fb744e959593ce6030fb06a2~mv2.webp" alt="Pose de tuiles et toiture par l'équipe Dema Company SRL" width="577" height="892" loading="lazy">
+            <figcaption>Toiture &amp; couverture en tuiles</figcaption>
+          </figure>
+          <figure class="portrait-card">
+            <img src="https://static.wixstatic.com/media/400b80_2b48d7d0c513406c9c3c447487a0decf~mv2.webp/v1/fit/w_577,h_892,q_90,enc_avif,quality_auto/400b80_2b48d7d0c513406c9c3c447487a0decf~mv2.webp" alt="Escalier et aménagement extérieur par Dema Company SRL" width="577" height="892" loading="lazy">
+            <figcaption>Aménagement extérieur</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-white">
+      <div class="container contact-grid">
+        <div>
+          <p class="kicker" style="color: var(--bronze);">Devis chantier</p>
+          <h2>Présenter votre projet à Waterloo ou Bruxelles</h2>
+          <p style="color: var(--muted);">
+            Que vous ayez un projet de construction, de rénovation, d'extension ou d'aménagement de logement ou d'espace commercial, contactez Dema Company SRL par téléphone ou par e-mail.
+          </p>
+          <div class="hero-actions" style="margin-block-start: 1.5rem;">
+            <a class="btn btn-bronze" href="tel:+32493998935">Appeler le +32 493 99 89 35</a>
+            <a class="btn" style="border-color: var(--graphite); color: var(--graphite);" href="mailto:info@dema-company.be">info@dema-company.be</a>
+          </div>
+        </div>
+        <aside class="contact-card" aria-label="Coordonnées Dema Company SRL">
+          <h3>Coordonnées</h3>
+          <dl>
+            <div>
+              <dt>Adresse</dt>
+              <dd>Avenue Reine Astrid 209, 1410 Waterloo, Belgique</dd>
+            </div>
+            <div>
+              <dt>Téléphone</dt>
+              <dd><a href="tel:+32493998935">+32 493 99 89 35</a></dd>
+            </div>
+            <div>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:info@dema-company.be">info@dema-company.be</a></dd>
+            </div>
+            <div>
+              <dt>TVA</dt>
+              <dd>BE 0738574628</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© Dema Company SRL — Avenue Reine Astrid 209, 1410 Waterloo</span>
+      <span>TVA BE 0738574628</span>
+    </div>
+  </footer>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="dema-company-srl-waterloo" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=dema-company-srl-waterloo" data-cta-label="WhatsApp / Tél : +33 6 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Dema Company SRL", "ctaLabel": "WhatsApp / Tél : +33 6 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=dema-company-srl-waterloo", "slug": "dema-company-srl-waterloo"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

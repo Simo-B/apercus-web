@@ -1,0 +1,14 @@
+# Socemala SNC
+
+> Crée en 2005, en société depuis 2018, à Soumagne, Socemala s'appuie sur une longue expérience en matière de maintenance industrielle et lubrification industrielle.
+
+## Informations principales
+- Activité : maintenance industrielle
+- Type Schema.org : LocalBusiness
+- Ville : Soumagne
+- Site officiel : https://www.socemala.be/
+
+## Contact
+- Adresse : Rue des Deux Tilleuls 9, 4630 Soumagne
+- Téléphone : +32 4 377 66 39
+- Email : info@socemala.be

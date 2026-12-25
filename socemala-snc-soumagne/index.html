@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Socemala SNC | Maintenance &amp; lubrification industrielle à Soumagne</title>
+  <meta name="description" content="Socemala SNC à Soumagne (Liège) : maintenance industrielle, étude et réalisation de systèmes de lubrification, contrôle et optimisation de la fiabilité des machines. Créée en 2005.">
+  <meta property="og:title" content="Socemala SNC — Maintenance &amp; lubrification industrielle à Soumagne">
+  <meta property="og:description" content="Consultance, maintenance préventive, étude de systèmes de lubrification et amélioration de la fiabilité industrielle à Soumagne (province de Liège).">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Socemala SNC",
+    "description": "Maintenance industrielle, lubrification industrielle, étude et réalisation de systèmes de lubrification, contrôle et consultance en fiabilité des équipements à Soumagne.",
+    "url": "https://www.socemala.be/",
+    "email": "info@socemala.be",
+    "telephone": "+32 4 377 66 39",
+    "vatID": "BE0698563514",
+    "foundingDate": "2005",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rue des Deux Tilleuls 9",
+      "postalCode": "4630",
+      "addressLocality": "Soumagne",
+      "addressCountry": "BE"
+    },
+    "areaServed": "Soumagne, Province de Liège, Belgique"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #F4F6F8;
+      --surface: #FFFFFF;
+      --navy: #121A24;
+      --navy-soft: #1B2634;
+      --green: #266A4F;
+      --green-dark: #1C513C;
+      --crimson: #B53B51;
+      --ink: #161E27;
+      --muted: #4C5866;
+      --rule: #D6DDE5;
+      --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--ink); }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.62;
+      background: var(--bg);
+      color: var(--ink);
+      overflow-x: clip;
+    }
+    img, svg { display: block; max-inline-size: 100%; }
+    a { color: var(--green-dark); text-underline-offset: 3px; }
+    :where(a:any-link, button):focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important; clip-path: inset(50%) !important; overflow: hidden !important;
+      width: 1px !important; height: 1px !important; margin: -1px !important; padding: 0 !important;
+      border: 0 !important; white-space: nowrap !important;
+    }
+    .skip-link:focus-visible {
+      position: fixed; inset-block-start: 1rem; inset-inline-start: 1rem; z-index: 100;
+      background: var(--green); color: #FFFFFF; padding: 0.75rem 1.25rem; text-decoration: none; font-weight: 600;
+    }
+    .container { inline-size: min(100% - 2.5rem, var(--max)); margin-inline: auto; }
+
+    .site-header {
+      background: var(--surface);
+      border-block-end: 1px solid var(--rule);
+      position: sticky; inset-block-start: 0; z-index: 30;
+    }
+    .header-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 0.75rem 1.5rem; padding-block: 0.65rem;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 0.75rem;
+      text-decoration: none; color: var(--navy); min-block-size: 44px;
+    }
+    .brand img { inline-size: auto; block-size: 44px; object-fit: contain; }
+    .brand-name {
+      font-family: var(--font-display); font-weight: 700; font-size: 1.05rem;
+      letter-spacing: 0.06em; text-transform: uppercase; color: var(--navy);
+    }
+    .nav-list {
+      display: flex; flex-wrap: wrap; align-items: center;
+      list-style: none; margin: 0; padding: 0; gap: 0.25rem 1.4rem;
+    }
+    .nav-list a {
+      display: inline-flex; align-items: center; min-block-size: 44px;
+      text-decoration: none; color: var(--navy); font-size: 0.93rem; font-weight: 500;
+    }
+    .nav-list a:hover { color: var(--green); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+      min-block-size: 48px; padding: 0.75rem 1.45rem; border-radius: 3px;
+      font-weight: 600; font-size: 0.94rem; text-decoration: none;
+      border: 1px solid transparent; transition: background-color 180ms ease;
+    }
+    .btn-green { background: var(--green); color: #FFFFFF; }
+    .btn-green:hover { background: var(--green-dark); }
+    .btn-outline-light { background: transparent; color: #FFFFFF; border-color: rgba(255, 255, 255, 0.36); }
+    .btn-outline-light:hover { background: rgba(255, 255, 255, 0.1); }
+
+    .hero {
+      background:
+        radial-gradient(circle at 85% 20%, rgba(38, 106, 79, 0.25) 0%, transparent 50%),
+        linear-gradient(135deg, #121A24 0%, #192431 100%);
+      color: #F2F5F8;
+      padding-block: clamp(2.8rem, 6vw, 4.9rem);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: clamp(2rem, 5vw, 3.5rem);
+      align-items: center;
+    }
+    .eyebrow-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-block-end: 1.15rem; }
+    .chip {
+      font-size: 0.76rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      padding: 0.32rem 0.75rem; border-radius: 2px;
+      background: rgba(38, 106, 79, 0.28); color: #B4E6CE; border: 1px solid rgba(114, 200, 162, 0.45);
+    }
+    .chip-muted {
+      background: rgba(181, 59, 81, 0.22); color: #F5BCC6; border-color: rgba(181, 59, 81, 0.48);
+    }
+    h1, h2, h3 { font-family: var(--font-display); margin: 0; line-height: 1.12; }
+    h1 { font-size: clamp(2.3rem, 1.5rem + 2.5vw, 3.7rem); color: #FFFFFF; font-weight: 700; }
+    h2 { font-size: clamp(1.75rem, 1.35rem + 1.4vw, 2.4rem); color: var(--navy); font-weight: 700; }
+    h3 { font-size: 1.18rem; color: var(--navy); font-weight: 600; }
+    .hero-lead {
+      color: #D2DAE3; font-size: 1.05rem; margin: 1.15rem 0 1.85rem; max-inline-size: 54ch;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+
+    .diagram-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 6px;
+      padding: 1.5rem;
+    }
+    .diagram-caption {
+      font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.12em;
+      color: #B4E6CE; margin: 0 0 0.85rem; font-weight: 600;
+    }
+
+    .section { padding-block: clamp(3rem, 6vw, 4.75rem); }
+    .section-white { background: var(--surface); border-block: 1px solid var(--rule); }
+    .kicker {
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.13em;
+      text-transform: uppercase; color: var(--green-dark); margin: 0 0 0.55rem;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.2rem;
+      margin-block-start: 2.1rem;
+    }
+    .service-card {
+      background: var(--bg);
+      border: 1px solid var(--rule);
+      border-block-start: 3px solid var(--green);
+      padding: 1.6rem 1.45rem;
+    }
+    .service-card p { margin: 0.55rem 0 0; color: var(--muted); font-size: 0.94rem; }
+
+    .timeline-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+      margin-block-start: 2rem;
+    }
+    .timeline-box {
+      background: var(--surface); border: 1px solid var(--rule); padding: 1.5rem;
+      border-inline-start: 3px solid var(--crimson);
+    }
+    .timeline-box strong {
+      display: block; font-family: var(--font-display); font-size: 1.25rem;
+      color: var(--navy); margin-block-end: 0.35rem;
+    }
+    .timeline-box p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: clamp(2rem, 5vw, 3.5rem);
+      align-items: start;
+    }
+    .info-box {
+      background: var(--navy); color: #F0F4F8; padding: 2rem; border-radius: 4px;
+    }
+    .info-box h3 { color: #FFFFFF; font-size: 1.32rem; margin-block-end: 1.2rem; }
+    .info-box dl { margin: 0; display: grid; gap: 0.95rem; }
+    .info-box dt {
+      font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.12em;
+      color: #B4E6CE; font-weight: 700;
+    }
+    .info-box dd { margin: 0.15rem 0 0; font-size: 0.98rem; }
+    .info-box a { color: #FFFFFF; }
+
+    .site-footer {
+      background: #0D131A; color: #B9C4D0; padding-block: 1.9rem; font-size: 0.86rem;
+    }
+    .footer-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem 2rem;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .contact-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#contenu" aria-label="Socemala SNC — Accueil">
+        <img src="https://le-de.cdn-website.com/8efe7dcce7944e908aa0360b1bf9cee1/dms3rep/multi/opt/logo-footer-89h.png" alt="Logo Socemala" width="44" height="44">
+        <span class="brand-name">Socemala SNC</span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#methode">Fiabilité</a></li>
+          <li><a href="#contact" class="btn btn-green">Contact technique</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow-row">
+            <span class="chip">Soumagne · Liège</span>
+            <span class="chip chip-muted">Créée en 2005</span>
+          </div>
+          <h1 id="contenu" tabindex="-1">Socemala SNC</h1>
+          <p class="hero-lead">
+            Maintenance industrielle, étude de systèmes de lubrification et amélioration de la fiabilité des installations. Nous accompagnons les sites industriels avec des solutions sur mesure et réactives.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-green" href="tel:+3243776639">Appeler le +32 4 377 66 39</a>
+            <a class="btn btn-outline-light" href="mailto:info@socemala.be">info@socemala.be</a>
+          </div>
+        </div>
+        <div class="diagram-card" aria-hidden="true">
+          <p class="diagram-caption">Cycle d’excellence opérationnelle</p>
+          <svg viewBox="0 0 380 250" width="380" height="250" style="inline-size: 100%; block-size: auto;">
+            <rect x="12" y="12" width="356" height="226" rx="6" fill="none" stroke="rgba(255,255,255,0.12)" stroke-dasharray="4 4"/>
+            <line x1="115" y1="82" x2="265" y2="82" stroke="#72C8A2" stroke-width="2"/>
+            <line x1="265" y1="82" x2="265" y2="170" stroke="#72C8A2" stroke-width="2"/>
+            <line x1="265" y1="170" x2="115" y2="170" stroke="#D96E82" stroke-width="2"/>
+            <line x1="115" y1="170" x2="115" y2="82" stroke="#72C8A2" stroke-width="2"/>
+            <circle cx="190" cy="126" r="28" fill="rgba(38,106,79,0.22)" stroke="#72C8A2" stroke-width="1.5"/>
+            <path d="M190 110v32M174 126h32" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <rect x="34" y="54" width="124" height="54" rx="4" fill="#1B2634" stroke="#72C8A2" stroke-width="1.5"/>
+            <text x="96" y="78" text-anchor="middle" fill="#FFFFFF" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Étude &amp; Audit</text>
+            <text x="96" y="96" text-anchor="middle" fill="#B4E6CE" font-family="Inter, sans-serif" font-size="11">Systèmes lubrification</text>
+            <rect x="222" y="54" width="124" height="54" rx="4" fill="#1B2634" stroke="#72C8A2" stroke-width="1.5"/>
+            <text x="284" y="78" text-anchor="middle" fill="#FFFFFF" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Réalisation</text>
+            <text x="284" y="96" text-anchor="middle" fill="#B4E6CE" font-family="Inter, sans-serif" font-size="11">Maintenance terrain</text>
+            <rect x="222" y="144" width="124" height="54" rx="4" fill="#1B2634" stroke="#D96E82" stroke-width="1.5"/>
+            <text x="284" y="168" text-anchor="middle" fill="#FFFFFF" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Contrôle</text>
+            <text x="284" y="186" text-anchor="middle" fill="#F5BCC6" font-family="Inter, sans-serif" font-size="11">Prévention des pannes</text>
+            <rect x="34" y="144" width="124" height="54" rx="4" fill="#1B2634" stroke="#72C8A2" stroke-width="1.5"/>
+            <text x="96" y="168" text-anchor="middle" fill="#FFFFFF" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Optimisation</text>
+            <text x="96" y="186" text-anchor="middle" fill="#B4E6CE" font-family="Inter, sans-serif" font-size="11">Fiabilité machines</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-white">
+      <div class="container">
+        <p class="kicker">Produits &amp; services</p>
+        <h2>Maîtriser la fiabilité de vos équipements industriels</h2>
+        <div class="services-grid">
+          <article class="service-card">
+            <h3>Étude &amp; réalisation de systèmes de lubrification</h3>
+            <p>Consultance et mise en œuvre de systèmes de lubrification adaptés aux contraintes de vos lignes et équipements.</p>
+          </article>
+          <article class="service-card">
+            <h3>Contrôle &amp; prévention</h3>
+            <p>Suivi technique pour anticiper les incidents et limiter les arrêts coûteux liés aux pannes imprévues.</p>
+          </article>
+          <article class="service-card">
+            <h3>Optimisation des produits</h3>
+            <p>Sélection et réseau de contacts en produits de lubrification pour améliorer la fiabilité et réduire les besoins de maintenance.</p>
+          </article>
+          <article class="service-card">
+            <h3>Consultance &amp; maintenance</h3>
+            <p>Accompagnement opérationnel pour la valorisation et l’amélioration continue des performances de vos machines.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="methode" class="section">
+      <div class="container">
+        <p class="kicker">Repères</p>
+        <h2>Une structure dédiée à vos impératifs de production</h2>
+        <div class="timeline-row">
+          <div class="timeline-box">
+            <strong>2005</strong>
+            <p>Création de l’activité en maintenance et lubrification industrielle.</p>
+          </div>
+          <div class="timeline-box">
+            <strong>2018</strong>
+            <p>Constitution en société (Socemala SNC) implantée à Soumagne.</p>
+          </div>
+          <div class="timeline-box">
+            <strong>Réactivité</strong>
+            <p>Solutions sur mesure alignées sur la sécurité et les exigences de votre site.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-white">
+      <div class="container contact-grid">
+        <div>
+          <p class="kicker">Échanger sur votre site</p>
+          <h2>Contactez l’équipe Socemala</h2>
+          <p style="color: var(--muted);">
+            Un besoin d’étude de lubrification, de contrôle préventif ou de maintenance industrielle dans la région de Soumagne et de Liège ? Joignez directement Socemala SNC par téléphone ou par e-mail.
+          </p>
+          <div class="hero-actions" style="margin-block-start: 1.65rem;">
+            <a class="btn btn-green" href="tel:+32475573672">Mobile : +32 475 57 36 72</a>
+            <a class="btn" style="border-color: var(--navy); color: var(--navy);" href="mailto:info@socemala.be">info@socemala.be</a>
+          </div>
+        </div>
+        <aside class="info-box" aria-label="Coordonnées Socemala SNC">
+          <h3>Coordonnées</h3>
+          <dl>
+            <div>
+              <dt>Adresse</dt>
+              <dd>Rue des Deux Tilleuls 9, 4630 Soumagne</dd>
+            </div>
+            <div>
+              <dt>Téléphone fixe</dt>
+              <dd><a href="tel:+3243776639">+32 4 377 66 39</a></dd>
+            </div>
+            <div>
+              <dt>Mobile</dt>
+              <dd><a href="tel:+32475573672">+32 475 57 36 72</a></dd>
+            </div>
+            <div>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:info@socemala.be">info@socemala.be</a></dd>
+            </div>
+            <div>
+              <dt>TVA</dt>
+              <dd>BE0698563514</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© Socemala SNC — Rue des Deux Tilleuls 9, 4630 Soumagne</span>
+      <span>TVA BE0698563514 · Maintenance &amp; lubrification industrielle</span>
+    </div>
+  </footer>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="socemala-snc-soumagne" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=socemala-snc-soumagne" data-cta-label="WhatsApp / Tél : +33 6 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Socemala SNC", "ctaLabel": "WhatsApp / Tél : +33 6 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=socemala-snc-soumagne", "slug": "socemala-snc-soumagne"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>
