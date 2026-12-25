@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ACOMPTAX Belgique | Expert-comptable certifié à Wavre &amp; Bruxelles</title>
+  <meta name="description" content="ACOMPTAX Belgique à Wavre et Bruxelles : service intégré en comptabilité, fiscalité, finance, juridique et gestion pour sociétés, professions libérales, particuliers et secteur non marchand.">
+  <meta property="og:title" content="ACOMPTAX Belgique — Le partenaire de votre réussite">
+  <meta property="og:description" content="Cabinet d'expert-comptable certifié à Wavre (Brabant Wallon) et Bruxelles. Comptabilité digitale, dépôt BNB, fiscalité et conseil.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "ACOMPTAX Belgique",
+    "description": "Cabinet d'expert-comptable certifié à Wavre et Bruxelles : comptabilité, fiscalité, finance, juridique et gestion.",
+    "email": "info@acomptax.be",
+    "telephone": "+32 471 94 15 69",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "8 Avenue Molière Bte 1",
+      "postalCode": "1300",
+      "addressLocality": "Wavre",
+      "addressCountry": "BE"
+    },
+    "areaServed": ["Wavre", "Brabant Wallon", "Bruxelles"],
+    "openingHours": ["Mo-Fr 09:00-17:00"]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #F5F7FA;
+      --surface: #FFFFFF;
+      --sapphire: #13263E;
+      --sapphire-dark: #0D1B2D;
+      --gold: #B88E3D;
+      --gold-dark: #8F6D2A;
+      --ink: #1B2430;
+      --muted: #4E5B6B;
+      --rule: #DCE2EA;
+      --font-display: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1180px;
+      --radius: 4px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.62;
+      background: var(--bg);
+      color: var(--ink);
+      overflow-x: clip;
+    }
+
+    img, svg {
+      display: block;
+      max-inline-size: 100%;
+    }
+
+    a {
+      color: var(--sapphire);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    :where(a:any-link, button, input, textarea, select):focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link:focus-visible {
+      position: fixed;
+      inset-block-start: 1rem;
+      inset-inline-start: 1rem;
+      z-index: 100;
+      background: var(--gold);
+      color: var(--sapphire-dark);
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .container {
+      inline-size: min(100% - 2.5rem, var(--max));
+      margin-inline: auto;
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--sapphire);
+      color: #FFFFFF;
+      border-block-end: 2px solid var(--gold);
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: safe center;
+      justify-content: space-between;
+      gap: 0.85rem 1.5rem;
+      padding-block: 0.85rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #FFFFFF;
+    }
+
+    .brand-mark {
+      inline-size: 40px;
+      block-size: 40px;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      color: #E0C178;
+      font-weight: 600;
+      margin-block-start: 0.12rem;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.2rem 1.4rem;
+    }
+
+    nav a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      color: #E6ECF4;
+      text-decoration: none;
+      font-size: 0.93rem;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #E0C178;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-block-size: 46px;
+      padding: 0.65rem 1.35rem;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      font-family: var(--font-display);
+      font-size: 0.93rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--sapphire-dark);
+    }
+
+    .btn-gold:hover {
+      background: #CFA54D;
+    }
+
+    .btn-primary {
+      background: var(--sapphire);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-dark);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--sapphire);
+      border-color: var(--sapphire);
+    }
+
+    .btn-secondary:hover {
+      background: #E8EDF3;
+    }
+
+    /* Hero */
+    .hero {
+      padding-block: clamp(3rem, 2.2rem + 3.6vw, 4.85rem);
+      background: var(--surface);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: clamp(2rem, 4vw, 4.25rem);
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.85rem;
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.05rem, 1.48rem + 2.3vw, 3.35rem);
+      line-height: 1.09;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+      color: var(--sapphire-dark);
+      margin: 0 0 0.8rem;
+    }
+
+    .slogan {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--gold-dark);
+      margin: 0 0 1rem;
+    }
+
+    .hero-lead {
+      font-size: 1.04rem;
+      color: var(--muted);
+      max-inline-size: 52ch;
+      margin: 0 0 1.85rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem 1rem;
+      margin-block-end: 2rem;
+    }
+
+    .values-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem 1.5rem;
+      padding-block-start: 1.25rem;
+      border-block-start: 1px solid var(--rule);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--sapphire);
+    }
+
+    /* 5-pole SVG card */
+    .wheel-card {
+      background: var(--sapphire);
+      color: #FFFFFF;
+      border-radius: var(--radius);
+      padding: clamp(1.35rem, 2.2vw, 2rem);
+      border-block-start: 3px solid var(--gold);
+      min-inline-size: 0;
+    }
+
+    .wheel-title {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #E0C178;
+      margin: 0 0 0.85rem;
+    }
+
+    .wheel-svg {
+      inline-size: 100%;
+      block-size: auto;
+      aspect-ratio: 420 / 280;
+    }
+
+    /* Sections */
+    .section {
+      padding-block: clamp(3rem, 2.2rem + 3vw, 4.75rem);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .section-white {
+      background: var(--surface);
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 1.32rem + 1.3vw, 2.35rem);
+      line-height: 1.15;
+      font-weight: 700;
+      color: var(--sapphire-dark);
+      margin: 0 0 0.7rem;
+    }
+
+    h3 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      line-height: 1.28;
+      font-weight: 600;
+      color: var(--sapphire-dark);
+      margin: 0 0 0.45rem;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-inline-size: 58ch;
+      margin: 0 0 2.1rem;
+    }
+
+    .cards-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: 1.15rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-block-start: 3px solid var(--sapphire);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      min-inline-size: 0;
+    }
+
+    .card.gold-top {
+      border-block-start-color: var(--gold);
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .check-list {
+      list-style: none;
+      margin: 1rem 0 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: 0.75rem 1.5rem;
+    }
+
+    .check-list li {
+      padding-inline-start: 1.25rem;
+      position: relative;
+      font-size: 0.96rem;
+      color: var(--ink);
+    }
+
+    .check-list li::before {
+      content: "▪";
+      position: absolute;
+      inset-inline-start: 0;
+      color: var(--gold-dark);
+      font-weight: 700;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: start;
+    }
+
+    .info-box {
+      background: var(--sapphire);
+      color: #E6ECF4;
+      border-radius: var(--radius);
+      padding: clamp(1.5rem, 2.5vw, 2.1rem);
+      border-block-start: 3px solid var(--gold);
+    }
+
+    .info-box h3 {
+      color: #FFFFFF;
+      margin-block-end: 0.75rem;
+    }
+
+    .info-box address {
+      font-style: normal;
+      line-height: 1.8;
+      margin-block-end: 1.2rem;
+    }
+
+    .info-box a {
+      color: #E0C178;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .info-box a:hover {
+      text-decoration: underline;
+    }
+
+    .hours-table {
+      inline-size: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    .hours-table th,
+    .hours-table td {
+      text-align: start;
+      padding-block: 0.45rem;
+      border-block-end: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .hours-table th {
+      color: #FFFFFF;
+      padding-inline-end: 1rem;
+    }
+
+    .form-box {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      padding: clamp(1.5rem, 2.5vw, 2.1rem);
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      margin-block-end: 0.95rem;
+    }
+
+    label {
+      font-size: 0.87rem;
+      font-weight: 600;
+      color: var(--sapphire-dark);
+    }
+
+    input, select, textarea {
+      inline-size: 100%;
+      min-block-size: 46px;
+      padding: 0.65rem 0.8rem;
+      border: 1px solid #C5CED8;
+      border-radius: var(--radius);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      color: var(--ink);
+      background: #FFFFFF;
+    }
+
+    textarea {
+      min-block-size: 112px;
+      resize: vertical;
+    }
+
+    .form-status {
+      margin-block-start: 0.9rem;
+      font-size: 0.92rem;
+      color: var(--sapphire);
+      font-weight: 600;
+      min-block-size: 1.4em;
+    }
+
+    footer {
+      background: var(--sapphire-dark);
+      color: #C7D1DE;
+      padding-block: 2.3rem 5.5rem;
+      font-size: 0.89rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.25rem 2.5rem;
+    }
+
+    footer strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      color: #FFFFFF;
+      margin-block-end: 0.2rem;
+    }
+
+    footer a {
+      color: #E0C178;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        inline-size: min(100% - 1.75rem, var(--max));
+      }
+
+      .site-header {
+        position: static;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu-principal" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <polygon points="20,4 37,35 3,35" fill="none" stroke="#B88E3D" stroke-width="2.5"/>
+          <polygon points="20,14 29,31 11,31" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+        </svg>
+        <span>
+          <span class="brand-name">ACOMPTAX Belgique</span>
+          <span class="brand-sub">Expert-comptable certifié · Wavre</span>
+        </span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="#comptabilite">Services</a></li>
+          <li><a href="#clients">Clients</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn btn-gold" href="#contact">Première rencontre</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Wavre (Brabant Wallon) &amp; Bruxelles</p>
+          <h1>ACOMPTAX Belgique</h1>
+          <p class="slogan">« Le partenaire de votre réussite »</p>
+          <p class="hero-lead">
+            Un service intégré en comptabilité, fiscalité, finance, juridique et gestion, appuyé par des outils en ligne modernes pour accompagner votre entreprise à chaque phase de son évolution.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Rencontre sans engagement</a>
+            <a class="btn btn-secondary" href="tel:+32471941569">+32 471 94 15 69</a>
+          </div>
+          <div class="values-row">
+            <span>Qualité</span>
+            <span>Précision</span>
+            <span>Ponctualité</span>
+            <span>Déontologie &amp; confidentialité</span>
+          </div>
+        </div>
+
+        <aside class="wheel-card" aria-label="Service intégré en 5 pôles">
+          <p class="wheel-title">Un service intégré à 360°</p>
+          <svg class="wheel-svg" viewBox="0 0 420 280" role="img" aria-label="Schéma des 5 pôles intégrés d'ACOMPTAX Belgique : comptabilité, fiscalité, finance, juridique et gestion">
+            <circle cx="210" cy="140" r="96" fill="none" stroke="rgba(184,142,61,0.35)" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <polygon points="210,48 308,118 272,226 148,226 112,118" fill="rgba(184,142,61,0.12)" stroke="#B88E3D" stroke-width="1.5"/>
+            <circle cx="210" cy="140" r="36" fill="#B88E3D"/>
+            <text x="210" y="137" text-anchor="middle" fill="#0D1B2D" font-family="Outfit, sans-serif" font-size="11.5" font-weight="700">ACOMPTAX</text>
+            <text x="210" y="151" text-anchor="middle" fill="#0D1B2D" font-family="Plus Jakarta Sans, sans-serif" font-size="9" font-weight="600">INTÉGRÉ</text>
+
+            <text x="210" y="34" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="12" font-weight="600">Comptabilité</text>
+            <text x="352" y="122" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="12" font-weight="600">Fiscalité</text>
+            <text x="296" y="250" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="12" font-weight="600">Finance</text>
+            <text x="124" y="250" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="12" font-weight="600">Juridique</text>
+            <text x="66" y="122" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, sans-serif" font-size="12" font-weight="600">Gestion</text>
+          </svg>
+        </aside>
+      </div>
+    </section>
+
+    <section id="comptabilite" class="section">
+      <div class="container">
+        <p class="eyebrow">Comptabilité &amp; BNB</p>
+        <h2>Faire de votre comptabilité un véritable outil de gestion</h2>
+        <p class="section-intro">
+          Nous remplissons vos obligations légales dans le respect des normes comptables tout en vous déchargeant des tâches administratives grâce à nos outils en ligne.
+        </p>
+
+        <ul class="check-list">
+          <li>Tenue complète de votre comptabilité</li>
+          <li>Déclarations TVA et suivi des déclarations fiscales</li>
+          <li>Situations périodiques présentées au dirigeant</li>
+          <li>Bilan et compte de résultat</li>
+          <li>Comptes annuels et dépôt à la Banque Nationale de Belgique (BNB)</li>
+          <li>Liasse fiscale et états financiers</li>
+          <li>Outils en ligne et méthodes orientées nouvelles technologies</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="clients" class="section section-white">
+      <div class="container">
+        <p class="eyebrow">Profils accompagnés</p>
+        <h2>Des solutions adaptées à chaque structure</h2>
+        <p class="section-intro">
+          De la constitution de société à la déclaration fiscale personnelle, ACOMPTAX adapte son accompagnement à vos objectifs.
+        </p>
+
+        <ul class="cards-grid">
+          <li class="card gold-top">
+            <h3>Les Sociétés</h3>
+            <p>Accompagnement au jour le jour depuis la constitution et tout au long de l'évolution, en complément des notaires et avocats.</p>
+          </li>
+          <li class="card">
+            <h3>Sociétés personnelles &amp; Professions libérales</h3>
+            <p>Service « tout en un » couvrant l'ensemble des obligations fiscales et l'organisation optimale des revenus et charges.</p>
+          </li>
+          <li class="card">
+            <h3>Les Particuliers</h3>
+            <p>Préparation et introduction des déclarations fiscales IPP et TVA, y compris en cas d'expatriation ou de revenus étrangers.</p>
+          </li>
+          <li class="card gold-top">
+            <h3>Secteurs non marchands</h3>
+            <p>Accompagnement dédié pour sécuriser votre statut et tirer pleinement parti des avantages fiscaux applicables.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <aside class="info-box">
+          <h3>Cabinet de Wavre</h3>
+          <address>
+            ACOMPTAX Belgique<br>
+            8 Avenue Molière Bte 1<br>
+            1300 Wavre<br>
+            Tél. : <a href="tel:+32471941569">+32 471 94 15 69</a><br>
+            E-mail : <a href="mailto:info@acomptax.be">info@acomptax.be</a><br>
+            Présent à Bruxelles et dans le Brabant Wallon
+          </address>
+
+          <table class="hours-table">
+            <caption class="visually-hidden">Horaires d'ouverture d'ACOMPTAX Belgique</caption>
+            <tbody>
+              <tr>
+                <th scope="row">Lundi – Vendredi</th>
+                <td>9h00 – 17h00</td>
+              </tr>
+            </tbody>
+          </table>
+        </aside>
+
+        <div class="form-box">
+          <h3>Une première rencontre sans engagement</h3>
+          <p class="section-intro" style="margin-block-end: 1.25rem; font-size: 0.94rem;">
+            Écrivez-nous ou appelez le <a href="tel:+32471941569">+32 471 94 15 69</a>.
+          </p>
+          <form id="acx-form" novalidate>
+            <div class="field">
+              <label for="ac-name">Nom et prénom</label>
+              <input id="ac-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="ac-email">E-mail</label>
+              <input id="ac-email" name="email" type="email" inputmode="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="ac-topic">Votre profil</label>
+              <select id="ac-topic" name="topic">
+                <option value="Société">Société</option>
+                <option value="Société personnelle / Profession libérale">Société personnelle / Profession libérale</option>
+                <option value="Particulier / Expatriation">Particulier / Expatriation</option>
+                <option value="Secteur non marchand">Secteur non marchand</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ac-message">Votre message</label>
+              <textarea id="ac-message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+            <p id="ac-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>ACOMPTAX Belgique</strong>
+        <span>Cabinet d'expert-comptable certifié · Brabant Wallon &amp; Bruxelles</span>
+      </div>
+      <div>
+        8 Avenue Molière Bte 1, 1300 Wavre<br>
+        <a href="tel:+32471941569">+32 471 94 15 69</a> · <a href="mailto:info@acomptax.be">info@acomptax.be</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById("acx-form");
+      var status = document.getElementById("ac-status");
+      if (!form || !status) return;
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+          status.textContent = "Veuillez renseigner votre nom, votre e-mail et votre message.";
+          form.reportValidity();
+          return;
+        }
+        status.textContent = "Démonstration interactive : contactez directement ACOMPTAX Belgique au +32 471 94 15 69 ou à info@acomptax.be.";
+        form.reset();
+      });
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="acomptax-belgique-wavre" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=acomptax-belgique-wavre" data-cta-label="WhatsApp / Tél : +33 6 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "ACOMPTAX Belgique", "ctaLabel": "WhatsApp / Tél : +33 6 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=acomptax-belgique-wavre", "slug": "acomptax-belgique-wavre"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

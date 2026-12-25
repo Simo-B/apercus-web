@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CEAGE - Fiduciaire | Bureau comptable agréé ITAA à Marcinelle (Charleroi)</title>
+  <meta name="description" content="CEAGE - Fiduciaire à Marcinelle (Charleroi), agréée ITAA : comptabilité, création de société, business plans, dossiers crédits, primes et subsides pour starters, indépendants et PME.">
+  <meta property="og:title" content="CEAGE - Fiduciaire — Marcinelle (Charleroi)">
+  <meta property="og:description" content="Plus de 25 ans d'expérience en comptabilité et accompagnement bancaire des entreprises. Missions forfaitaires ou ponctuelles à Marcinelle (Charleroi).">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "CEAGE - Fiduciaire",
+    "description": "Bureau comptable SNC agréé ITAA à Marcinelle (Charleroi) : comptabilité, création de société, business plans, dossiers crédits, primes et subsides.",
+    "email": "compta@ceage-fiduciaire.be",
+    "telephone": "+32 71 36 11 84",
+    "vatID": "BE0472441270",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rue de l'Ange 29M2",
+      "postalCode": "6001",
+      "addressLocality": "Marcinelle (Charleroi)",
+      "addressCountry": "BE"
+    },
+    "areaServed": "Charleroi"
+  }
+  </script>
+  <style>
+    :root {
+      --paper: #F9F8F5;
+      --surface: #FFFFFF;
+      --steel: #17222D;
+      --steel-soft: #233344;
+      --bronze: #9B6A2F;
+      --bronze-dark: #7A5222;
+      --ink: #1C232A;
+      --muted: #505B66;
+      --rule: #DDD8CE;
+      --font-serif: "Libre Baskerville", Georgia, "Times New Roman", serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1180px;
+      --radius: 3px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.65;
+      background: var(--paper);
+      color: var(--ink);
+      overflow-x: clip;
+    }
+
+    img, svg {
+      display: block;
+      max-inline-size: 100%;
+    }
+
+    a {
+      color: var(--bronze-dark);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    :where(a:any-link, button, input, textarea, select):focus-visible {
+      outline: 3px solid var(--bronze);
+      outline-offset: 3px;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link:focus-visible {
+      position: fixed;
+      inset-block-start: 1rem;
+      inset-inline-start: 1rem;
+      z-index: 100;
+      background: var(--steel);
+      color: #FFFFFF;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .container {
+      inline-size: min(100% - 2.5rem, var(--max));
+      margin-inline: auto;
+    }
+
+    /* Header */
+    .topbar {
+      background: var(--steel);
+      color: #DFE4EA;
+      font-size: 0.82rem;
+    }
+
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.4rem 1.5rem;
+      padding-block: 0.5rem;
+    }
+
+    .topbar a {
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .topbar a:hover {
+      text-decoration: underline;
+    }
+
+    .site-header {
+      background: var(--surface);
+      border-block-end: 1px solid var(--rule);
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: safe center;
+      justify-content: space-between;
+      gap: 0.85rem 1.5rem;
+      padding-block: 0.85rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      text-decoration: none;
+      color: var(--steel);
+    }
+
+    .brand-mark {
+      inline-size: 46px;
+      block-size: 42px;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      color: var(--bronze-dark);
+      font-weight: 700;
+      margin-block-start: 0.12rem;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.2rem 1.4rem;
+    }
+
+    nav a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.93rem;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: var(--bronze-dark);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-block-size: 46px;
+      padding: 0.65rem 1.35rem;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      font-family: var(--font-sans);
+      font-size: 0.93rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+    }
+
+    .btn-primary {
+      background: var(--steel);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--bronze-dark);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--steel);
+      border-color: var(--steel);
+    }
+
+    .btn-secondary:hover {
+      background: #ECE9E2;
+    }
+
+    /* Hero */
+    .hero {
+      padding-block: clamp(3rem, 2.2rem + 3.6vw, 5rem);
+      border-block-end: 1px solid var(--rule);
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--paper) 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+      gap: clamp(2rem, 4vw, 4.25rem);
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.85rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--bronze-dark);
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 1.45rem + 2.2vw, 3.2rem);
+      line-height: 1.14;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+      color: var(--steel);
+      margin: 0 0 1.1rem;
+    }
+
+    .hero-lead {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-inline-size: 54ch;
+      margin: 0 0 1.85rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem 1rem;
+      margin-block-end: 2rem;
+    }
+
+    .facts-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin: 0;
+      padding-block-start: 1.35rem;
+      border-block-start: 1px solid var(--rule);
+    }
+
+    .facts-row dt {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-block-end: 0.15rem;
+    }
+
+    .facts-row dd {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--steel);
+    }
+
+    /* Differentiator SVG panel */
+    .pillars-panel {
+      background: var(--steel);
+      color: #F4F2EE;
+      border-radius: var(--radius);
+      padding: clamp(1.4rem, 2.2vw, 2rem);
+      border-block-start: 3px solid var(--bronze);
+      min-inline-size: 0;
+    }
+
+    .pillars-panel-title {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      color: #FFFFFF;
+      margin: 0 0 0.9rem;
+    }
+
+    .pillars-svg {
+      inline-size: 100%;
+      block-size: auto;
+      aspect-ratio: 420 / 264;
+    }
+
+    .pillars-foot {
+      margin: 0.9rem 0 0;
+      padding-block-start: 0.85rem;
+      border-block-start: 1px solid rgba(255, 255, 255, 0.15);
+      font-size: 0.84rem;
+      color: #CBD3DC;
+    }
+
+    /* Sections */
+    .section {
+      padding-block: clamp(3rem, 2.2rem + 3vw, 4.75rem);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .section-white {
+      background: var(--surface);
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.6rem, 1.3rem + 1.25vw, 2.3rem);
+      line-height: 1.2;
+      font-weight: 700;
+      color: var(--steel);
+      margin: 0 0 0.7rem;
+    }
+
+    h3 {
+      font-family: var(--font-serif);
+      font-size: 1.16rem;
+      line-height: 1.3;
+      font-weight: 700;
+      color: var(--steel);
+      margin: 0 0 0.45rem;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-inline-size: 58ch;
+      margin: 0 0 2.1rem;
+    }
+
+    .profiles-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      list-style: none;
+      margin: 0 0 2rem;
+      padding: 0;
+    }
+
+    .profiles-bar li {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-inline-start: 3px solid var(--bronze);
+      padding: 0.4rem 0.9rem;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--steel);
+    }
+
+    .skills-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+      gap: 1.15rem;
+    }
+
+    .skill-card {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-block-start: 2px solid var(--steel);
+      border-radius: var(--radius);
+      padding: 1.4rem;
+      min-inline-size: 0;
+    }
+
+    .skill-card:first-child {
+      border-block-start-color: var(--bronze);
+    }
+
+    .skill-num {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--bronze-dark);
+      margin-block-end: 0.4rem;
+    }
+
+    .skill-card p {
+      margin: 0;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    /* Direction band */
+    .dir-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: start;
+    }
+
+    .dir-quote {
+      border-inline-start: 3px solid var(--bronze);
+      padding-inline-start: 1.4rem;
+      margin: 0;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.2rem, 1.02rem + 0.75vw, 1.55rem);
+      line-height: 1.48;
+      color: var(--steel);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: start;
+    }
+
+    .info-panel {
+      background: var(--steel);
+      color: #E2E7EC;
+      padding: clamp(1.5rem, 2.5vw, 2.1rem);
+      border-radius: var(--radius);
+      border-block-start: 3px solid var(--bronze);
+    }
+
+    .info-panel h3 {
+      color: #FFFFFF;
+      margin-block-end: 0.75rem;
+    }
+
+    .info-panel address {
+      font-style: normal;
+      line-height: 1.8;
+      margin-block-end: 1.15rem;
+    }
+
+    .info-panel a {
+      color: #FFFFFF;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .info-panel a:hover {
+      text-decoration: underline;
+    }
+
+    .legal-block {
+      padding-block-start: 1rem;
+      border-block-start: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 0.84rem;
+      color: #C3CCD5;
+      margin: 0;
+    }
+
+    .form-box {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      padding: clamp(1.5rem, 2.5vw, 2.1rem);
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      margin-block-end: 0.95rem;
+    }
+
+    label {
+      font-size: 0.87rem;
+      font-weight: 600;
+      color: var(--steel);
+    }
+
+    input, select, textarea {
+      inline-size: 100%;
+      min-block-size: 46px;
+      padding: 0.65rem 0.8rem;
+      border: 1px solid #C6C0B4;
+      border-radius: var(--radius);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      color: var(--ink);
+      background: #FFFFFF;
+    }
+
+    textarea {
+      min-block-size: 112px;
+      resize: vertical;
+    }
+
+    .form-status {
+      margin-block-start: 0.9rem;
+      font-size: 0.92rem;
+      color: var(--bronze-dark);
+      font-weight: 600;
+      min-block-size: 1.4em;
+    }
+
+    footer {
+      background: var(--steel);
+      color: #C8D1DA;
+      padding-block: 2.3rem 5.5rem;
+      font-size: 0.87rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.25rem 2.5rem;
+    }
+
+    footer strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      color: #FFFFFF;
+      margin-block-end: 0.2rem;
+    }
+
+    footer a {
+      color: #FFFFFF;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .dir-grid,
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        inline-size: min(100% - 1.75rem, var(--max));
+      }
+
+      .site-header {
+        position: static;
+      }
+
+      .facts-row {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu-principal" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Marcinelle (Charleroi) · ITAA 50.232.660 · TVA BE 0472.441.270</span>
+      <span><a href="tel:+3271361184">071 36 11 84</a> · <a href="mailto:compta@ceage-fiduciaire.be">compta@ceage-fiduciaire.be</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil">
+        <svg class="brand-mark" viewBox="0 0 46 42" aria-hidden="true">
+          <rect x="1" y="1" width="44" height="40" rx="2" fill="#17222D"/>
+          <line x1="8" y1="31" x2="38" y2="31" stroke="#9B6A2F" stroke-width="2"/>
+          <text x="23" y="25" text-anchor="middle" fill="#FFFFFF" font-family="Libre Baskerville, Georgia, serif" font-size="10.5" font-weight="700" letter-spacing="0.4">CEAGE</text>
+        </svg>
+        <span>
+          <span class="brand-name">CEAGE - Fiduciaire</span>
+          <span class="brand-sub">Société en Nom Collectif · ITAA</span>
+        </span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#direction">Approche</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn btn-primary" href="#contact">Nous contacter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Marcinelle (Charleroi) · Agréée ITAA</p>
+          <h1>CEAGE - Fiduciaire, conseil comptable et financier à Charleroi</h1>
+          <p class="hero-lead">
+            Un lien direct avec votre gérant Dominique Deville (plus de 25 ans d'expérience, ancien cadre bancaire entreprises) pour accompagner starters, indépendants et PME dans la durée ou en mission ponctuelle.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Demander un entretien</a>
+            <a class="btn btn-secondary" href="tel:+3271361184">071 36 11 84</a>
+          </div>
+          <dl class="facts-row">
+            <div>
+              <dt>Expérience</dt>
+              <dd>25+ ans</dd>
+            </div>
+            <div>
+              <dt>Agrément ITAA</dt>
+              <dd>50.232.660</dd>
+            </div>
+            <div>
+              <dt>Formules</dt>
+              <dd>Forfait / Ponctuel</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="pillars-panel" aria-label="Nos trois atouts">
+          <h2 class="pillars-panel-title">Une comptabilité proche de vos décisions financières</h2>
+          <svg class="pillars-svg" viewBox="0 0 420 264" role="img" aria-label="Les 3 piliers de CEAGE - Fiduciaire : expertise bancaire et crédits, mission forfaitaire ou ponctuelle, et outil informatique poussé">
+            <rect x="16" y="18" width="388" height="66" rx="3" fill="#233344" stroke="rgba(155,106,47,0.55)" stroke-width="1"/>
+            <rect x="16" y="18" width="5" height="66" fill="#9B6A2F"/>
+            <text x="38" y="45" fill="#FFFFFF" font-family="Libre Baskerville, Georgia, serif" font-size="13.5" font-weight="700">Expertise bancaire &amp; crédits</text>
+            <text x="38" y="66" fill="#CBD3DC" font-family="Inter, sans-serif" font-size="11.5">Business plans, dossiers crédits et montages financiers</text>
+
+            <rect x="16" y="99" width="388" height="66" rx="3" fill="#233344" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+            <rect x="16" y="99" width="5" height="66" fill="#FFFFFF"/>
+            <text x="38" y="126" fill="#FFFFFF" font-family="Libre Baskerville, Georgia, serif" font-size="13.5" font-weight="700">Mission forfaitaire ou ponctuelle</text>
+            <text x="38" y="147" fill="#CBD3DC" font-family="Inter, sans-serif" font-size="11.5">Assistance récurrente cadrée ou intervention ciblée</text>
+
+            <rect x="16" y="180" width="388" height="66" rx="3" fill="#233344" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+            <rect x="16" y="180" width="5" height="66" fill="#9B6A2F"/>
+            <text x="38" y="207" fill="#FFFFFF" font-family="Libre Baskerville, Georgia, serif" font-size="13.5" font-weight="700">Outil informatique poussé</text>
+            <text x="38" y="228" fill="#CBD3DC" font-family="Inter, sans-serif" font-size="11.5">Suivi clair et réactif de chaque dossier en direct</text>
+          </svg>
+          <p class="pillars-foot">
+            RPM Charleroi · TVA BE 0472.441.270 · Dominique Deville (ITAA 10.431.540)
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services" class="section section-white">
+      <div class="container">
+        <p class="eyebrow">Compétences clés</p>
+        <h2>Sept domaines d'intervention autour de votre activité</h2>
+        <p class="section-intro">
+          Chaque collaboration s'appuie sur une analyse précise de votre structure et de vos attentes, avec un réseau de spécialistes mobilisable selon les dossiers.
+        </p>
+
+        <ul class="profiles-bar" aria-label="Profils accompagnés">
+          <li>Starters</li>
+          <li>Indépendants</li>
+          <li>PME &amp; Sociétés</li>
+        </ul>
+
+        <ul class="skills-grid">
+          <li class="skill-card">
+            <span class="skill-num">01</span>
+            <h3>Création de société</h3>
+            <p>Accompagnement structuré lors du lancement de votre activité et choix adaptés à votre projet.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-num">02</span>
+            <h3>Élaboration de business plans</h3>
+            <p>Mise en forme financière claire et réaliste pour appuyer vos démarches auprès des partenaires.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-num">03</span>
+            <h3>Introduction de dossiers crédits</h3>
+            <p>Préparation rigoureuse des demandes de financement appuyée par l'expérience bancaire du gérant.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-num">04</span>
+            <h3>Recherche de primes et subsides</h3>
+            <p>Identification des aides et dispositifs accessibles selon la nature de votre entreprise.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-num">05</span>
+            <h3>Montages financiers</h3>
+            <p>Structuration adaptée aux objectifs de l'indépendant, de la société, de ses administrateurs et actionnaires.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-num">06</span>
+            <h3>Relations avec les organismes financiers</h3>
+            <p>Interlocuteur expérimenté pour dialoguer efficacement avec les banques et partenaires financiers.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-num">07</span>
+            <h3>Utilisation poussée de l'outil informatique</h3>
+            <p>Traitement structuré permettant une vision complète et actualisée de chaque dossier.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="direction" class="section">
+      <div class="container dir-grid">
+        <blockquote class="dir-quote">
+          « Une comptabilité responsable et efficace passe par un lien direct avec le client, un sens de l'écoute et de l'échange. »
+        </blockquote>
+        <div>
+          <p class="eyebrow">Votre interlocuteur</p>
+          <h2>Une structure à taille humaine appuyée par un réseau de spécialistes</h2>
+          <p style="margin: 0 0 1rem; color: var(--muted);">
+            Démarrée en complément d'une fonction de cadre bancaire au service des entreprises, l'activité comptable de CEAGE - Fiduciaire s'exerce aujourd'hui à temps plein sous la direction de <strong>Dominique Deville</strong>.
+          </p>
+          <p style="margin: 0; color: var(--muted);">
+            Cette proximité garantit une connaissance directe de chaque dossier, complétée au besoin par des spécialistes issus de son carnet d'adresses.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-white">
+      <div class="container contact-grid">
+        <aside class="info-panel">
+          <h3>Bureau de Marcinelle</h3>
+          <address>
+            CEAGE - Fiduciaire<br>
+            Rue de l'Ange 29M2<br>
+            6001 Marcinelle (Charleroi)<br>
+            Tél. : <a href="tel:+3271361184">071 36 11 84</a><br>
+            GSM : <a href="tel:+32476272355">0476 27 23 55</a><br>
+            E-mail : <a href="mailto:compta@ceage-fiduciaire.be">compta@ceage-fiduciaire.be</a>
+          </address>
+          <p class="legal-block">
+            Société en Nom Collectif · RPM Charleroi<br>
+            TVA : BE 0472.441.270<br>
+            Agrégation ITAA : Dominique Deville 10.431.540 · CEAGE - Fiduciaire 50.232.660
+          </p>
+        </aside>
+
+        <div class="form-box">
+          <h3>Poser une question ou convenir d'un échange</h3>
+          <p class="section-intro" style="margin-block-end: 1.25rem; font-size: 0.94rem;">
+            Réponse directe par téléphone ou par e-mail à <a href="mailto:compta@ceage-fiduciaire.be">compta@ceage-fiduciaire.be</a>.
+          </p>
+          <form id="ceage-form" novalidate>
+            <div class="field">
+              <label for="cg-name">Nom et prénom</label>
+              <input id="cg-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="cg-email">E-mail</label>
+              <input id="cg-email" name="email" type="email" inputmode="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="cg-topic">Objet</label>
+              <select id="cg-topic" name="topic">
+                <option value="Mission récurrente forfaitaire">Mission récurrente forfaitaire</option>
+                <option value="Création de société / Business plan">Création de société / Business plan</option>
+                <option value="Dossier crédit / Montage financier">Dossier crédit / Montage financier</option>
+                <option value="Mission ponctuelle">Mission ponctuelle</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cg-message">Votre message</label>
+              <textarea id="cg-message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+            <p id="cg-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>CEAGE - Fiduciaire</strong>
+        <span>SNC · ITAA 50.232.660 · RPM Charleroi · TVA BE 0472.441.270</span>
+      </div>
+      <div>
+        Rue de l'Ange 29M2, 6001 Marcinelle (Charleroi)<br>
+        <a href="tel:+3271361184">071 36 11 84</a> · <a href="mailto:compta@ceage-fiduciaire.be">compta@ceage-fiduciaire.be</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById("ceage-form");
+      var status = document.getElementById("cg-status");
+      if (!form || !status) return;
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+          status.textContent = "Veuillez renseigner votre nom, votre e-mail et votre message.";
+          form.reportValidity();
+          return;
+        }
+        status.textContent = "Démonstration interactive : contactez directement CEAGE - Fiduciaire au 071 36 11 84 ou à compta@ceage-fiduciaire.be.";
+        form.reset();
+      });
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="ceage-fiduciaire-charleroi" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=ceage-fiduciaire-charleroi" data-cta-label="WhatsApp / Tél : +33 6 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "CEAGE - Fiduciaire", "ctaLabel": "WhatsApp / Tél : +33 6 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=ceage-fiduciaire-charleroi", "slug": "ceage-fiduciaire-charleroi"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

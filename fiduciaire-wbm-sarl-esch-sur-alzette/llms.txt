@@ -1,0 +1,14 @@
+# Fiduciaire WBM Sàrl
+
+> Fiduciaire WBM
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Esch-sur-Alzette
+- Site officiel : https://www.fidwbm.lu/
+
+## Contact
+- Adresse : 69, rue de la Libération, L-4210 Esch-sur-Alzette
+- Téléphone : (+352) 26 54 63-1
+- Email : contact@fidwbm.lu

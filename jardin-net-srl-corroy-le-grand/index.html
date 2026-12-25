@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jardin-Net SRL | Paysagiste &amp; terrains de sport à Corroy-le-Grand (depuis 1970)</title>
+  <meta name="description" content="Jardin-Net SRL à Corroy-le-Grand (Brabant Wallon) depuis 1970 : création et entretien de jardins, parcs, espaces verts et terrains de sport (Sport &amp; Gazon) en Wallonie et à Bruxelles.">
+  <meta property="og:title" content="Jardin-Net SRL — Paysagiste en Belgique depuis 1970">
+  <meta property="og:description" content="Deux expertises, un même engagement : créer des extérieurs sur mesure, vivants et durables. Jardin-Net et Sport &amp; Gazon en Brabant Wallon, Bruxelles et Wallonie.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Jardin-Net SRL",
+    "description": "Paysagiste en Belgique depuis 1970. Aménagement, création de jardins, entretien d'espaces verts et terrains de sport en Brabant Wallon, à Bruxelles et en Wallonie.",
+    "email": "info@jardin-net.be",
+    "telephone": "+32 10 81 24 38",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rue des Corbeaux 26A",
+      "postalCode": "1325",
+      "addressLocality": "Corroy-le-Grand",
+      "addressCountry": "BE"
+    },
+    "areaServed": ["Brabant Wallon", "Bruxelles", "Wallonie"],
+    "openingHours": ["Mo-Fr 07:00-15:30"]
+  }
+  </script>
+  <style>
+    :root {
+      --cream: #F7F5EF;
+      --cream-deep: #EDE8DC;
+      --surface: #FFFFFF;
+      --moss: #1E3528;
+      --moss-dark: #14241B;
+      --terracotta: #C4633E;
+      --terracotta-dark: #9D4A2B;
+      --ink: #1F2621;
+      --muted: #525E55;
+      --rule: #DFDBD0;
+      --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+      --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1180px;
+      --radius: 4px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--cream);
+      color: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.64;
+      background: var(--cream);
+      color: var(--ink);
+      overflow-x: clip;
+    }
+
+    img, svg {
+      display: block;
+      max-inline-size: 100%;
+    }
+
+    a {
+      color: var(--terracotta-dark);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    :where(a:any-link, button, input, textarea, select):focus-visible {
+      outline: 3px solid var(--terracotta);
+      outline-offset: 3px;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link:focus-visible {
+      position: fixed;
+      inset-block-start: 1rem;
+      inset-inline-start: 1rem;
+      z-index: 100;
+      background: var(--moss);
+      color: #FFFFFF;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .container {
+      inline-size: min(100% - 2.5rem, var(--max));
+      margin-inline: auto;
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--surface);
+      border-block-end: 1px solid var(--rule);
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: safe center;
+      justify-content: space-between;
+      gap: 0.85rem 1.5rem;
+      padding-block: 0.85rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      text-decoration: none;
+      color: var(--moss);
+    }
+
+    .brand-mark {
+      inline-size: 38px;
+      block-size: 38px;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.28rem;
+      font-weight: 600;
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--terracotta-dark);
+      font-weight: 700;
+      margin-block-start: 0.12rem;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.2rem 1.4rem;
+    }
+
+    nav a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      color: var(--moss);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+
+    nav a:hover {
+      color: var(--terracotta-dark);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-block-size: 46px;
+      padding: 0.65rem 1.35rem;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      font-family: var(--font-sans);
+      font-size: 0.94rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+    }
+
+    .btn-primary {
+      background: var(--terracotta);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--terracotta-dark);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--moss);
+      border-color: var(--moss);
+    }
+
+    .btn-secondary:hover {
+      background: var(--cream-deep);
+    }
+
+    /* Hero */
+    .hero {
+      padding-block: clamp(2.8rem, 2rem + 3.4vw, 4.7rem);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.85rem;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--terracotta-dark);
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 1.48rem + 2.4vw, 3.5rem);
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      font-weight: 500;
+      color: var(--moss-dark);
+      margin: 0 0 1.05rem;
+    }
+
+    .hero-lead {
+      font-size: 1.06rem;
+      color: var(--muted);
+      max-inline-size: 52ch;
+      margin: 0 0 1.85rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem 1rem;
+      margin-block-end: 2rem;
+    }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin: 0;
+      padding-block-start: 1.35rem;
+      border-block-start: 1px solid var(--rule);
+    }
+
+    .hero-meta dt {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-block-end: 0.15rem;
+    }
+
+    .hero-meta dd {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--moss);
+    }
+
+    .hero-photo {
+      margin: 0;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      padding: 0.55rem;
+      border-radius: var(--radius);
+    }
+
+    .hero-photo img {
+      inline-size: 100%;
+      block-size: auto;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      border-radius: 2px;
+    }
+
+    .hero-photo figcaption {
+      padding: 0.65rem 0.35rem 0.2rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    .section {
+      padding-block: clamp(3rem, 2.2rem + 3vw, 4.75rem);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .section-white {
+      background: var(--surface);
+    }
+
+    .section-deep {
+      background: var(--moss);
+      color: #ECF2ED;
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 1.32rem + 1.35vw, 2.45rem);
+      line-height: 1.14;
+      font-weight: 500;
+      color: var(--moss-dark);
+      margin: 0 0 0.7rem;
+    }
+
+    .section-deep h2,
+    .section-deep h3 {
+      color: #FFFFFF;
+    }
+
+    h3 {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      line-height: 1.25;
+      font-weight: 500;
+      color: var(--moss-dark);
+      margin: 0 0 0.5rem;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-inline-size: 58ch;
+      margin: 0 0 2.1rem;
+    }
+
+    /* Two divisions */
+    .divisions-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .division-card {
+      background: var(--cream);
+      border: 1px solid var(--rule);
+      border-block-start: 4px solid var(--moss);
+      border-radius: var(--radius);
+      padding: clamp(1.5rem, 2.5vw, 2.1rem);
+    }
+
+    .division-card.sport {
+      border-block-start-color: var(--terracotta);
+    }
+
+    .division-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--terracotta-dark);
+      margin-block-end: 0.5rem;
+    }
+
+    .division-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: 1.25rem;
+    }
+
+    .gallery-item {
+      margin: 0;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      overflow: clip;
+    }
+
+    .gallery-item img {
+      inline-size: 100%;
+      block-size: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .gallery-item figcaption {
+      padding: 0.85rem 1.05rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--moss-dark);
+    }
+
+    /* Method */
+    .method-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+      gap: 1.5rem;
+    }
+
+    .method-list li {
+      padding-block-start: 1rem;
+      border-block-start: 2px solid var(--terracotta);
+    }
+
+    .method-list strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      color: #FFFFFF;
+      margin-block-end: 0.35rem;
+    }
+
+    .method-list span {
+      color: #D2DDD4;
+      font-size: 0.94rem;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: start;
+    }
+
+    .info-box {
+      background: var(--moss);
+      color: #E7EFE8;
+      border-radius: var(--radius);
+      padding: clamp(1.5rem, 2.5vw, 2.1rem);
+    }
+
+    .info-box h3 {
+      color: #FFFFFF;
+      margin-block-end: 0.75rem;
+    }
+
+    .info-box address {
+      font-style: normal;
+      line-height: 1.8;
+      margin-block-end: 1.2rem;
+    }
+
+    .info-box a {
+      color: #FFFFFF;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .info-box a:hover {
+      text-decoration: underline;
+    }
+
+    .hours-table {
+      inline-size: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    .hours-table th,
+    .hours-table td {
+      text-align: start;
+      padding-block: 0.45rem;
+      border-block-end: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .hours-table th {
+      color: #FFFFFF;
+      padding-inline-end: 1rem;
+    }
+
+    .form-box {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      padding: clamp(1.5rem, 2.5vw, 2.1rem);
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      margin-block-end: 0.95rem;
+    }
+
+    label {
+      font-size: 0.87rem;
+      font-weight: 600;
+      color: var(--moss-dark);
+    }
+
+    input, select, textarea {
+      inline-size: 100%;
+      min-block-size: 46px;
+      padding: 0.65rem 0.8rem;
+      border: 1px solid #C6C1B5;
+      border-radius: var(--radius);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      color: var(--ink);
+      background: #FFFFFF;
+    }
+
+    textarea {
+      min-block-size: 112px;
+      resize: vertical;
+    }
+
+    .form-status {
+      margin-block-start: 0.9rem;
+      font-size: 0.93rem;
+      color: var(--moss);
+      font-weight: 600;
+      min-block-size: 1.4em;
+    }
+
+    footer {
+      background: var(--moss-dark);
+      color: #CBD7CD;
+      padding-block: 2.3rem 5.5rem;
+      font-size: 0.89rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.25rem 2.5rem;
+    }
+
+    footer strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      color: #FFFFFF;
+      margin-block-end: 0.2rem;
+    }
+
+    footer a {
+      color: #FFFFFF;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .divisions-grid,
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        inline-size: min(100% - 1.75rem, var(--max));
+      }
+
+      .site-header {
+        position: static;
+      }
+
+      .hero-meta {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu-principal" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil">
+        <svg class="brand-mark" viewBox="0 0 38 38" aria-hidden="true">
+          <rect width="38" height="38" rx="4" fill="#1E3528"/>
+          <path d="M19 8 C13 13 11 21 19 29 C27 21 25 13 19 8 Z" fill="#C4633E"/>
+          <line x1="19" y1="12" x2="19" y2="29" stroke="#F7F5EF" stroke-width="1.5"/>
+        </svg>
+        <span>
+          <span class="brand-name">Jardin-Net SRL</span>
+          <span class="brand-sub">Paysagiste · Depuis 1970</span>
+        </span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="#expertises">Nos pôles</a></li>
+          <li><a href="#realisations">Réalisations</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn btn-primary" href="#contact">Demander un devis</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Corroy-le-Grand · Brabant Wallon · Bruxelles · Wallonie</p>
+          <h1>Jardin-Net SRL, créer des extérieurs vivants et durables depuis 1970</h1>
+          <p class="hero-lead">
+            Deux expertises, un même engagement : la création et l'entretien de jardins, parcs et espaces verts avec Jardin-Net, ainsi que les terrains de sport avec Sport &amp; Gazon.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Parler de votre projet</a>
+            <a class="btn btn-secondary" href="tel:+3210812438">+32 10 81 24 38</a>
+          </div>
+          <dl class="hero-meta">
+            <div>
+              <dt>Origines</dt>
+              <dd>Depuis 1970</dd>
+            </div>
+            <div>
+              <dt>Expertises</dt>
+              <dd>2 divisions</dd>
+            </div>
+            <div>
+              <dt>Zone</dt>
+              <dd>BW · BXL · WAL</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-photo">
+          <img
+            src="https://www.jardin-net.be/web/image/1136-a1631f88/IMG_0343-scaled.webp"
+            alt="Aménagement paysager et jardin conçu par Jardin-Net SRL en Belgique"
+            width="1200"
+            height="800"
+            fetchpriority="high"
+          >
+          <figcaption>Aménagement sur mesure et entretien d'espaces verts en Belgique.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="expertises" class="section section-white">
+      <div class="container">
+        <p class="eyebrow">Deux expertises complémentaires</p>
+        <h2>Particuliers, professionnels et collectivités</h2>
+        <p class="section-intro">
+          Basés à Corroy-le-Grand, nous intervenons dans tout le Brabant Wallon, à Bruxelles et en Wallonie avec des aménagements beaux, pratiques et pensés pour durer.
+        </p>
+
+        <div class="divisions-grid">
+          <article class="division-card">
+            <span class="division-tag">Division 01 · Jardin-Net</span>
+            <h3>Création &amp; entretien de jardins</h3>
+            <p>Conception et entretien de jardins familiaux, parcs, terrasses conviviales, entrées soignées et abords d'entreprises, adaptés à votre terrain et à votre budget.</p>
+          </article>
+          <article class="division-card sport">
+            <span class="division-tag">Division 02 · Sport &amp; Gazon</span>
+            <h3>Terrains de sport &amp; gazons</h3>
+            <p>Savoir-faire dédié à la création et à l'entretien régulier de terrains de sport et surfaces engazonnées durables.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-deep">
+      <div class="container">
+        <p class="eyebrow" style="color: #E8A68B;">Comprendre avant d'agir</p>
+        <h2>La maîtrise à chaque étape</h2>
+        <ol class="method-list" style="margin-block-start: 2rem;">
+          <li>
+            <strong>1. Conseiller</strong>
+            <span>Écoute de votre manière de vivre votre extérieur, de votre terrain et de vos priorités budgétaires.</span>
+          </li>
+          <li>
+            <strong>2. Planifier</strong>
+            <span>Conception cohérente et structurée pour un aménagement harmonieux et durable.</span>
+          </li>
+          <li>
+            <strong>3. Réaliser</strong>
+            <span>Exécution soignée par une équipe expérimentée en jardins, abords et terrains de sport.</span>
+          </li>
+          <li>
+            <strong>4. Entretenir</strong>
+            <span>Suivi régulier pour préserver la vitalité et l'esthétique de vos espaces verts au fil des saisons.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="realisations" class="section">
+      <div class="container">
+        <p class="eyebrow">Réalisations</p>
+        <h2>Aperçu de nos aménagements extérieurs</h2>
+        <div class="gallery-grid" style="margin-block-start: 1.75rem;">
+          <figure class="gallery-item">
+            <img
+              src="https://www.jardin-net.be/web/image/1099-60a23d4c/IMG-20260114-WA0011.webp"
+              alt="Projet d'aménagement paysager réalisé par Jardin-Net SRL"
+              width="800"
+              height="600"
+              loading="lazy"
+            >
+            <figcaption>Création &amp; intégration végétale</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="https://www.jardin-net.be/web/image/1188-7a211e2f/file_000000000cd4724385e4f8ed3ceb8805.webp"
+              alt="Espace vert et jardin entretenu par Jardin-Net SRL"
+              width="800"
+              height="600"
+              loading="lazy"
+            >
+            <figcaption>Jardins vivants &amp; durables</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="https://www.jardin-net.be/web/image/1189-d51f271c/file_00000000489472469d81ca2ec5c20bf4.webp"
+              alt="Aménagement extérieur et finitions paysagères Jardin-Net SRL"
+              width="800"
+              height="600"
+              loading="lazy"
+            >
+            <figcaption>Aménagements &amp; abords sur mesure</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-white">
+      <div class="container contact-grid">
+        <aside class="info-box">
+          <h3>Coordonnées</h3>
+          <address>
+            Jardin-Net SRL<br>
+            Rue des Corbeaux 26A<br>
+            1325 Corroy-le-Grand<br>
+            Tél. : <a href="tel:+3210812438">+32 10 81 24 38</a><br>
+            E-mail : <a href="mailto:info@jardin-net.be">info@jardin-net.be</a>
+          </address>
+
+          <table class="hours-table">
+            <caption class="visually-hidden">Horaires d'ouverture de Jardin-Net SRL</caption>
+            <tbody>
+              <tr>
+                <th scope="row">Lundi – Vendredi</th>
+                <td>7h00 – 15h30</td>
+              </tr>
+            </tbody>
+          </table>
+        </aside>
+
+        <div class="form-box">
+          <h3>Demander un devis ou un rendez-vous</h3>
+          <p class="section-intro" style="margin-block-end: 1.25rem; font-size: 0.94rem;">
+            Partagez votre projet d'aménagement de jardin, d'entretien ou de terrain de sport.
+          </p>
+          <form id="jn-form" novalidate>
+            <div class="field">
+              <label for="jn-name">Nom et prénom</label>
+              <input id="jn-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="jn-email">E-mail</label>
+              <input id="jn-email" name="email" type="email" inputmode="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="jn-topic">Type de projet</label>
+              <select id="jn-topic" name="topic">
+                <option value="Création ou aménagement de jardin">Création ou aménagement de jardin</option>
+                <option value="Entretien d'espaces verts">Entretien d'espaces verts</option>
+                <option value="Terrain de sport (Sport &amp; Gazon)">Terrain de sport (Sport &amp; Gazon)</option>
+                <option value="Abords d'entreprise / collectivité">Abords d'entreprise / collectivité</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="jn-message">Votre message</label>
+              <textarea id="jn-message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+            <p id="jn-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Jardin-Net SRL</strong>
+        <span>Paysagiste en Belgique depuis 1970 · Jardin-Net &amp; Sport &amp; Gazon</span>
+      </div>
+      <div>
+        Rue des Corbeaux 26A, 1325 Corroy-le-Grand<br>
+        <a href="tel:+3210812438">+32 10 81 24 38</a> · <a href="mailto:info@jardin-net.be">info@jardin-net.be</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById("jn-form");
+      var status = document.getElementById("jn-status");
+      if (!form || !status) return;
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+          status.textContent = "Merci de compléter votre nom, votre e-mail et votre message.";
+          form.reportValidity();
+          return;
+        }
+        status.textContent = "Démonstration interactive : contactez Jardin-Net SRL directement au +32 10 81 24 38 ou à info@jardin-net.be.";
+        form.reset();
+      });
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="jardin-net-srl-corroy-le-grand" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=jardin-net-srl-corroy-le-grand" data-cta-label="WhatsApp / Tél : +33 6 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Jardin-Net SRL", "ctaLabel": "WhatsApp / Tél : +33 6 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=jardin-net-srl-corroy-le-grand", "slug": "jardin-net-srl-corroy-le-grand"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

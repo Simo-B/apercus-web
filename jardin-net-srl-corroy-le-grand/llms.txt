@@ -1,0 +1,15 @@
+# Jardin-Net SRL
+
+> Jardin-Net, paysagiste en Belgique depuis 1970. Aménagement, création de jardins et entretien d'espaces verts en Brabant Wallon, à Bruxelles et en Wallonie.
+
+## Informations principales
+- Activité : paysagiste
+- Type Schema.org : HomeAndConstructionBusiness
+- Ville : Corroy-le-Grand
+- Site officiel : https://www.jardin-net.be/
+
+## Contact
+- Adresse : Rue des Corbeaux 26A, 1325 Corroy-le-Grand
+- Téléphone : +32 10 81 24 38
+- Email : info@jardin-net.be
+- Horaires : Lun-Ven 7h00-15h30

@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fiduciaire WBM Sàrl | Experts-comptables &amp; fiscaux à Esch-sur-Alzette (OEC)</title>
+  <meta name="description" content="Fiduciaire WBM Sàrl à Esch-sur-Alzette, fondée en 1997 et inscrite à l'Ordre des Experts-Comptables (OEC) : constitution de sociétés, comptabilité, fiscalité, secrétariat social, juridique et domiciliation.">
+  <meta property="og:title" content="Fiduciaire WBM Sàrl — Esch-sur-Alzette (Luxembourg)">
+  <meta property="og:description" content="Cabinet d'experts-comptables et fiscaux multilingue (FR, PT, EN) fondé en 1997 pour sociétés luxembourgeoises, étrangères, résidents et non-résidents.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "Fiduciaire WBM Sàrl",
+    "description": "Cabinet d'experts-comptables et fiscaux inscrit à l'Ordre des Experts-Comptables (OEC), fondé en 1997 à Esch-sur-Alzette.",
+    "email": "contact@fidwbm.lu",
+    "telephone": "+352 26 54 63 1",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "69, rue de la Libération",
+      "postalCode": "L-4210",
+      "addressLocality": "Esch-sur-Alzette",
+      "addressCountry": "LU"
+    },
+    "areaServed": ["Esch-sur-Alzette", "Luxembourg"],
+    "availableLanguage": ["fr", "pt", "en"]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #F4F6FA;
+      --surface: #FFFFFF;
+      --royal: #1B3A7A;
+      --royal-dark: #10203F;
+      --ink: #192233;
+      --muted: #4B5870;
+      --rule: #D6DCE8;
+      --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1180px;
+      --radius: 3px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.64;
+      background: var(--bg);
+      color: var(--ink);
+      overflow-x: clip;
+    }
+
+    img, svg {
+      display: block;
+      max-inline-size: 100%;
+    }
+
+    a {
+      color: var(--royal);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    :where(a:any-link, button, input, textarea, select):focus-visible {
+      outline: 3px solid var(--royal);
+      outline-offset: 3px;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link:focus-visible {
+      position: fixed;
+      inset-block-start: 1rem;
+      inset-inline-start: 1rem;
+      z-index: 100;
+      background: var(--royal-dark);
+      color: #FFFFFF;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .container {
+      inline-size: min(100% - 2.5rem, var(--max));
+      margin-inline: auto;
+    }
+
+    /* Header */
+    .topbar {
+      background: var(--royal-dark);
+      color: #DDE4F0;
+      font-size: 0.82rem;
+    }
+
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.4rem 1.5rem;
+      padding-block: 0.5rem;
+    }
+
+    .topbar a {
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .topbar a:hover {
+      text-decoration: underline;
+    }
+
+    .site-header {
+      background: var(--surface);
+      border-block-end: 1px solid var(--rule);
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: safe center;
+      justify-content: space-between;
+      gap: 0.85rem 1.5rem;
+      padding-block: 0.7rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    .brand img {
+      inline-size: auto;
+      block-size: 52px;
+      max-inline-size: 190px;
+      object-fit: contain;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.2rem 1.4rem;
+    }
+
+    nav a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      color: var(--royal-dark);
+      text-decoration: none;
+      font-size: 0.93rem;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: var(--royal);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-block-size: 46px;
+      padding: 0.65rem 1.35rem;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      font-family: var(--font-sans);
+      font-size: 0.93rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+    }
+
+    .btn-primary {
+      background: var(--royal);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--royal-dark);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--royal-dark);
+      border-color: var(--royal-dark);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg);
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--surface);
+      padding-block: clamp(2.8rem, 2rem + 3.5vw, 4.75rem);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: clamp(2rem, 4vw, 4.25rem);
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.85rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--royal);
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 1.5rem + 2.35vw, 3.45rem);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      font-weight: 500;
+      color: var(--royal-dark);
+      margin: 0 0 1.05rem;
+    }
+
+    .hero-lead {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-inline-size: 52ch;
+      margin: 0 0 1.85rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem 1rem;
+      margin-block-end: 2rem;
+    }
+
+    .facts-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin: 0;
+      padding-block-start: 1.35rem;
+      border-block-start: 1px solid var(--rule);
+    }
+
+    .facts-row dt {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-block-end: 0.15rem;
+    }
+
+    .facts-row dd {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--royal-dark);
+    }
+
+    .hero-photo {
+      margin: 0;
+      background: var(--bg);
+      border: 1px solid var(--rule);
+      padding: 0.55rem;
+      border-radius: var(--radius);
+    }
+
+    .hero-photo img {
+      inline-size: 100%;
+      block-size: auto;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border-radius: 2px;
+    }
+
+    .hero-photo figcaption {
+      padding: 0.65rem 0.35rem 0.2rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    .section {
+      padding-block: clamp(3rem, 2.2rem + 3vw, 4.75rem);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .section-white {
+      background: var(--surface);
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 1.35rem + 1.3vw, 2.4rem);
+      line-height: 1.15;
+      font-weight: 500;
+      color: var(--royal-dark);
+      margin: 0 0 0.7rem;
+    }
+
+    h3 {
+      font-family: var(--font-serif);
+      font-size: 1.28rem;
+      line-height: 1.25;
+      font-weight: 600;
+      color: var(--royal-dark);
+      margin: 0 0 0.5rem;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-inline-size: 58ch;
+      margin: 0 0 2.1rem;
+    }
+
+    .services-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+      gap: 1.2rem;
+    }
+
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-block-start: 3px solid var(--royal);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      min-inline-size: 0;
+    }
+
+    .service-num {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--royal);
+      margin-block-end: 0.45rem;
+    }
+
+    .service-card p {
+      margin: 0;
+      font-size: 0.935rem;
+      color: var(--muted);
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: start;
+    }
+
+    .about-quote {
+      margin: 0;
+      padding-inline-start: 1.4rem;
+      border-inline-start: 3px solid var(--royal);
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.22rem, 1.02rem + 0.8vw, 1.62rem);
+      line-height: 1.44;
+      color: var(--royal-dark);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: start;
+    }
+
+    .info-box {
+      background: var(--royal-dark);
+      color: #E2E8F2;
+      padding: clamp(1.5rem, 2.5vw, 2.1rem);
+      border-radius: var(--radius);
+      border-block-start: 3px solid #7FA1E0;
+    }
+
+    .info-box h3 {
+      color: #FFFFFF;
+      margin-block-end: 0.75rem;
+    }
+
+    .info-box address {
+      font-style: normal;
+      line-height: 1.8;
+      margin-block-end: 1.15rem;
+    }
+
+    .info-box a {
+      color: #FFFFFF;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .info-box a:hover {
+      text-decoration: underline;
+    }
+
+    .legal-line {
+      margin: 0;
+      padding-block-start: 1rem;
+      border-block-start: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 0.84rem;
+      color: #C2CEE0;
+    }
+
+    .form-box {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      padding: clamp(1.5rem, 2.5vw, 2.1rem);
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      margin-block-end: 0.95rem;
+    }
+
+    label {
+      font-size: 0.87rem;
+      font-weight: 600;
+      color: var(--royal-dark);
+    }
+
+    input, select, textarea {
+      inline-size: 100%;
+      min-block-size: 46px;
+      padding: 0.65rem 0.8rem;
+      border: 1px solid #C2CCDD;
+      border-radius: var(--radius);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      color: var(--ink);
+      background: #FFFFFF;
+    }
+
+    textarea {
+      min-block-size: 112px;
+      resize: vertical;
+    }
+
+    .form-status {
+      margin-block-start: 0.9rem;
+      font-size: 0.92rem;
+      color: var(--royal);
+      font-weight: 600;
+      min-block-size: 1.4em;
+    }
+
+    footer {
+      background: var(--royal-dark);
+      color: #C4CFE0;
+      padding-block: 2.3rem 5.5rem;
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.25rem 2.5rem;
+    }
+
+    footer strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      color: #FFFFFF;
+      margin-block-end: 0.2rem;
+    }
+
+    footer a {
+      color: #FFFFFF;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        inline-size: min(100% - 1.75rem, var(--max));
+      }
+
+      .site-header {
+        position: static;
+      }
+
+      .facts-row {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu-principal" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Esch-sur-Alzette · Ordre des Experts-Comptables (OEC) · FR · PT · EN</span>
+      <span><a href="tel:+3522654631">(+352) 26 54 63-1</a> · <a href="mailto:contact@fidwbm.lu">contact@fidwbm.lu</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil">
+        <img
+          src="https://www.fidwbm.lu/img/logo.png"
+          alt="Logo Fiduciaire WBM Sàrl"
+          width="176"
+          height="60"
+        >
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#cabinet">Le cabinet</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn btn-primary" href="#contact">Nous contacter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Esch-sur-Alzette · Fondée en 1997 · Inscrite à l'OEC</p>
+          <h1>Fiduciaire WBM Sàrl</h1>
+          <p class="hero-lead">
+            Cabinet d'experts-comptables et fiscaux accompagnant les sociétés luxembourgeoises et étrangères ainsi que les particuliers résidents et non-résidents du Grand-Duché.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Prendre rendez-vous</a>
+            <a class="btn btn-secondary" href="tel:+3522654631">(+352) 26 54 63-1</a>
+          </div>
+          <dl class="facts-row">
+            <div>
+              <dt>Fondation</dt>
+              <dd>1997</dd>
+            </div>
+            <div>
+              <dt>Affiliation</dt>
+              <dd>OEC Luxembourg</dd>
+            </div>
+            <div>
+              <dt>Langues</dt>
+              <dd>FR · PT · EN</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-photo">
+          <img
+            src="https://www.fidwbm.lu/img/slides/slide-corporate-1.jpg"
+            alt="Conseil comptable et fiscal à la Fiduciaire WBM Sàrl à Esch-sur-Alzette"
+            width="1200"
+            height="750"
+            fetchpriority="high"
+          >
+          <figcaption>Collaborateurs multilingues tenus au secret professionnel à Esch-sur-Alzette.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <p class="eyebrow">Nos services</p>
+        <h2>Six pôles pour piloter votre activité au Luxembourg</h2>
+        <p class="section-intro">
+          De la constitution de société à la gestion sociale et fiscale, un accompagnement discret et complet au service de vos projets.
+        </p>
+
+        <ul class="services-grid">
+          <li class="service-card">
+            <span class="service-num">01</span>
+            <h3>Constitution de sociétés &amp; conseil</h3>
+            <p>Préparation des statuts, lien avec les banques, représentation devant notaire, immatriculation fiscale, TVA, autorisation d'établissement et gestion de sociétés.</p>
+          </li>
+          <li class="service-card">
+            <span class="service-num">02</span>
+            <h3>Comptabilité</h3>
+            <p>Saisie et encodage rigoureux des documents comptables et préparation des comptes intermédiaires et annuels.</p>
+          </li>
+          <li class="service-card">
+            <span class="service-num">03</span>
+            <h3>Fiscalité</h3>
+            <p>Déclarations TVA périodiques et annuelles, impôts personnes physiques et morales, Intrastat (Statec), eCDF, simulations fiscales, représentation et recours.</p>
+          </li>
+          <li class="service-card">
+            <span class="service-num">04</span>
+            <h3>Secrétariat social &amp; RH</h3>
+            <p>Immatriculation des sociétés et salariés, fiches et livre de salaires, simulations, retenues fiscales, impôt sur salaires, certificats, sécurité sociale et conseil RH.</p>
+          </li>
+          <li class="service-card">
+            <span class="service-num">05</span>
+            <h3>Juridique &amp; Commissaire aux Comptes</h3>
+            <p>Conseils d'administration, assemblées générales, dépôts et publications légales ; surveillance, contrôle des opérations et rapport à l'AG.</p>
+          </li>
+          <li class="service-card">
+            <span class="service-num">06</span>
+            <h3>Domiciliation &amp; administratif</h3>
+            <p>Service de domiciliation aux sociétés et prise en charge de vos travaux administratifs et de secrétariat.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="cabinet" class="section section-white">
+      <div class="container about-grid">
+        <blockquote class="about-quote">
+          « Discrétion, proximité et expertise multilingue au cœur du Grand-Duché depuis 1997. »
+        </blockquote>
+        <div>
+          <p class="eyebrow">Qui sommes-nous</p>
+          <h2>Inscrite au tableau de l'Ordre des Experts-Comptables</h2>
+          <p style="margin: 0 0 1rem; color: var(--muted);">
+            Nos collaborateurs multilingues, expérimentés et tenus au secret professionnel vous assurent un service personnalisé pour la gestion quotidienne de vos affaires au Luxembourg.
+          </p>
+          <p style="margin: 0; color: var(--muted);">
+            Nous travaillons en lien étroit avec les notaires, banques, administrations et avocats afin d'apporter des réponses adaptées à chaque situation nationale ou internationale.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <aside class="info-box">
+          <h3>Bureau d'Esch-sur-Alzette</h3>
+          <address>
+            Fiduciaire WBM Sàrl<br>
+            69, rue de la Libération<br>
+            L-4210 Esch-sur-Alzette<br>
+            Tél. : <a href="tel:+3522654631">(+352) 26 54 63-1</a><br>
+            Fax : (+352) 26 54 13 03<br>
+            E-mail : <a href="mailto:contact@fidwbm.lu">contact@fidwbm.lu</a>
+          </address>
+          <p class="legal-line">
+            Inscrite à l'Ordre des Experts-Comptables (OEC) · Fondée en 1997
+          </p>
+        </aside>
+
+        <div class="form-box">
+          <h3>Contacter le cabinet</h3>
+          <p class="section-intro" style="margin-block-end: 1.25rem; font-size: 0.94rem;">
+            Écrivez-nous ou appelez le <a href="tel:+3522654631">(+352) 26 54 63-1</a>.
+          </p>
+          <form id="wbm-form" novalidate>
+            <div class="field">
+              <label for="wbm-name">Nom et prénom</label>
+              <input id="wbm-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="wbm-phone">Téléphone</label>
+              <input id="wbm-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="wbm-email">E-mail</label>
+              <input id="wbm-email" name="email" type="email" inputmode="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="wbm-message">Votre message</label>
+              <textarea id="wbm-message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+            <p id="wbm-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Fiduciaire WBM Sàrl</strong>
+        <span>Experts-comptables &amp; fiscaux (OEC) · Fondée en 1997</span>
+      </div>
+      <div>
+        69, rue de la Libération, L-4210 Esch-sur-Alzette<br>
+        <a href="tel:+3522654631">(+352) 26 54 63-1</a> · <a href="mailto:contact@fidwbm.lu">contact@fidwbm.lu</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById("wbm-form");
+      var status = document.getElementById("wbm-status");
+      if (!form || !status) return;
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+          status.textContent = "Veuillez renseigner votre nom, votre e-mail et votre message.";
+          form.reportValidity();
+          return;
+        }
+        status.textContent = "Démonstration interactive : contactez directement la Fiduciaire WBM Sàrl au (+352) 26 54 63-1 ou à contact@fidwbm.lu.";
+        form.reset();
+      });
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="fiduciaire-wbm-sarl-esch-sur-alzette" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=fiduciaire-wbm-sarl-esch-sur-alzette" data-cta-label="WhatsApp / Tél : +33 6 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Fiduciaire WBM Sàrl", "ctaLabel": "WhatsApp / Tél : +33 6 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=fiduciaire-wbm-sarl-esch-sur-alzette", "slug": "fiduciaire-wbm-sarl-esch-sur-alzette"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

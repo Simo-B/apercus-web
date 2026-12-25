@@ -1,0 +1,12 @@
+# CEAGE - Fiduciaire
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Charleroi
+- Site officiel : http://www.ceage-fiduciaire.be/
+
+## Contact
+- Adresse : Rue de l'Ange 29M2, 6001 Marcinelle (Charleroi)
+- Téléphone : 071 36 11 84
+- Email : compta@ceage-fiduciaire.be
