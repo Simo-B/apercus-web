@@ -1,0 +1,14 @@
+# Cabinet Dekegeleer
+
+> NOTRE OFFRE
+
+## Informations principales
+- Activité : expert-comptable
+- Type Schema.org : AccountingService
+- Ville : Mons
+- Site officiel : https://www.dekegeleer.be/
+
+## Contact
+- Adresse : Boulevard André Delvaux 15, 7000 Mons
+- Téléphone : +32 65 70 11 58
+- Email : info@dekegeleer.be

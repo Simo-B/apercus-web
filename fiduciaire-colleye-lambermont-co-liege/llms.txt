@@ -1,0 +1,15 @@
+# Fiduciaire Colleye-Lambermont & Co
+
+> Le partenaire de votre évolution
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Liège
+- Site officiel : https://www.fidcl.be/
+
+## Contact
+- Adresse : 95 Rue des Pampres, B-4000 Liège
+- Téléphone : +32 4 252 70 28
+- Email : info@fidcl.be
+- Horaires : Lun, Mar, Jeu 8h30-13h / 13h30-17h30; Mer 13h30-17h30; Ven 8h30-13h

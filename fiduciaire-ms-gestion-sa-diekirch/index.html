@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fiduciaire MS Gestion SA | Bureau comptable et fiscal à Diekirch et Luxembourg</title>
+  <meta name="description" content="Fiduciaire MS Gestion SA (Diekirch &amp; Luxembourg) : comptabilité PME, SOPARFI et SPF, fiscalité, salaires, création de sociétés et domiciliation. Devis gratuit.">
+  <meta property="og:title" content="Fiduciaire MS Gestion SA — Diekirch &amp; Luxembourg">
+  <meta property="og:description" content="20 ans d'expérience et 10 collaborateurs dédiés aux PME, indépendants, SOPARFI et SPF au Luxembourg. Formule Complète forfaitaire et accompagnement Start-Up.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "Fiduciaire MS Gestion SA",
+    "description": "Bureau comptable et fiscal à Diekirch et Luxembourg : comptabilité, fiscalité luxembourgeoise, gestion des salaires, constitution de sociétés et domiciliation.",
+    "email": "info@msgestion.lu",
+    "telephone": "+352 80 27 78",
+    "vatID": "LU16970066",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14, Avenue de la Gare",
+      "postalCode": "L-9233",
+      "addressLocality": "Diekirch",
+      "addressCountry": "LU"
+    },
+    "areaServed": ["Diekirch", "Luxembourg"],
+    "openingHours": ["Mo-Fr 08:00-12:00", "Mo-Fr 13:00-17:00"]
+  }
+  </script>
+  <style>
+    :root {
+      --white: #FFFFFF;
+      --mist: #EFF6F5;
+      --emerald: #0E4D57;
+      --emerald-dark: #09353C;
+      --terra: #C96A24;
+      --terra-dark: #A25219;
+      --ink: #1A2426;
+      --muted: #4C5B5E;
+      --rule: #D3E2DF;
+      --font-serif: "Lora", Georgia, "Times New Roman", serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1180px;
+      --radius: 4px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--white);
+      color: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.64;
+      background: var(--white);
+      color: var(--ink);
+      overflow-x: clip;
+    }
+
+    img, svg {
+      display: block;
+      max-inline-size: 100%;
+    }
+
+    a {
+      color: var(--emerald);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    :where(a:any-link, button, input, textarea, select):focus-visible {
+      outline: 3px solid var(--terra);
+      outline-offset: 3px;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link:focus-visible {
+      position: fixed;
+      inset-block-start: 1rem;
+      inset-inline-start: 1rem;
+      z-index: 100;
+      background: var(--emerald);
+      color: #FFFFFF;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .container {
+      inline-size: min(100% - 2.5rem, var(--max));
+      margin-inline: auto;
+    }
+
+    /* Header */
+    .topbar {
+      background: var(--emerald-dark);
+      color: #DCE9E7;
+      font-size: 0.83rem;
+    }
+
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.4rem 1.5rem;
+      padding-block: 0.5rem;
+    }
+
+    .topbar a {
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .topbar a:hover {
+      text-decoration: underline;
+    }
+
+    .site-header {
+      background: var(--white);
+      border-block-end: 1px solid var(--rule);
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: safe center;
+      justify-content: space-between;
+      gap: 0.85rem 1.5rem;
+      padding-block: 0.85rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--emerald-dark);
+    }
+
+    .brand-mark {
+      inline-size: 44px;
+      block-size: 44px;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--terra-dark);
+      font-weight: 700;
+      margin-block-start: 0.12rem;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.2rem 1.4rem;
+    }
+
+    nav a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.93rem;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: var(--emerald);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-block-size: 46px;
+      padding: 0.65rem 1.35rem;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      font-family: var(--font-sans);
+      font-size: 0.93rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+    }
+
+    .btn-primary {
+      background: var(--terra);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--terra-dark);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--emerald);
+      border-color: var(--emerald);
+    }
+
+    .btn-secondary:hover {
+      background: var(--mist);
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--mist);
+      padding-block: clamp(2.9rem, 2rem + 3.6vw, 4.9rem);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: clamp(2rem, 4vw, 4.25rem);
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.85rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--terra-dark);
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 1.45rem + 2.3vw, 3.3rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+      color: var(--emerald-dark);
+      margin: 0 0 1.05rem;
+    }
+
+    .hero-lead {
+      font-size: 1.06rem;
+      color: var(--muted);
+      max-inline-size: 52ch;
+      margin: 0 0 1.85rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem 1rem;
+      margin-block-end: 2rem;
+    }
+
+    .facts-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin: 0;
+      padding-block-start: 1.35rem;
+      border-block-start: 1px solid #BBD0CC;
+    }
+
+    .facts-row dt {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-block-end: 0.15rem;
+    }
+
+    .facts-row dd {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--emerald-dark);
+    }
+
+    /* Start-Up 3-Step SVG Card */
+    .journey-card {
+      background: var(--emerald);
+      color: #F4F9F8;
+      border-radius: var(--radius);
+      padding: clamp(1.35rem, 2.2vw, 2rem);
+      min-inline-size: 0;
+    }
+
+    .journey-card-title {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      margin: 0 0 0.9rem;
+      color: #FFFFFF;
+    }
+
+    .journey-svg {
+      inline-size: 100%;
+      block-size: auto;
+      aspect-ratio: 420 / 260;
+    }
+
+    .journey-foot {
+      margin: 0.95rem 0 0;
+      padding-block-start: 0.85rem;
+      border-block-start: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.86rem;
+      color: #DCE9E7;
+    }
+
+    /* Sections */
+    .section {
+      padding-block: clamp(3rem, 2.2rem + 3vw, 4.75rem);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .section-mist {
+      background: var(--mist);
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 1.32rem + 1.35vw, 2.4rem);
+      line-height: 1.16;
+      font-weight: 700;
+      color: var(--emerald-dark);
+      margin: 0 0 0.7rem;
+    }
+
+    h3 {
+      font-family: var(--font-serif);
+      font-size: 1.24rem;
+      line-height: 1.28;
+      font-weight: 600;
+      color: var(--emerald-dark);
+      margin: 0 0 0.45rem;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-inline-size: 58ch;
+      margin: 0 0 2.1rem;
+    }
+
+    .entities-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      list-style: none;
+      margin: 0 0 2.2rem;
+      padding: 0;
+    }
+
+    .entities-strip li {
+      background: var(--mist);
+      border: 1px solid var(--rule);
+      padding: 0.4rem 0.85rem;
+      border-radius: var(--radius);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--emerald-dark);
+    }
+
+    .services-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+      gap: 1.15rem;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--rule);
+      border-block-start: 3px solid var(--emerald);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      min-inline-size: 0;
+    }
+
+    .service-card:nth-child(4) {
+      border-block-start-color: var(--terra);
+    }
+
+    .service-num {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--terra-dark);
+      display: block;
+      margin-block-end: 0.45rem;
+    }
+
+    .service-card p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: start;
+    }
+
+    .info-panel {
+      background: var(--emerald-dark);
+      color: #DCE9E7;
+      padding: clamp(1.5rem, 2.5vw, 2.1rem);
+      border-radius: var(--radius);
+    }
+
+    .info-panel h3 {
+      color: #FFFFFF;
+      margin-block-end: 0.75rem;
+    }
+
+    .info-panel address {
+      font-style: normal;
+      line-height: 1.75;
+      margin-block-end: 1.2rem;
+    }
+
+    .info-panel a {
+      color: #FFFFFF;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .info-panel a:hover {
+      text-decoration: underline;
+    }
+
+    .hours-table {
+      inline-size: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      margin-block-end: 1rem;
+    }
+
+    .hours-table th,
+    .hours-table td {
+      text-align: start;
+      padding-block: 0.45rem;
+      border-block-end: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .hours-table th {
+      color: #FFFFFF;
+      padding-inline-end: 1rem;
+    }
+
+    .legal-note {
+      margin: 0;
+      font-size: 0.83rem;
+      color: #B9CFCC;
+    }
+
+    .form-box {
+      background: var(--white);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      padding: clamp(1.5rem, 2.5vw, 2.1rem);
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      margin-block-end: 0.95rem;
+    }
+
+    label {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--emerald-dark);
+    }
+
+    input, select, textarea {
+      inline-size: 100%;
+      min-block-size: 46px;
+      padding: 0.65rem 0.8rem;
+      border: 1px solid #B6CCC8;
+      border-radius: var(--radius);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      color: var(--ink);
+      background: #FFFFFF;
+    }
+
+    textarea {
+      min-block-size: 112px;
+      resize: vertical;
+    }
+
+    .form-status {
+      margin-block-start: 0.9rem;
+      font-size: 0.93rem;
+      color: var(--emerald);
+      font-weight: 600;
+      min-block-size: 1.4em;
+    }
+
+    footer {
+      background: var(--emerald-dark);
+      color: #C7DCD9;
+      padding-block: 2.25rem 5.5rem;
+      font-size: 0.89rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.25rem 2.5rem;
+    }
+
+    footer strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      color: #FFFFFF;
+      margin-block-end: 0.2rem;
+    }
+
+    footer a {
+      color: #FFFFFF;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        inline-size: min(100% - 1.75rem, var(--max));
+      }
+
+      .site-header {
+        position: static;
+      }
+
+      .facts-row {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu-principal" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Diekirch &amp; Luxembourg · R.C.S. B102560 · TVA LU16970066</span>
+      <span><a href="tel:+352802778">+352 80 27 78</a> · <a href="mailto:info@msgestion.lu">info@msgestion.lu</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil">
+        <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+          <rect width="44" height="44" rx="6" fill="#0E4D57"/>
+          <text x="22" y="27" text-anchor="middle" fill="#FFFFFF" font-family="Lora, Georgia, serif" font-size="14" font-weight="700" letter-spacing="0.5">MSG</text>
+          <line x1="10" y1="33" x2="34" y2="33" stroke="#C96A24" stroke-width="2.5"/>
+        </svg>
+        <span>
+          <span class="brand-name">Fiduciaire MS Gestion SA</span>
+          <span class="brand-sub">Bureau comptable et fiscal · Luxembourg</span>
+        </span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="#offres">Nos offres</a></li>
+          <li><a href="#structures">Structures</a></li>
+          <li><a href="#contact">Nous trouver</a></li>
+          <li><a class="btn btn-primary" href="#contact">Devis gratuit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Diekirch &amp; Luxembourg · Approche 100 % humaine</p>
+          <h1>Fiduciaire MS Gestion SA, votre partenaire comptable au Luxembourg</h1>
+          <p class="hero-lead">
+            Comptabilité, fiscalité luxembourgeoise, fiches de salaires, création de sociétés et domiciliation avec un conseiller comptable dédié — pour PME, indépendants, SOPARFI et SPF.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Demander un devis gratuit</a>
+            <a class="btn btn-secondary" href="tel:+352802778">+352 80 27 78</a>
+          </div>
+          <dl class="facts-row">
+            <div>
+              <dt>Expérience</dt>
+              <dd>20 ans</dd>
+            </div>
+            <div>
+              <dt>Équipe</dt>
+              <dd>10 collaborateurs</dd>
+            </div>
+            <div>
+              <dt>Présence</dt>
+              <dd>Diekirch &amp; Lux.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="journey-card" aria-label="Parcours création et forfait">
+          <h2 class="journey-card-title">Parcours Start-Up en 3 rendez-vous</h2>
+          <svg class="journey-svg" viewBox="0 0 420 260" role="img" aria-label="Les 3 rendez-vous de création d'entreprise chez MS Gestion SA : étude et enregistrement, business plan, puis documents juridiques finaux">
+            <line x1="36" y1="42" x2="36" y2="218" stroke="rgba(255,255,255,0.28)" stroke-width="2"/>
+            <!-- Node 1 -->
+            <circle cx="36" cy="46" r="14" fill="#C96A24"/>
+            <text x="36" y="51" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="700">1</text>
+            <text x="68" y="42" fill="#FFFFFF" font-family="Lora, Georgia, serif" font-size="14.5" font-weight="700">Étude du projet &amp; collecte</text>
+            <text x="68" y="61" fill="#D4E6E3" font-family="Inter, sans-serif" font-size="12">Informations clés pour l'enregistrement de la société</text>
+            <!-- Node 2 -->
+            <circle cx="36" cy="128" r="14" fill="#C96A24"/>
+            <text x="36" y="133" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="700">2</text>
+            <text x="68" y="124" fill="#FFFFFF" font-family="Lora, Georgia, serif" font-size="14.5" font-weight="700">Analyse du business plan</text>
+            <text x="68" y="143" fill="#D4E6E3" font-family="Inter, sans-serif" font-size="12">Revue approfondie avec votre conseiller dédié</text>
+            <!-- Node 3 -->
+            <circle cx="36" cy="210" r="14" fill="#FFFFFF"/>
+            <text x="36" y="215" text-anchor="middle" fill="#09353C" font-family="Inter, sans-serif" font-size="12" font-weight="700">3</text>
+            <text x="68" y="206" fill="#FFFFFF" font-family="Lora, Georgia, serif" font-size="14.5" font-weight="700">Formalités &amp; documents juridiques</text>
+            <text x="68" y="225" fill="#D4E6E3" font-family="Inter, sans-serif" font-size="12">Constitution finale et lancement administratif</text>
+          </svg>
+          <p class="journey-foot">
+            <strong>Formule Complète forfaitaire :</strong> tarif ajusté au volume de documents et à l'effectif, sans facturation complémentaire surprise.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="offres" class="section">
+      <div class="container">
+        <p class="eyebrow">Nos services</p>
+        <h2>Un accompagnement clair, forfaitaire et dédié</h2>
+        <p class="section-intro">
+          Habilité à intervenir sur tout le territoire luxembourgeois, MS Gestion SA met un conseiller comptable dédié et des spécialistes métier à la disposition de chaque client.
+        </p>
+
+        <div id="structures">
+          <ul class="entities-strip" aria-label="Structures accompagnées">
+            <li>Sociétés commerciales</li>
+            <li>Commerçants indépendants</li>
+            <li>Indépendants</li>
+            <li>SOPARFI</li>
+            <li>SPF (sociétés patrimoniales)</li>
+          </ul>
+        </div>
+
+        <ul class="services-grid">
+          <li class="service-card">
+            <span class="service-num">01</span>
+            <h3>Comptabilité &amp; fiscalité luxembourgeoise</h3>
+            <p>Déclarations fiscales (sociétés et personnes physiques), TVA, tenue débiteurs-créanciers, bilans, comptes de pertes et profits et situations périodiques.</p>
+          </li>
+          <li class="service-card">
+            <span class="service-num">02</span>
+            <h3>Gestion des fiches de salaires</h3>
+            <p>Établissement mensuel des fiches de salaires et décomptes annuels à destination des organismes compétents.</p>
+          </li>
+          <li class="service-card">
+            <span class="service-num">03</span>
+            <h3>Start-Up &amp; constitution de sociétés</h3>
+            <p>Accompagnement pas à pas en 3 rendez-vous : étude du projet, analyse du business plan, documents juridiques finaux et formalités administratives.</p>
+          </li>
+          <li class="service-card">
+            <span class="service-num">04</span>
+            <h3>Formule Complète forfaitaire</h3>
+            <p>Estimation transparente fondée sur le volume de documents et le nombre de salariés, sans facturation complémentaire imprévue.</p>
+          </li>
+          <li class="service-card">
+            <span class="service-num">05</span>
+            <h3>Domiciliation &amp; accompagnement</h3>
+            <p>Domiciliation de société via notre bureau d'expert-comptable à Luxembourg, recherche de bureaux, gestion administrative et relation avec des cabinets d'avocats.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-mist">
+      <div class="container contact-grid">
+        <aside class="info-panel">
+          <h3>Bureau de Diekirch</h3>
+          <address>
+            Résidence Monceau<br>
+            14, Avenue de la Gare<br>
+            L-9233 Diekirch<br>
+            Tél. : <a href="tel:+352802778">+352 80 27 78</a><br>
+            Fax : +352 80 28 58<br>
+            E-mail : <a href="mailto:info@msgestion.lu">info@msgestion.lu</a>
+          </address>
+
+          <table class="hours-table">
+            <caption class="visually-hidden">Horaires d'ouverture de Fiduciaire MS Gestion SA</caption>
+            <tbody>
+              <tr>
+                <th scope="row">Lundi – Vendredi</th>
+                <td>08h00 – 12h00 / 13h00 – 17h00</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p class="legal-note">
+            N° Registre du commerce : B102560<br>
+            N° TVA international : LU16970066
+          </p>
+        </aside>
+
+        <div class="form-box">
+          <h3>Demander un devis gratuit</h3>
+          <p class="section-intro" style="margin-block-end: 1.25rem; font-size: 0.94rem;">
+            Indiquez votre structure et vos besoins pour obtenir une estimation claire.
+          </p>
+          <form id="msg-form" novalidate>
+            <div class="field">
+              <label for="ms-name">Nom et prénom</label>
+              <input id="ms-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="ms-email">E-mail</label>
+              <input id="ms-email" name="email" type="email" inputmode="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="ms-topic">Objet</label>
+              <select id="ms-topic" name="topic">
+                <option value="Formule Complète forfaitaire">Formule Complète forfaitaire</option>
+                <option value="Start-Up / Création de société">Start-Up / Création de société</option>
+                <option value="Fiscalité / Comptabilité">Fiscalité / Comptabilité</option>
+                <option value="Gestion des salaires">Gestion des salaires</option>
+                <option value="Domiciliation de société">Domiciliation de société</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ms-message">Votre message</label>
+              <textarea id="ms-message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+            <p id="ms-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Fiduciaire MS Gestion SA</strong>
+        <span>Bureau comptable et fiscal · Diekirch &amp; Luxembourg</span>
+      </div>
+      <div>
+        14, Avenue de la Gare, L-9233 Diekirch · R.C.S. B102560 · TVA LU16970066<br>
+        <a href="tel:+352802778">+352 80 27 78</a> · <a href="mailto:info@msgestion.lu">info@msgestion.lu</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById("msg-form");
+      var status = document.getElementById("ms-status");
+      if (!form || !status) return;
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+          status.textContent = "Veuillez renseigner votre nom, votre e-mail et votre message.";
+          form.reportValidity();
+          return;
+        }
+        status.textContent = "Démonstration interactive : contactez directement MS Gestion SA au +352 80 27 78 ou à info@msgestion.lu.";
+        form.reset();
+      });
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="fiduciaire-ms-gestion-sa-diekirch" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=fiduciaire-ms-gestion-sa-diekirch" data-cta-label="WhatsApp / Tél : +33 6 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Fiduciaire MS Gestion SA", "ctaLabel": "WhatsApp / Tél : +33 6 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=fiduciaire-ms-gestion-sa-diekirch", "slug": "fiduciaire-ms-gestion-sa-diekirch"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

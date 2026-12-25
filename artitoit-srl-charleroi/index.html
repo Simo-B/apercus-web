@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARTITOIT SRL | Entreprise générale de toiture à Charleroi (Gilly)</title>
+  <meta name="description" content="ARTITOIT SRL à Gilly (Charleroi) : couverture ardoises et tuiles, zinguerie sur mesure en atelier, charpentes, isolation Sarking, toitures plates et réparations. Devis gratuit.">
+  <meta property="og:title" content="ARTITOIT SRL — Couverture &amp; Zinguerie à Charleroi">
+  <meta property="og:description" content="Installation, rénovation et réparation de toitures à Gilly (Charleroi). Ardoises, tuiles, zinc et cuivre en joint debout, isolation Sarking. Devis gratuit au 0486 12 35 21.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RoofingContractor",
+    "name": "ARTITOIT SRL",
+    "description": "Entreprise générale de toiture située à Gilly (Charleroi) : couverture, zinguerie façonnée en atelier, charpentes, isolation Sarking, toitures plates et réparations.",
+    "email": "info@artitoit.be",
+    "telephone": "0486 12 35 21",
+    "vatID": "BE0845580375",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rue Jean Jaurès 53",
+      "postalCode": "6060",
+      "addressLocality": "Gilly (Charleroi)",
+      "addressCountry": "BE"
+    },
+    "areaServed": "Charleroi"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #F4F5F6;
+      --surface: #FFFFFF;
+      --slate: #15191E;
+      --zinc: #334155;
+      --copper: #C2592E;
+      --copper-dark: #9D4420;
+      --muted: #4C5664;
+      --rule: #D8DEE6;
+      --font-display: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1180px;
+      --radius: 3px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--slate);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.62;
+      background: var(--bg);
+      color: var(--slate);
+      overflow-x: clip;
+    }
+
+    img, svg {
+      display: block;
+      max-inline-size: 100%;
+    }
+
+    a {
+      color: var(--copper-dark);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    :where(a:any-link, button, input, textarea, select):focus-visible {
+      outline: 3px solid var(--copper);
+      outline-offset: 3px;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link:focus-visible {
+      position: fixed;
+      inset-block-start: 1rem;
+      inset-inline-start: 1rem;
+      z-index: 100;
+      background: var(--slate);
+      color: #FFFFFF;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .container {
+      inline-size: min(100% - 2.5rem, var(--max));
+      margin-inline: auto;
+    }
+
+    /* Header */
+    .topbar {
+      background: var(--slate);
+      color: #E2E8F0;
+      font-size: 0.85rem;
+    }
+
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.4rem 1.5rem;
+      padding-block: 0.5rem;
+    }
+
+    .topbar a {
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .topbar a:hover {
+      text-decoration: underline;
+    }
+
+    .site-header {
+      background: var(--surface);
+      border-block-end: 1px solid var(--rule);
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: safe center;
+      justify-content: space-between;
+      gap: 0.85rem 1.5rem;
+      padding-block: 0.75rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--slate);
+    }
+
+    .brand img {
+      inline-size: 48px;
+      block-size: auto;
+      aspect-ratio: 243 / 216;
+      object-fit: contain;
+    }
+
+    .brand-name {
+      display: block;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.2rem;
+      letter-spacing: 0.04em;
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--zinc);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 600;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.25rem 1.4rem;
+    }
+
+    nav a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      color: var(--slate);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+
+    nav a:hover {
+      color: var(--copper-dark);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-block-size: 48px;
+      padding: 0.7rem 1.4rem;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+
+    .btn-primary {
+      background: var(--copper);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--copper-dark);
+    }
+
+    .btn-light {
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.55);
+    }
+
+    .btn-light:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+
+    /* Full-bleed photographic Hero */
+    .hero {
+      position: relative;
+      background: var(--slate);
+      color: #FFFFFF;
+      min-block-size: min(560px, 78dvh);
+      display: grid;
+      align-items: center;
+      overflow: clip;
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(95deg, rgba(16, 20, 26, 0.92) 0%, rgba(16, 20, 26, 0.78) 54%, rgba(16, 20, 26, 0.42) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding-block: clamp(3.25rem, 6vw, 5.25rem);
+      max-inline-size: 680px;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.85rem;
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #F2A883;
+    }
+
+    .eyebrow-dark {
+      color: var(--copper-dark);
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 1.5rem + 2.4vw, 3.55rem);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+      margin: 0 0 1.1rem;
+      color: #FFFFFF;
+    }
+
+    .hero-lead {
+      font-size: clamp(1.05rem, 0.98rem + 0.35vw, 1.2rem);
+      color: #E2E8F0;
+      margin: 0 0 1.9rem;
+      max-inline-size: 54ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem 1rem;
+      margin-block-end: 2rem;
+    }
+
+    .hero-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 2rem;
+      padding-block-start: 1.25rem;
+      border-block-start: 1px solid rgba(255, 255, 255, 0.22);
+      font-size: 0.9rem;
+      color: #E2E8F0;
+    }
+
+    .hero-strip strong {
+      color: #FFFFFF;
+    }
+
+    /* Sections */
+    .section {
+      padding-block: clamp(3rem, 2.2rem + 3vw, 4.75rem);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .section-white {
+      background: var(--surface);
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 1.35rem + 1.3vw, 2.45rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+      color: var(--slate);
+      margin: 0 0 0.7rem;
+    }
+
+    h3 {
+      font-family: var(--font-display);
+      font-size: 1.22rem;
+      line-height: 1.25;
+      font-weight: 600;
+      color: var(--slate);
+      margin: 0 0 0.45rem;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-inline-size: 58ch;
+      margin: 0 0 2.25rem;
+    }
+
+    /* Services */
+    .services-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+      gap: 1.15rem;
+    }
+
+    .service-card {
+      background: var(--bg);
+      border: 1px solid var(--rule);
+      border-block-start: 3px solid var(--slate);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      min-inline-size: 0;
+    }
+
+    .service-card:first-child {
+      border-block-start-color: var(--copper);
+    }
+
+    .service-num {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--copper-dark);
+      display: block;
+      margin-block-end: 0.5rem;
+    }
+
+    .service-card p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    /* Realisations Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+      gap: 1.25rem;
+    }
+
+    .gallery-item {
+      margin: 0;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      overflow: clip;
+    }
+
+    .gallery-item img {
+      inline-size: 100%;
+      block-size: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .gallery-item figcaption {
+      padding: 0.9rem 1.1rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--slate);
+      border-block-start: 1px solid var(--rule);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: start;
+    }
+
+    .contact-box {
+      background: var(--slate);
+      color: #E2E8F0;
+      border-radius: var(--radius);
+      padding: 1.75rem;
+    }
+
+    .contact-box h3 {
+      color: #FFFFFF;
+      margin-block-end: 0.85rem;
+    }
+
+    .contact-box address {
+      font-style: normal;
+      line-height: 1.8;
+    }
+
+    .contact-box a {
+      color: #FFFFFF;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    .tel-big {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: #F2A883 !important;
+      margin-block: 0.25rem 0.5rem;
+    }
+
+    .form-box {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      padding: clamp(1.5rem, 2.5vw, 2.15rem);
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      margin-block-end: 1rem;
+    }
+
+    label {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--slate);
+    }
+
+    input, select, textarea {
+      inline-size: 100%;
+      min-block-size: 46px;
+      padding: 0.65rem 0.8rem;
+      border: 1px solid #BDC6D2;
+      border-radius: var(--radius);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      color: var(--slate);
+      background: #FFFFFF;
+    }
+
+    textarea {
+      min-block-size: 112px;
+      resize: vertical;
+    }
+
+    .form-status {
+      margin-block-start: 0.9rem;
+      font-size: 0.925rem;
+      color: var(--copper-dark);
+      font-weight: 500;
+      min-block-size: 1.4em;
+    }
+
+    footer {
+      background: var(--slate);
+      color: #CBD5E1;
+      padding-block: 2.25rem 5.5rem;
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.25rem 2.5rem;
+    }
+
+    footer strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      color: #FFFFFF;
+      margin-block-end: 0.2rem;
+    }
+
+    footer a {
+      color: #FFFFFF;
+    }
+
+    @media (max-width: 900px) {
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        inline-size: min(100% - 1.75rem, var(--max));
+      }
+
+      .site-header {
+        position: static;
+      }
+
+      .hero {
+        min-block-size: auto;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu-principal" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Gilly (Charleroi) · N° d'entreprise BE 0845 580 375</span>
+      <span><a href="tel:0486123521">0486 12 35 21</a> · <a href="mailto:info@artitoit.be">info@artitoit.be</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil">
+        <img
+          src="https://impro.usercontent.one/appid/oneComWsb/domain/artitoit.be/media/artitoit.be/onewebmedia/ARTITOIT_LOGO_VECTO.png?etag=%22186ed-5db19d9b%22&amp;sourceContentType=image%2Fpng&amp;ignoreAspectRatio&amp;resize=243%2B216"
+          alt="Logo ARTITOIT SRL"
+          width="48"
+          height="43"
+        >
+        <span>
+          <span class="brand-name">ARTITOIT SRL</span>
+          <span class="brand-sub">Entreprise générale de toiture</span>
+        </span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#realisations">Réalisations</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn btn-primary" href="#contact">Devis gratuit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <section id="accueil" class="hero">
+      <img
+        class="hero-media"
+        src="https://impro.usercontent.one/appid/oneComWsb/domain/artitoit.be/media/artitoit.be/onewebmedia/IMG_1086.JPG?etag=%2239f2ad-5db1b6dd%22&amp;sourceContentType=image%2Fjpeg&amp;quality=85"
+        alt="Réalisation de toiture en ardoises par ARTITOIT SRL à Charleroi"
+        width="1200"
+        height="800"
+        fetchpriority="high"
+      >
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Couvreur-zingueur · Charleroi &amp; Gilly</p>
+        <h1>ARTITOIT SRL, installation, rénovation et réparation de toiture</h1>
+        <p class="hero-lead">
+          Toitures neuves en tuiles ou ardoises, zinguerie sur mesure façonnée en atelier, charpentes, isolation Sarking et plateformes à Gilly (Charleroi).
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Demander un devis gratuit</a>
+          <a class="btn btn-light" href="tel:0486123521">Appeler le 0486 12 35 21</a>
+        </div>
+        <div class="hero-strip">
+          <span><strong>Devis gratuit</strong></span>
+          <span><strong>Zinguerie façonnée en atelier</strong></span>
+          <span><strong>BE 0845 580 375</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-white">
+      <div class="container">
+        <p class="eyebrow eyebrow-dark">Travaux de toiture</p>
+        <h2>Des prestations complètes pour protéger durablement votre bâtiment</h2>
+        <p class="section-intro">
+          Interventions sur toitures inclinées, plateformes, charpentes et évacuations d'eaux pluviales autour de Gilly et Charleroi.
+        </p>
+        <ul class="services-grid">
+          <li class="service-card">
+            <span class="service-num">01</span>
+            <h3>Couverture ardoises, tuiles &amp; joint debout</h3>
+            <p>Pose de couvertures en ardoises naturelles ou artificielles, tuiles, ainsi qu'en zinc ou cuivre en joint debout.</p>
+          </li>
+          <li class="service-card">
+            <span class="service-num">02</span>
+            <h3>Zinguerie sur mesure en atelier</h3>
+            <p>Façonnage en atelier et pose de gouttières, descentes d'eau pluviale, chéneaux et habillages de corniches.</p>
+          </li>
+          <li class="service-card">
+            <span class="service-num">03</span>
+            <h3>Charpentes &amp; isolation Sarking</h3>
+            <p>Réalisation de charpentes traditionnelles ou préfabriquées et isolation intérieure ou extérieure par méthode Sarking.</p>
+          </li>
+          <li class="service-card">
+            <span class="service-num">04</span>
+            <h3>Toitures plates &amp; bardage</h3>
+            <p>Réalisation de toitures plates / plateformes et bardage vertical en ardoises naturelles ou artificielles, zinc, cuivre et siding.</p>
+          </li>
+          <li class="service-card">
+            <span class="service-num">05</span>
+            <h3>Combles, réparations &amp; entretien</h3>
+            <p>Aménagement de combles et greniers en placoplâtre, tous types de réparations, entretien et nettoyage de gouttières et corniches.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="realisations" class="section">
+      <div class="container">
+        <p class="eyebrow eyebrow-dark">Chantiers</p>
+        <h2>Quelques réalisations de l'entreprise</h2>
+        <p class="section-intro">
+          Couvertures ardoises, tuiles, zinguerie, réparations et isolation réalisées par ARTITOIT SRL.
+        </p>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img
+              src="https://impro.usercontent.one/appid/oneComWsb/domain/artitoit.be/media/artitoit.be/onewebmedia/IMG_0053.JPG?etag=%2215f6c7-5db1b6d6%22&amp;sourceContentType=image%2Fjpeg&amp;ignoreAspectRatio&amp;resize=351%2B263&amp;extract=0%2B0%2B351%2B231&amp;quality=85"
+              alt="Travaux de couverture en toiture par ARTITOIT SRL"
+              width="351"
+              height="231"
+              loading="lazy"
+            >
+            <figcaption>Couverture ardoises &amp; finitions</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="https://impro.usercontent.one/appid/oneComWsb/domain/artitoit.be/media/artitoit.be/onewebmedia/IMG_0297.jpg?etag=%22206def-5db1b6d8%22&amp;sourceContentType=image%2Fjpeg&amp;ignoreAspectRatio&amp;resize=351%2B468&amp;extract=0%2B0%2B351%2B231&amp;quality=85"
+              alt="Chantier de rénovation de toiture à Charleroi"
+              width="351"
+              height="231"
+              loading="lazy"
+            >
+            <figcaption>Rénovation et pose de couverture</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="https://impro.usercontent.one/appid/oneComWsb/domain/artitoit.be/media/artitoit.be/onewebmedia/IMG_0935.JPG?etag=%22800c0-5db96667%22&amp;sourceContentType=image%2Fjpeg&amp;rotate=90&amp;ignoreAspectRatio&amp;resize=350%2B467&amp;extract=0%2B69%2B350%2B231&amp;quality=85"
+              alt="Travaux de zinguerie et toiture par ARTITOIT SRL"
+              width="350"
+              height="231"
+              loading="lazy"
+            >
+            <figcaption>Zinguerie &amp; étanchéité</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-white">
+      <div class="container contact-grid">
+        <aside class="contact-box">
+          <h3>Coordonnées directes</h3>
+          <a class="tel-big" href="tel:0486123521">0486 12 35 21</a>
+          <address>
+            Autre ligne : <a href="tel:0475584942">0475 58 49 42</a><br>
+            E-mail : <a href="mailto:info@artitoit.be">info@artitoit.be</a><br>
+            Adresse : Rue Jean Jaurès 53, 6060 Gilly (Charleroi)<br>
+            N° d'entreprise : BE 0845 580 375
+          </address>
+        </aside>
+
+        <div class="form-box">
+          <h3>Une question ? Un devis gratuit ?</h3>
+          <p class="section-intro" style="margin-block-end: 1.25rem; font-size: 0.9375rem;">
+            Précisez la nature de vos travaux (neuf, rénovation, réparation, zinguerie ou isolation).
+          </p>
+          <form id="artitoit-form" novalidate>
+            <div class="field">
+              <label for="at-name">Nom</label>
+              <input id="at-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="at-email">E-mail</label>
+              <input id="at-email" name="email" type="email" inputmode="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="at-phone">Téléphone ou GSM</label>
+              <input id="at-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
+            </div>
+            <div class="field">
+              <label for="at-message">Votre demande</label>
+              <textarea id="at-message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Demander un devis</button>
+            <p id="at-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>ARTITOIT SRL</strong>
+        <span>Entreprise générale de toiture à Gilly (Charleroi)</span>
+      </div>
+      <div>
+        Rue Jean Jaurès 53, 6060 Gilly (Charleroi) · BE 0845 580 375<br>
+        <a href="tel:0486123521">0486 12 35 21</a> · <a href="mailto:info@artitoit.be">info@artitoit.be</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById("artitoit-form");
+      var status = document.getElementById("at-status");
+      if (!form || !status) return;
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+          status.textContent = "Veuillez remplir votre nom, votre e-mail, votre téléphone et votre message.";
+          form.reportValidity();
+          return;
+        }
+        status.textContent = "Démonstration interactive : joignez directement ARTITOIT SRL au 0486 12 35 21 ou à info@artitoit.be.";
+        form.reset();
+      });
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="artitoit-srl-charleroi" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=artitoit-srl-charleroi" data-cta-label="WhatsApp / Tél : +33 6 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "ARTITOIT SRL", "ctaLabel": "WhatsApp / Tél : +33 6 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=artitoit-srl-charleroi", "slug": "artitoit-srl-charleroi"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Fiscaliège
+
+> ACTUS
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Liège
+- Site officiel : https://www.fiscaliege.be/
+
+## Contact
+- Adresse : Rue Bagolet 59, 4000 Liège
+- Téléphone : +32 4 361 40 30
+- Email : info@fiscaliege.be
+- Horaires : Lun-Jeu 8h30-12h30 / 13h30-17h00; Ven 8h30-12h30 / 13h30-15h00

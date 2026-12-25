@@ -1,0 +1,14 @@
+# Fiduciaire de l'Est SA
+
+> Page d'accueil de la Fiduciaire de l'Est, experts comptables à Echternach et Luxembourg.
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Luxembourg
+- Site officiel : http://www.fidest.lu/
+
+## Contact
+- Adresse : 66, rue de Gasperich, L-1617 Luxembourg
+- Téléphone : (+352) 26 84 60 1
+- Email : info@fidest.lu

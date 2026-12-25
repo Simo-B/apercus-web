@@ -1,0 +1,14 @@
+# Fiduciaire MS Gestion SA
+
+> MSGESTION, la comptabilité au Luxembourg
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Diekirch
+- Site officiel : https://www.msgestion.lu/
+
+## Contact
+- Adresse : 14, Avenue de la Gare, L-9233 Diekirch
+- Téléphone : +352 80 27 78
+- Email : info@msgestion.lu

@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fiscaliège | Fiduciaire ITAA, fiscalité et comptabilité digitale à Liège</title>
+  <meta name="description" content="Fiscaliège à Liège : fiduciaire agréée ITAA et labellisée Région Wallonne depuis plus de 20 ans. Création d'entreprise, comptabilité digitale, fiscalité et conseil.">
+  <meta property="og:title" content="Fiscaliège — Fiscalité, Comptabilité &amp; Gestion à Liège">
+  <meta property="og:description" content="Dirigée par Eric Detroz (Expert-Comptable Fiscaliste ITAA). Accompagnement sur mesure des indépendants, PME et sociétés familiales à Liège et Rocourt.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "Fiscaliège",
+    "description": "Fiduciaire agréée I.T.A.A. et labellisée Région Wallonne à Liège depuis plus de 20 ans : création d'entreprise, comptabilité digitale, fiscalité et conseil.",
+    "email": "info@fiscaliege.be",
+    "telephone": "+32 4 361 40 30",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rue Bagolet 59",
+      "postalCode": "4000",
+      "addressLocality": "Liège",
+      "addressCountry": "BE"
+    },
+    "areaServed": ["Liège", "Rocourt"],
+    "openingHours": ["Mo-Th 08:30-12:30", "Mo-Th 13:30-17:00", "Fr 08:30-12:30", "Fr 13:30-15:00"]
+  }
+  </script>
+  <style>
+    :root {
+      --white: #FFFFFF;
+      --mist: #F3F5F7;
+      --charcoal: #1B2026;
+      --ruby: #B81D38;
+      --ruby-dark: #92162C;
+      --muted: #4E5863;
+      --rule: #DDE2E8;
+      --font-display: "Sora", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-sans: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --max: 1180px;
+      --radius: 4px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--white);
+      color: var(--charcoal);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1.0625rem;
+      line-height: 1.6;
+      background: var(--white);
+      color: var(--charcoal);
+      overflow-x: clip;
+    }
+
+    img, svg {
+      display: block;
+      max-inline-size: 100%;
+    }
+
+    a {
+      color: var(--ruby-dark);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    :where(a:any-link, button, input, textarea, select):focus-visible {
+      outline: 3px solid var(--ruby);
+      outline-offset: 3px;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link:focus-visible {
+      position: fixed;
+      inset-block-start: 1rem;
+      inset-inline-start: 1rem;
+      z-index: 100;
+      background: var(--charcoal);
+      color: #FFFFFF;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .container {
+      inline-size: min(100% - 2.5rem, var(--max));
+      margin-inline: auto;
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--white);
+      border-block-end: 1px solid var(--rule);
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: safe center;
+      justify-content: space-between;
+      gap: 0.85rem 1.5rem;
+      padding-block: 0.85rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--charcoal);
+    }
+
+    .brand-mark {
+      inline-size: 38px;
+      block-size: 38px;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .brand-name span {
+      color: var(--ruby);
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      font-weight: 600;
+      margin-block-start: 0.1rem;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.25rem 1.4rem;
+    }
+
+    nav a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      color: var(--charcoal);
+      text-decoration: none;
+      font-size: 0.94rem;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: var(--ruby);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-block-size: 46px;
+      padding: 0.65rem 1.35rem;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      font-family: var(--font-display);
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+    }
+
+    .btn-primary {
+      background: var(--ruby);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--ruby-dark);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--charcoal);
+      border-color: var(--charcoal);
+    }
+
+    .btn-secondary:hover {
+      background: var(--mist);
+    }
+
+    /* Hero */
+    .hero {
+      padding-block: clamp(3rem, 2.2rem + 3.6vw, 4.9rem);
+      background: var(--mist);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: center;
+    }
+
+    .kicker {
+      display: inline-block;
+      margin: 0 0 0.95rem;
+      padding: 0.25rem 0.65rem;
+      background: #FFFFFF;
+      border: 1px solid var(--rule);
+      border-inline-start: 3px solid var(--ruby);
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--charcoal);
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 1.45rem + 2.3vw, 3.35rem);
+      line-height: 1.09;
+      letter-spacing: -0.03em;
+      font-weight: 700;
+      margin: 0 0 1.05rem;
+      color: var(--charcoal);
+    }
+
+    .hero-lead {
+      font-size: 1.125rem;
+      color: var(--muted);
+      max-inline-size: 52ch;
+      margin: 0 0 1.8rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem 1rem;
+      margin-block-end: 2rem;
+    }
+
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin: 0;
+      padding-block-start: 1.35rem;
+      border-block-start: 1px solid #C8D0D8;
+    }
+
+    .stat-strip dt {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-block-end: 0.15rem;
+    }
+
+    .stat-strip dd {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--charcoal);
+    }
+
+    /* Digital Accounting Workflow SVG Card */
+    .workflow-card {
+      background: var(--white);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      padding: clamp(1.35rem, 2.2vw, 2rem);
+      min-inline-size: 0;
+    }
+
+    .workflow-title {
+      font-family: var(--font-display);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ruby-dark);
+      margin: 0 0 1rem;
+    }
+
+    .workflow-svg {
+      inline-size: 100%;
+      block-size: auto;
+      aspect-ratio: 440 / 280;
+    }
+
+    /* Sections */
+    .section {
+      padding-block: clamp(3rem, 2.2rem + 3vw, 4.75rem);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .section-mist {
+      background: var(--mist);
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 1.3rem + 1.25vw, 2.35rem);
+      line-height: 1.16;
+      letter-spacing: -0.025em;
+      font-weight: 700;
+      margin: 0 0 0.7rem;
+      color: var(--charcoal);
+    }
+
+    h3 {
+      font-family: var(--font-display);
+      font-size: 1.18rem;
+      line-height: 1.28;
+      font-weight: 600;
+      margin: 0 0 0.5rem;
+      color: var(--charcoal);
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-inline-size: 58ch;
+      margin: 0 0 2.2rem;
+    }
+
+    /* 4 Competencies */
+    .comp-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+      gap: 1.15rem;
+    }
+
+    .comp-card {
+      background: var(--white);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      padding: 1.65rem;
+      border-block-start: 3px solid var(--charcoal);
+      min-inline-size: 0;
+    }
+
+    .comp-card:nth-child(2) {
+      border-block-start-color: var(--ruby);
+    }
+
+    .comp-tag {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ruby-dark);
+      margin-block-end: 0.45rem;
+    }
+
+    .comp-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    /* Team / Direction */
+    .team-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: start;
+    }
+
+    .credential-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    .credential-list li {
+      background: var(--mist);
+      border: 1px solid var(--rule);
+      border-inline-start: 3px solid var(--ruby);
+      padding: 0.9rem 1.1rem;
+      font-size: 0.96rem;
+    }
+
+    .credential-list strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      color: var(--charcoal);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: start;
+    }
+
+    .info-box {
+      background: var(--charcoal);
+      color: #E2E7EC;
+      padding: clamp(1.5rem, 2.5vw, 2.1rem);
+      border-radius: var(--radius);
+    }
+
+    .info-box h3 {
+      color: #FFFFFF;
+      margin-block-end: 0.75rem;
+    }
+
+    .info-box address {
+      font-style: normal;
+      line-height: 1.75;
+      margin-block-end: 1.2rem;
+    }
+
+    .info-box a {
+      color: #FFFFFF;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .info-box a:hover {
+      text-decoration: underline;
+    }
+
+    .hours-table {
+      inline-size: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    .hours-table th,
+    .hours-table td {
+      text-align: start;
+      padding-block: 0.45rem;
+      border-block-end: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .hours-table th {
+      color: #FFFFFF;
+      padding-inline-end: 1rem;
+    }
+
+    .form-box {
+      background: var(--white);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      padding: clamp(1.5rem, 2.5vw, 2.1rem);
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      margin-block-end: 0.95rem;
+    }
+
+    label {
+      font-family: var(--font-display);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--charcoal);
+    }
+
+    input, select, textarea {
+      inline-size: 100%;
+      min-block-size: 46px;
+      padding: 0.6rem 0.8rem;
+      border: 1px solid #C2CBD4;
+      border-radius: var(--radius);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      color: var(--charcoal);
+      background: #FFFFFF;
+    }
+
+    textarea {
+      min-block-size: 112px;
+      resize: vertical;
+    }
+
+    .form-status {
+      margin-block-start: 0.9rem;
+      font-size: 0.94rem;
+      color: var(--ruby-dark);
+      font-weight: 600;
+      min-block-size: 1.4em;
+    }
+
+    footer {
+      background: var(--charcoal);
+      color: #C7D0D8;
+      padding-block: 2.25rem 5.5rem;
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.25rem 2.5rem;
+    }
+
+    footer strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      color: #FFFFFF;
+      margin-block-end: 0.2rem;
+    }
+
+    footer a {
+      color: #FFFFFF;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .team-grid,
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .comp-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        inline-size: min(100% - 1.75rem, var(--max));
+      }
+
+      .site-header {
+        position: static;
+      }
+
+      .stat-strip {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu-principal" class="skip-link visually-hidden">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil">
+        <svg class="brand-mark" viewBox="0 0 38 38" aria-hidden="true">
+          <rect width="38" height="38" rx="4" fill="#1B2026"/>
+          <rect x="8" y="21" width="5" height="9" fill="#FFFFFF"/>
+          <rect x="16.5" y="15" width="5" height="15" fill="#B81D38"/>
+          <rect x="25" y="9" width="5" height="21" fill="#FFFFFF"/>
+        </svg>
+        <span>
+          <span class="brand-name">Fisca<span>Liège</span></span>
+          <span class="brand-sub">Fiscalité · Comptabilité · Gestion</span>
+        </span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#equipe">Notre équipe</a></li>
+          <li><a href="#contact">Coordonnées</a></li>
+          <li><a class="btn btn-primary" href="#contact">Prendre rendez-vous</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker">Fiduciaire agréée I.T.A.A. · Région Wallonne</p>
+          <h1>Fiscaliège, conseil fiscal et comptabilité digitale à Liège</h1>
+          <p class="hero-lead">
+            Depuis plus de 20 ans, notre fiduciaire accompagne les indépendants, PME, sociétés familiales et commerçants avec une approche alliant rigueur, proximité et outils digitaux sécurisés.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Planifier un premier échange</a>
+            <a class="btn btn-secondary" href="tel:+3243614030">+32 4 361 40 30</a>
+          </div>
+          <dl class="stat-strip">
+            <div>
+              <dt>Expérience</dt>
+              <dd>20+ ans</dd>
+            </div>
+            <div>
+              <dt>Membres I.T.A.A.</dt>
+              <dd>Dirigeant + 4 collab.</dd>
+            </div>
+            <div>
+              <dt>Bureaux</dt>
+              <dd>Liège &amp; Rocourt</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="workflow-card" aria-label="Parcours comptabilité digitale">
+          <p class="workflow-title">Comptabilité digitale collaborative</p>
+          <svg class="workflow-svg" viewBox="0 0 440 280" role="img" aria-label="Schéma du flux de comptabilité digitale : dépôt sécurisé, suivi comptable et conseil fiscal I.T.A.A.">
+            <rect x="0" y="0" width="440" height="280" fill="#F8FAFC"/>
+            <!-- Step 1 -->
+            <rect x="24" y="34" width="392" height="58" rx="4" fill="#FFFFFF" stroke="#DDE2E8" stroke-width="1.5"/>
+            <rect x="24" y="34" width="6" height="58" rx="2" fill="#1B2026"/>
+            <text x="48" y="59" fill="#1B2026" font-family="Sora, sans-serif" font-size="13" font-weight="700">01 · Échange digital sécurisé</text>
+            <text x="48" y="79" fill="#4E5863" font-family="Source Sans 3, sans-serif" font-size="12">Transmission dématérialisée et structurée de vos documents</text>
+            <!-- Connector -->
+            <line x1="220" y1="92" x2="220" y2="112" stroke="#B81D38" stroke-width="2"/>
+            <!-- Step 2 -->
+            <rect x="24" y="112" width="392" height="58" rx="4" fill="#FFFFFF" stroke="#DDE2E8" stroke-width="1.5"/>
+            <rect x="24" y="112" width="6" height="58" rx="2" fill="#B81D38"/>
+            <text x="48" y="137" fill="#1B2026" font-family="Sora, sans-serif" font-size="13" font-weight="700">02 · Tenue &amp; tableaux de bord</text>
+            <text x="48" y="157" fill="#4E5863" font-family="Source Sans 3, sans-serif" font-size="12">Encodages, situations périodiques, suivi budgétaire</text>
+            <!-- Connector -->
+            <line x1="220" y1="170" x2="220" y2="190" stroke="#B81D38" stroke-width="2"/>
+            <!-- Step 3 -->
+            <rect x="24" y="190" width="392" height="58" rx="4" fill="#1B2026"/>
+            <rect x="24" y="190" width="6" height="58" rx="2" fill="#B81D38"/>
+            <text x="48" y="215" fill="#FFFFFF" font-family="Sora, sans-serif" font-size="13" font-weight="700">03 · Optimisation fiscale I.T.A.A.</text>
+            <text x="48" y="235" fill="#D5DCE4" font-family="Source Sans 3, sans-serif" font-size="12">Déclarations TVA, IPP, ISOC, IPM et accompagnement contrôles</text>
+          </svg>
+        </aside>
+      </div>
+    </section>
+
+    <section id="competences" class="section">
+      <div class="container">
+        <p class="kicker">Nos compétences</p>
+        <h2>Un suivi pluridisciplinaire à chaque étape</h2>
+        <p class="section-intro">
+          Fiscaliège accompagne les sociétés, dirigeants d'entreprises, commerçants et indépendants bien au-delà de la simple tenue comptable.
+        </p>
+
+        <ul class="comp-grid">
+          <li class="comp-card">
+            <span class="comp-tag">01 · Création</span>
+            <h3>Création d'entreprise</h3>
+            <p>Fiduciaire labellisée par la Région Wallonne : plan financier, démarches jusqu'à la signature notariale, inscription BCE, identification TVA, affiliation sociale et recherche de financements.</p>
+          </li>
+          <li class="comp-card">
+            <span class="comp-tag">02 · Comptabilité</span>
+            <h3>Comptabilité &amp; digitalisation</h3>
+            <p>Organisation, tenue et supervision sur mesure : encodages, situations comptables, tableaux de bord, suivi de budgets et plateformes sécurisées pour l'échange digital de vos pièces.</p>
+          </li>
+          <li class="comp-card">
+            <span class="comp-tag">03 · Fiscalité</span>
+            <h3>Fiscalité &amp; défense</h3>
+            <p>Déclarations TVA, IPP, ISOC, IPM, fiches fiscales, précompte mobilier, optimisation légale, contacts avec l'Administration et défense active lors des contrôles fiscaux ou TVA.</p>
+          </li>
+          <li class="comp-card">
+            <span class="comp-tag">04 · Réseau</span>
+            <h3>Conseils &amp; partenariats</h3>
+            <p>Suivi régulier appuyé par un réseau de banquiers, avocats fiscalistes, secrétariats sociaux agréés, réviseurs d'entreprise et notaires.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="equipe" class="section section-mist">
+      <div class="container team-grid">
+        <div>
+          <p class="kicker">Notre équipe</p>
+          <h2>Une direction expérimentée et une équipe à taille humaine</h2>
+          <p class="section-intro" style="margin-block-end: 1.15rem;">
+            Fort d'une expérience de plus de 30 ans dans le métier, <strong>Eric Detroz</strong> dirige Fiscaliège en s'appuyant sur des collaborateurs expérimentés, dont <strong>4 membres de l'I.T.A.A.</strong>.
+          </p>
+          <p style="margin: 0; color: var(--muted);">
+            Chaque client bénéficie d'un suivi clair, de proximité et tourné vers l'anticipation des évolutions fiscales.
+          </p>
+        </div>
+
+        <ul class="credential-list">
+          <li>
+            <strong>Expert-Comptable Fiscaliste — I.T.A.A.</strong>
+            Membre de l'Institute of Tax Advisors &amp; Accountants (Eric Detroz + 4 collaborateurs membres).
+          </li>
+          <li>
+            <strong>Formation universitaire &amp; fiscale</strong>
+            Master en Administration des Affaires (Université de Liège) et diplôme de conseiller fiscal CBCEC.
+          </li>
+          <li>
+            <strong>Reconnaissance régionale</strong>
+            Expert agréé et fiduciaire labellisée par la Région Wallonne.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <aside class="info-box">
+          <h3>Bureaux de Liège &amp; Rocourt</h3>
+          <address>
+            <strong>Bureau principal :</strong><br>
+            Rue Bagolet 59, 4000 Liège<br>
+            <strong>Bureau secondaire :</strong><br>
+            4000 Rocourt (sur rendez-vous uniquement)<br>
+            Tél. : <a href="tel:+3243614030">+32 4 361 40 30</a><br>
+            E-mail : <a href="mailto:info@fiscaliege.be">info@fiscaliege.be</a>
+          </address>
+
+          <table class="hours-table">
+            <caption class="visually-hidden">Horaires d'ouverture de Fiscaliège</caption>
+            <tbody>
+              <tr>
+                <th scope="row">Lundi – Jeudi</th>
+                <td>8h30 – 12h30 / 13h30 – 17h00</td>
+              </tr>
+              <tr>
+                <th scope="row">Vendredi</th>
+                <td>8h30 – 12h30 / 13h30 – 15h00</td>
+              </tr>
+            </tbody>
+          </table>
+        </aside>
+
+        <div class="form-box">
+          <h3>Contacter Fiscaliège</h3>
+          <p class="section-intro" style="margin-block-end: 1.25rem; font-size: 0.96rem;">
+            Décrivez votre besoin ou appelez directement le <a href="tel:+3243614030">+32 4 361 40 30</a>.
+          </p>
+          <form id="fisc-form" novalidate>
+            <div class="field">
+              <label for="fl-name">Nom et prénom</label>
+              <input id="fl-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="fl-email">E-mail</label>
+              <input id="fl-email" name="email" type="email" inputmode="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="fl-topic">Objet</label>
+              <select id="fl-topic" name="topic">
+                <option value="Création d'entreprise">Création d'entreprise</option>
+                <option value="Comptabilité et digitalisation">Comptabilité et digitalisation</option>
+                <option value="Fiscalité / Contrôle TVA">Fiscalité / Contrôle TVA</option>
+                <option value="Conseil PME / indépendant">Conseil PME / indépendant</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fl-message">Votre message</label>
+              <textarea id="fl-message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+            <p id="fl-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Fiscaliège</strong>
+        <span>Fiduciaire agréée I.T.A.A. · Labellisée Région Wallonne</span>
+      </div>
+      <div>
+        Rue Bagolet 59, 4000 Liège · Rocourt (sur RDV)<br>
+        <a href="tel:+3243614030">+32 4 361 40 30</a> · <a href="mailto:info@fiscaliege.be">info@fiscaliege.be</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById("fisc-form");
+      var status = document.getElementById("fl-status");
+      if (!form || !status) return;
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+          status.textContent = "Veuillez renseigner votre nom, votre e-mail et votre message.";
+          form.reportValidity();
+          return;
+        }
+        status.textContent = "Démonstration interactive : contactez Fiscaliège directement au +32 4 361 40 30 ou à info@fiscaliege.be.";
+        form.reset();
+      });
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="fiscaliege-liege" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=fiscaliege-liege" data-cta-label="WhatsApp / Tél : +33 6 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Fiscaliège", "ctaLabel": "WhatsApp / Tél : +33 6 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=fiscaliege-liege", "slug": "fiscaliege-liege"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>
