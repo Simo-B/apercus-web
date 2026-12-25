@@ -1,0 +1,15 @@
+# Maison Hamelin
+
+> L'entreprise Hamelin implantée à Medan intervient également à Villennes-sur-Seine, chez les particuliers et les professionnels, pour les travaux de peinture
+
+## Informations principales
+- Activité : rénovation
+- Type Schema.org : HomeAndConstructionBusiness
+- Ville : Médan
+- Site officiel : https://www.maison-hamelin.fr/
+
+## Contact
+- Adresse : 43 Rue de Verdun, 78670 Médan
+- Téléphone : +33 1 39 75 82 74
+- Email : clovis.hamelin@maisonhamelin.fr
+- Horaires : Lun–Ven 8h00–12h00 / 13h00–18h00 (sur rendez-vous)

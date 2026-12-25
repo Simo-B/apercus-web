@@ -1,0 +1,14 @@
+# Atelier d'architecture Champetier de Ribes
+
+> atelier d'architecture champetier de ribes versailles,78, architecte, versailles
+
+## Informations principales
+- Activité : architecte
+- Type Schema.org : ProfessionalService
+- Ville : Versailles
+- Site officiel : http://champetierarchitecture.fr/agence.html
+
+## Contact
+- Adresse : 20bis rue du Maréchal de Lattre de Tassigny, 78000 Versailles
+- Téléphone : +33 1 39 54 86 19
+- Email : ateliercdr@orange.fr

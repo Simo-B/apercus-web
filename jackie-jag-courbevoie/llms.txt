@@ -1,0 +1,13 @@
+# Jackie-Jag'
+
+## Informations principales
+- Activité : garage
+- Type Schema.org : AutoRepair
+- Ville : Courbevoie
+- Site officiel : http://www.jackie-jag.fr/
+
+## Contact
+- Adresse : 5 Rue Franklin, 92400 Courbevoie
+- Téléphone : +33 1 47 37 27 12
+- Email : cedricprevot@jackie-jag.fr
+- Horaires : Lun–Jeu 8h30–12h00 / 13h30–18h00 ; Ven 8h30–12h00 / 13h30–17h00

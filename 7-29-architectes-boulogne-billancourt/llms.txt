@@ -1,0 +1,12 @@
+# 7-29 Architectes
+
+## Informations principales
+- Activité : architecte
+- Type Schema.org : ProfessionalService
+- Ville : Boulogne-Billancourt
+- Site officiel : https://7-29.fr/
+
+## Contact
+- Adresse : 29 rue Traversière, 92100 Boulogne-Billancourt
+- Téléphone : +33 1 46 21 77 77
+- Email : archis@7-29.fr

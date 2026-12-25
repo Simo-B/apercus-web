@@ -1,0 +1,15 @@
+# Société TEFAUR
+
+> Entreprise en charpente, couverture, plomberie, chauffage et petite maçonnerie Nus vous accompagnons à la réalisation de vos travaux depuis 1987.
+
+## Informations principales
+- Activité : couvreur
+- Type Schema.org : RoofingContractor
+- Ville : Croissy-sur-Seine
+- Site officiel : https://www.tefaur.fr/
+
+## Contact
+- Adresse : 23 Bd Fernand Hostachy, 78290 Croissy-sur-Seine
+- Téléphone : +33 1 34 80 04 20
+- Email : contact@tefaur.fr
+- Horaires : Lun, Mer 9h30–12h00 / 14h00–17h30 ; Mar, Jeu, Ven 9h30–13h00
