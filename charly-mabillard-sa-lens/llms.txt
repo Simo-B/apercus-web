@@ -1,0 +1,14 @@
+# Charly Mabillard SA
+
+> Charly Mabillard SA - Votre spécialiste en menuiserie sur mesure à Lens. Conception, fabrication et rénovation de menuiseries haut de gamme pour particuliers et professionnels.
+
+## Informations principales
+- Activité : menuiserie
+- Type Schema.org : HomeAndConstructionBusiness
+- Ville : Lens
+- Site officiel : https://www.charly-mabillard-sa.ch/
+
+## Contact
+- Adresse : Route de Sergnou 26, 1978 Lens
+- Téléphone : +41 27 483 18 24
+- Email : charlymabillardsa@gmail.com

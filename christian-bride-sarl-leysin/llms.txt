@@ -1,0 +1,14 @@
+# Christian Bride Sàrl
+
+> Depuis 1996, l'entreprise Christian Bride Sàrl est spécialisée en ferblanterie, couverture, chauffage et sanitaires. Contactez-nous pour un devis rapide.
+
+## Informations principales
+- Activité : toiture
+- Type Schema.org : RoofingContractor
+- Ville : Leysin
+- Site officiel : https://www.christian-bride.ch/
+
+## Contact
+- Adresse : Route des Ormonts 26, 1854 Leysin
+- Téléphone : 024 494 40 04
+- Email : bureau.bride@bluewin.ch

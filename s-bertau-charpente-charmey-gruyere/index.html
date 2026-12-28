@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S. Bertau Charpente — Charpente traditionnelle à Charmey (Gruyère)</title>
+  <meta name="description" content="Stéphane Bertau Charpente à Charmey : charpente traditionnelle, ossatures bois, rénovation par résine époxy, terrasses et bardages en Gruyère, Fribourg et Riviera vaudoise.">
+  <meta property="og:title" content="S. Bertau Charpente — Charmey (Gruyère)">
+  <meta property="og:description" content="Plus de 30 ans d'expérience en charpente traditionnelle, ossatures bois et restauration par résine époxy à Charmey, Gruyère et Fribourg.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CH">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600%3B700&family=Public+Sans:wght@400%3B500%3B600&display=swap">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "S. Bertau Charpente",
+    "alternateName": "Stéphane Bertau Charpente",
+    "description": "Charpentes bois sur mesure, ossatures bois, rénovations et restauration par résine époxy à Charmey (Gruyère), canton de Fribourg et Riviera vaudoise.",
+    "url": "https://www.bertaucharpente.ch/",
+    "telephone": "+41 76 264 35 42",
+    "email": "info@bertaucharpente.ch",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rue du Village d'En Haut 6",
+      "postalCode": "1637",
+      "addressLocality": "Charmey",
+      "addressRegion": "FR",
+      "addressCountry": "CH"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "07:00",
+        "closes": "12:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "13:00",
+        "closes": "17:00"
+      }
+    ],
+    "areaServed": "La Gruyère, Canton de Fribourg, Riviera vaudoise"
+  }
+  </script>
+  <style>
+    :root {
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-6: 24px;
+      --space-8: 32px;
+      --space-12: 48px;
+      --space-16: 64px;
+      --space-24: 96px;
+
+      --surface: #F5F2ED;
+      --surface-alt: #E9E3DA;
+      --surface-card: #FCFAF7;
+      --surface-dark: #1D1814;
+      --logo-bg: #503D2D;
+      --ink: #1D1814;
+      --ink-muted: #52473E;
+      --ink-on-dark: #F5F2ED;
+      --ink-on-dark-muted: #D2C8BC;
+      --border: #CFC5B7;
+      --accent: #2A5243;
+      --accent-hover: #1E3D31;
+      --accent-ink: #FCFAF7;
+      --ochre-on-dark: #E0B268;
+      --radius: 2px;
+
+      --font-display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+      --font-body: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+      --fs-sm: 0.875rem;
+      --fs-base: 1rem;
+      --fs-md: 1.375rem;
+      --fs-lg: clamp(1.75rem, 1.3rem + 1.5vw, 2.5rem);
+      --fs-xl: clamp(2.5rem, 1.6rem + 3.2vw, 4.25rem);
+
+      --container: 1184px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scrollbar-gutter: stable;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: var(--fs-base);
+      line-height: 1.6;
+      color: var(--ink);
+      background-color: var(--surface);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-inline-size: 100%;
+      block-size: auto;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .on-dark :focus-visible {
+      outline-color: var(--ochre-on-dark);
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100px;
+      inset-inline-start: var(--space-4);
+      padding: var(--space-3) var(--space-4);
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: var(--radius);
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      inset-block-start: var(--space-4);
+    }
+
+    .container {
+      width: 100%;
+      max-inline-size: var(--container);
+      margin-inline: auto;
+      padding-inline: var(--space-4);
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding-inline: var(--space-6);
+      }
+    }
+
+    /* Dark Top Utility Strip */
+    .utility-bar {
+      background-color: #14100D;
+      color: var(--ink-on-dark-muted);
+      border-block-end: 1px solid #352B23;
+      font-size: var(--fs-sm);
+    }
+
+    .utility-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-2) var(--space-6);
+      padding-block: var(--space-2);
+    }
+
+    .utility-inner a {
+      text-decoration: none;
+      color: var(--ink-on-dark);
+      font-weight: 500;
+    }
+
+    .utility-inner a:hover {
+      color: var(--ochre-on-dark);
+    }
+
+    /* Authoritative Dark Header matching negative logo */
+    .site-header {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+      background-color: var(--surface-dark);
+      border-block-end: 1px solid #3E3127;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-3);
+      min-block-size: 72px;
+      padding-block: var(--space-2);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-3);
+      text-decoration: none;
+      min-inline-size: 0;
+      min-block-size: 44px;
+    }
+
+    .brand-logo-tile {
+      display: grid;
+      place-items: center;
+      inline-size: 44px;
+      block-size: 44px;
+      background-color: var(--logo-bg);
+      border: 1px solid #6E5845;
+      border-radius: var(--radius);
+      overflow: clip;
+      flex-shrink: 0;
+    }
+
+    .brand-logo-tile img {
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: contain;
+    }
+
+    .brand-text {
+      display: grid;
+      line-height: 1.08;
+      min-inline-size: 0;
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-size: var(--fs-base);
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--ink-on-dark);
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: var(--fs-sm);
+      color: var(--ink-on-dark-muted);
+      white-space: nowrap;
+    }
+
+    @media (min-width: 920px) {
+      .header-inner {
+        gap: var(--space-6);
+        min-block-size: 76px;
+      }
+      .brand-logo-tile {
+        inline-size: 56px;
+        block-size: 56px;
+      }
+      .brand-title {
+        font-size: var(--fs-md);
+      }
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      min-block-size: 44px;
+      min-inline-size: 44px;
+      padding: var(--space-2) var(--space-3);
+      background: #2C231C;
+      color: var(--ink-on-dark);
+      border: 1px solid #594739;
+      border-radius: var(--radius);
+      font-family: var(--font-body);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .nav-list {
+      margin: 0;
+      padding: var(--space-4);
+      list-style: none;
+      background: #261E18;
+      border: 1px solid #594739;
+      border-radius: var(--radius);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+      position: fixed;
+      inset: auto;
+      inset-block-start: 80px;
+      inset-inline-end: var(--space-6);
+      inline-size: min(82dvw, 280px);
+    }
+
+    .nav-list:is(:popover-open, .\:popover-open) {
+      display: grid;
+      gap: var(--space-2);
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      padding-inline: var(--space-3);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      color: var(--ink-on-dark);
+      text-decoration: none;
+      border-radius: var(--radius);
+    }
+
+    .nav-link:hover {
+      background-color: #362A22;
+      color: var(--ochre-on-dark);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-block-size: 44px;
+      padding: var(--space-3) var(--space-6);
+      font-family: var(--font-body);
+      font-size: var(--fs-base);
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: #3E7862;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      color: var(--accent-ink);
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      color: var(--ink-on-dark);
+      border-color: rgba(245, 242, 237, 0.72);
+    }
+
+    .btn-outline-light:hover {
+      background-color: var(--ink-on-dark);
+      color: var(--surface-dark);
+    }
+
+    .btn-header {
+      padding: var(--space-2) var(--space-4);
+      font-size: var(--fs-sm);
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: #3E7862;
+      white-space: nowrap;
+    }
+
+    .btn-header:hover {
+      background-color: var(--accent-hover);
+      color: var(--accent-ink);
+    }
+
+    @media (min-width: 920px) {
+      .menu-toggle {
+        display: none;
+      }
+      .nav-list,
+      .nav-list[popover] {
+        position: static;
+        display: flex;
+        align-items: center;
+        gap: var(--space-2);
+        inline-size: auto;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        box-shadow: none;
+      }
+    }
+
+    /* Typography */
+    h1, h2, h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.015em;
+    }
+
+    h1 {
+      font-size: var(--fs-xl);
+      line-height: 0.98;
+    }
+
+    h2 {
+      font-size: var(--fs-lg);
+      line-height: 1.06;
+    }
+
+    h3 {
+      font-size: var(--fs-md);
+      line-height: 1.15;
+    }
+
+    p {
+      margin: 0;
+      max-inline-size: 64ch;
+    }
+
+    .eyebrow {
+      margin: 0 0 var(--space-3);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .on-dark .eyebrow {
+      color: var(--ochre-on-dark);
+    }
+
+    /* Dark Editorial Hero */
+    .hero {
+      position: relative;
+      background-color: var(--surface-dark);
+      color: var(--ink-on-dark);
+      overflow: clip;
+      border-block-end: 4px solid var(--accent);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(95deg, rgba(24, 19, 15, 0.9) 0%, rgba(24, 19, 15, 0.72) 55%, rgba(24, 19, 15, 0.36) 100%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      padding-block: var(--space-16) var(--space-24);
+      display: grid;
+      gap: var(--space-6);
+      max-inline-size: 700px;
+    }
+
+    .hero-lead {
+      font-size: var(--fs-md);
+      line-height: 1.45;
+      color: #F2ECE4;
+      max-inline-size: 46ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      margin-block-start: var(--space-2);
+    }
+
+    /* Sections */
+    .section {
+      padding-block: var(--space-16);
+    }
+
+    .section-alt {
+      background-color: var(--surface-alt);
+      border-block: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: grid;
+      gap: var(--space-3);
+      margin-block-end: var(--space-12);
+      max-inline-size: 64ch;
+    }
+
+    .section-head p {
+      color: var(--ink-muted);
+    }
+
+    /* 4-Pillar Engineering Matrix */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+    }
+
+    .service-panel {
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-block-start: 3px solid var(--accent);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: grid;
+      gap: var(--space-4);
+      align-content: start;
+    }
+
+    .service-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: var(--space-3);
+    }
+
+    .service-list li {
+      padding-block-start: var(--space-3);
+      border-block-start: 1px solid var(--border);
+      display: grid;
+      gap: var(--space-1);
+    }
+
+    .service-list strong {
+      color: var(--ink);
+      font-size: var(--fs-base);
+    }
+
+    .service-list span {
+      color: var(--ink-muted);
+      font-size: var(--fs-sm);
+    }
+
+    @media (min-width: 760px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .service-panel {
+        padding: var(--space-8);
+      }
+    }
+
+    /* Epoxy Before / After Feature */
+    .epoxy-band {
+      background-color: var(--surface-dark);
+      color: var(--ink-on-dark);
+      padding-block: var(--space-16);
+    }
+
+    .epoxy-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+      align-items: center;
+    }
+
+    .epoxy-copy {
+      display: grid;
+      gap: var(--space-4);
+    }
+
+    .epoxy-copy p {
+      color: var(--ink-on-dark-muted);
+    }
+
+    .ba-pair {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-4);
+    }
+
+    .ba-card {
+      margin: 0;
+      background-color: #2A221B;
+      border: 1px solid #4A3C30;
+      border-radius: var(--radius);
+      overflow: clip;
+    }
+
+    .ba-frame {
+      aspect-ratio: 3 / 4;
+      overflow: clip;
+    }
+
+    .ba-frame img {
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+    }
+
+    .ba-card figcaption {
+      padding: var(--space-3) var(--space-4);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      color: var(--ink-on-dark);
+      border-block-start: 1px solid #4A3C30;
+    }
+
+    .ba-tag {
+      color: var(--ochre-on-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    @media (min-width: 560px) {
+      .ba-pair {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 960px) {
+      .epoxy-band {
+        padding-block: var(--space-24);
+      }
+      .epoxy-layout {
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+        gap: var(--space-12);
+      }
+    }
+
+    /* Field Gallery */
+    .gallery-wide {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+    }
+
+    .gallery-portraits {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      margin-block-start: var(--space-6);
+    }
+
+    .photo-card {
+      margin: 0;
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: clip;
+      display: grid;
+      grid-template-rows: auto 1fr;
+    }
+
+    .photo-frame {
+      aspect-ratio: 16 / 10;
+      overflow: clip;
+      background-color: var(--surface-alt);
+    }
+
+    .photo-frame.is-portrait {
+      aspect-ratio: 3 / 4;
+    }
+
+    .photo-frame img {
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+    }
+
+    .photo-card figcaption {
+      padding: var(--space-4);
+      border-block-start: 1px solid var(--border);
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+    }
+
+    .photo-card figcaption strong {
+      display: block;
+      font-size: var(--fs-base);
+      color: var(--ink);
+    }
+
+    @media (min-width: 680px) {
+      .gallery-wide {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .gallery-portraits {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1020px) {
+      .gallery-portraits {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    /* Why Us Strip */
+    .reasons-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-4);
+    }
+
+    .reason-item {
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: grid;
+      gap: var(--space-2);
+    }
+
+    .reason-item p {
+      color: var(--ink-muted);
+      font-size: var(--fs-sm);
+    }
+
+    @media (min-width: 640px) {
+      .reasons-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1020px) {
+      .reasons-grid {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    /* Dark Contact & Hours */
+    .contact-section {
+      background-color: var(--surface-dark);
+      color: var(--ink-on-dark);
+      padding-block: var(--space-16);
+      border-block-start: 4px solid var(--accent);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+    }
+
+    .contact-brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: var(--space-4);
+      margin-block-end: var(--space-6);
+    }
+
+    .contact-brand-lockup .logo-box {
+      inline-size: 96px;
+      block-size: 96px;
+      background-color: var(--logo-bg);
+      border: 1px solid #6E5845;
+      border-radius: var(--radius);
+      padding: var(--space-1);
+      flex-shrink: 0;
+    }
+
+    .contact-brand-lockup .logo-box img {
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: contain;
+    }
+
+    .contact-copy p {
+      color: var(--ink-on-dark-muted);
+    }
+
+    .contact-box {
+      background-color: #28211B;
+      border: 1px solid #4A3C30;
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: grid;
+      gap: var(--space-4);
+    }
+
+    .c-row {
+      padding-block-end: var(--space-4);
+      border-block-end: 1px solid #413429;
+      display: grid;
+      gap: var(--space-1);
+    }
+
+    .c-row:last-child {
+      padding-block-end: 0;
+      border-block-end: 0;
+    }
+
+    .c-label {
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ochre-on-dark);
+    }
+
+    .c-value {
+      font-size: var(--fs-md);
+      font-weight: 500;
+      color: var(--ink-on-dark);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      overflow-wrap: anywhere;
+    }
+
+    a.c-value:hover {
+      color: var(--ochre-on-dark);
+      text-decoration: underline;
+    }
+
+    .hours-line {
+      color: var(--ink-on-dark);
+      font-size: var(--fs-base);
+    }
+
+    @media (min-width: 880px) {
+      .contact-section {
+        padding-block: var(--space-24);
+      }
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+        gap: var(--space-12);
+        align-items: start;
+      }
+      .contact-box {
+        padding: var(--space-8);
+      }
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: #14100D;
+      color: var(--ink-on-dark-muted);
+      padding-block: var(--space-6);
+      font-size: var(--fs-sm);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      justify-content: space-between;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      min-block-size: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .footer-links a:hover {
+      color: var(--ink-on-dark);
+      text-decoration: underline;
+    }
+
+    @media (min-width: 720px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <div class="utility-bar on-dark">
+    <div class="container utility-inner">
+      <span>Lun – Ven : 07h00 – 12h00 / 13h00 – 17h00 · Sam – Dim : Fermé</span>
+      <a href="tel:+41762643542">076 264 35 42</a>
+    </div>
+  </div>
+
+  <header class="site-header on-dark">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="S. Bertau Charpente — Retour en haut">
+        <span class="brand-logo-tile">
+          <img
+            src="https://le-de.cdn-website.com/597929e1f6be435cb461e999054bd796/dms3rep/multi/opt/SBertau_logo_Negatif-1920w.jpg"
+            alt="Logo S. Bertau Charpente"
+            width="1182"
+            height="1182">
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">S. Bertau Charpente</span>
+          <span class="brand-sub">Charmey · Gruyère</span>
+        </span>
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <button class="menu-toggle" type="button" popovertarget="nav-menu" popovertargetaction="toggle" aria-controls="nav-menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="nav-menu" class="nav-list" popover="auto">
+          <li><a class="nav-link" href="#services">Services</a></li>
+          <li><a class="nav-link" href="#epoxy">Résine époxy</a></li>
+          <li><a class="nav-link" href="#realisations">Chantiers</a></li>
+          <li><a class="btn btn-header" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="accueil" class="hero on-dark">
+      <img
+        class="hero-bg"
+        src="https://le-de.cdn-website.com/597929e1f6be435cb461e999054bd796/dms3rep/multi/opt/IMG-20250521-WA0003-1920w.jpeg"
+        alt="Travaux de bardage bois sur échafaudage face au panorama de la Gruyère"
+        width="1920"
+        height="1080"
+        fetchpriority="high">
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-inner">
+          <p class="eyebrow">Gruyère · Fribourg · Riviera vaudoise</p>
+          <h1>S. Bertau Charpente</h1>
+          <p class="hero-lead">
+            Charpente traditionnelle, ossatures bois et restauration structurelle. Fort de plus de 30 ans d'expérience, Stéphane Bertau accompagne particuliers et professionnels depuis Charmey.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+41762643542">Appelez pour un devis</a>
+            <a class="btn btn-outline-light" href="#services">Découvrir les services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Prestations</p>
+          <h2>Une maîtrise complète des ouvrages en bois</h2>
+          <p>
+            De la conception à la pose sur site, en passant par la rénovation et l'accompagnement technique, chaque intervention respecte les normes suisses de construction.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-panel">
+            <h3>Construction &amp; pose</h3>
+            <ul class="service-list">
+              <li><strong>Charpentes traditionnelles</strong><span>Structures bois sur mesure.</span></li>
+              <li><strong>Ossatures bois</strong><span>Maisons, extensions et agrandissements.</span></li>
+              <li><strong>Cloisons sèches</strong><span>Parois et sols (Fermacell, Knauf).</span></li>
+              <li><strong>Aménagement de combles</strong><span>Planchers et renforts de structure.</span></li>
+              <li><strong>Extérieurs bois</strong><span>Abris, pergolas, carports, vérandas.</span></li>
+            </ul>
+          </article>
+
+          <article class="service-panel">
+            <h3>Rénovation &amp; réparation</h3>
+            <ul class="service-list">
+              <li><strong>Restauration du bois</strong><span>Charpentes anciennes et patrimoine.</span></li>
+              <li><strong>Remplacement</strong><span>Poutres et pièces de structure abîmées.</span></li>
+              <li><strong>Résines époxy</strong><span>Injection et coulage pour restructuration de bois détérioré.</span></li>
+              <li><strong>Toitures</strong><span>Travaux en collaboration avec couvreur.</span></li>
+            </ul>
+          </article>
+
+          <article class="service-panel">
+            <h3>Aménagement &amp; menuiserie associée</h3>
+            <ul class="service-list">
+              <li><strong>Planchers et mezzanines</strong><span>Création et pose sur mesure.</span></li>
+              <li><strong>Terrasses bois</strong><span>Extérieurs esthétiques et durables.</span></li>
+              <li><strong>Bardage</strong><span>Habillage de façades extérieures.</span></li>
+              <li><strong>Escaliers et garde-corps</strong><span>Réalisations bois sur mesure.</span></li>
+            </ul>
+          </article>
+
+          <article class="service-panel">
+            <h3>Études &amp; accompagnement</h3>
+            <ul class="service-list">
+              <li><strong>Diagnostic</strong><span>Évaluation de l'état des charpentes.</span></li>
+              <li><strong>Calculs de charge</strong><span>Dimensionnement sécurisé des ouvrages.</span></li>
+              <li><strong>Conseil</strong><span>Isolation et optimisation énergétique.</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="epoxy" class="epoxy-band on-dark">
+      <div class="container epoxy-layout">
+        <div class="epoxy-copy">
+          <p class="eyebrow">Notre spécialité</p>
+          <h2>Rénovation par résine époxy</h2>
+          <p>
+            Application par injection et coulage pour restaurer et restructurer les bois de charpente ou de balcon détériorés, tout en conservant le bâti existant.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Demander un diagnostic</a>
+          </div>
+        </div>
+
+        <div class="ba-pair">
+          <figure class="ba-card">
+            <div class="ba-frame">
+              <img
+                src="https://le-de.cdn-website.com/597929e1f6be435cb461e999054bd796/dms3rep/multi/opt/R%C3%A9sine+%C3%A9poxy+avant-1920w.jpg"
+                alt="Pièce de charpente bois détériorée avant restauration à la résine époxy"
+                width="1920"
+                height="2560"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <span>État initial du poteau</span>
+              <span class="ba-tag">Avant</span>
+            </figcaption>
+          </figure>
+
+          <figure class="ba-card">
+            <div class="ba-frame">
+              <img
+                src="https://le-de.cdn-website.com/597929e1f6be435cb461e999054bd796/dms3rep/multi/opt/R%C3%A9sine+%C3%A9poxy+apr%C3%A8s-1920w.jpg"
+                alt="Pièce de charpente bois reconstituée après coulage et injection de résine époxy"
+                width="1920"
+                height="2560"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <span>Restructuration complète</span>
+              <span class="ba-tag">Après</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="realisations" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Chantiers en images</p>
+          <h2>Charpentes, extérieurs et restaurations</h2>
+          <p>Réalisations photographiées sur site en Gruyère, dans le canton de Fribourg et sur la Riviera vaudoise.</p>
+        </div>
+
+        <div class="gallery-wide">
+          <figure class="photo-card">
+            <div class="photo-frame">
+              <img
+                src="https://le-de.cdn-website.com/597929e1f6be435cb461e999054bd796/dms3rep/multi/opt/20240802_185223-1920w.jpg"
+                alt="Structure de pergola ou carport en bois massif au coucher du soleil"
+                width="1920"
+                height="1476"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Extérieurs bois</strong>
+              Structure porteuse sur mesure
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <div class="photo-frame">
+              <img
+                src="https://le-de.cdn-website.com/597929e1f6be435cb461e999054bd796/dms3rep/multi/opt/20250903_133223-1920w.jpg"
+                alt="Maison individuelle rénovée avec lucarne en bois et couverture ardoise"
+                width="1920"
+                height="1008"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Toiture &amp; lucarne bois</strong>
+              Rénovation complète d'enveloppe
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="gallery-portraits">
+          <figure class="photo-card">
+            <div class="photo-frame is-portrait">
+              <img
+                src="https://le-de.cdn-website.com/597929e1f6be435cb461e999054bd796/dms3rep/multi/opt/20250610_163157-667w.jpg"
+                alt="Injection de résine époxy dans une structure bois ancienne"
+                width="670"
+                height="893"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Injection résine époxy</strong>
+              Réparation précise en place
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <div class="photo-frame is-portrait">
+              <img
+                src="https://le-de.cdn-website.com/597929e1f6be435cb461e999054bd796/dms3rep/multi/opt/IMG-20250727-WA0006-1920w.jpg"
+                alt="Charpentier levant la structure d'une charpente traditionnelle en bois"
+                width="1536"
+                height="2048"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Charpente traditionnelle</strong>
+              Levage et assemblage sur chantier
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <div class="photo-frame is-portrait">
+              <img
+                src="https://le-de.cdn-website.com/597929e1f6be435cb461e999054bd796/dms3rep/multi/opt/IMG-20250509-WA0034-667w.jpeg"
+                alt="Charpente et lattage bois de géométrie complexe"
+                width="670"
+                height="1008"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Ouvrage patrimonial</strong>
+              Lattage et géométrie cintrée
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <div class="photo-frame is-portrait">
+              <img
+                src="https://le-de.cdn-website.com/597929e1f6be435cb461e999054bd796/dms3rep/multi/opt/1000044180-667w.jpg"
+                alt="Terrasse bois en cours de pose face au soleil levant"
+                width="670"
+                height="778"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Terrasse bois</strong>
+              Pose soignée sur site
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Pourquoi nous choisir">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Pourquoi nous choisir ?</p>
+          <h2>Qualité artisanale et bois locaux certifiés</h2>
+        </div>
+
+        <div class="reasons-grid">
+          <article class="reason-item">
+            <h3>Artisanat local</h3>
+            <p>Basé à Charmey, au cœur de la Gruyère.</p>
+          </article>
+          <article class="reason-item">
+            <h3>Matériaux durables</h3>
+            <p>Bois certifiés et responsables.</p>
+          </article>
+          <article class="reason-item">
+            <h3>Service personnalisé</h3>
+            <p>Chaque projet est unique.</p>
+          </article>
+          <article class="reason-item">
+            <h3>Techniques traditionnelles</h3>
+            <p>Savoir-faire transmis et maîtrisé.</p>
+          </article>
+          <article class="reason-item">
+            <h3>Engagement client</h3>
+            <p>Satisfaction au centre de notre métier.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section on-dark">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <div class="contact-brand-lockup">
+            <div class="logo-box">
+              <img
+                src="https://le-de.cdn-website.com/597929e1f6be435cb461e999054bd796/dms3rep/multi/opt/SBertau_logo_Negatif-1920w.jpg"
+                alt="Logo S. Bertau Charpente sur fond brun foncé"
+                width="1182"
+                height="1182"
+                loading="lazy">
+            </div>
+            <div>
+              <p class="eyebrow" style="margin-block-end: var(--space-1);">Contact &amp; Devis</p>
+              <h2>Stéphane Bertau Charpente</h2>
+            </div>
+          </div>
+
+          <p>
+            Besoin d'un devis, d'une information ou d'un rendez-vous rapide ? Nous nous déplaçons dans toute la Gruyère, le canton de Fribourg et la Riviera vaudoise pour évaluer votre projet sur place.
+          </p>
+          <div class="hero-actions" style="margin-block-start: var(--space-6);">
+            <a class="btn btn-primary" href="tel:+41762643542">Appeler le 076 264 35 42</a>
+            <a class="btn btn-outline-light" href="mailto:info@bertaucharpente.ch">Envoyer un e-mail</a>
+          </div>
+        </div>
+
+        <div class="contact-box">
+          <div class="c-row">
+            <span class="c-label">Adresse</span>
+            <span class="c-value">Rue du Village d'En Haut 6, 1637 Charmey, Suisse</span>
+          </div>
+          <div class="c-row">
+            <span class="c-label">Téléphone</span>
+            <a class="c-value" href="tel:+41762643542">076 264 35 42</a>
+          </div>
+          <div class="c-row">
+            <span class="c-label">E-mail</span>
+            <a class="c-value" href="mailto:info@bertaucharpente.ch">info@bertaucharpente.ch</a>
+          </div>
+          <div class="c-row">
+            <span class="c-label">Horaires d'ouverture</span>
+            <p class="hours-line">Lun – Ven : 07h00 – 12h00 / 13h00 – 17h00</p>
+            <p class="hours-line">Sam – Dim : Fermé</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="container footer-inner">
+      <p>© S. Bertau Charpente — Rue du Village d'En Haut 6, 1637 Charmey</p>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#epoxy">Résine époxy</a>
+        <a href="tel:+41762643542">076 264 35 42</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navMenu = document.getElementById("nav-menu");
+    const mqDesktop = window.matchMedia("(min-width: 920px)");
+    function syncNavPopover() {
+      if (mqDesktop.matches) {
+        navMenu.removeAttribute("popover");
+      } else {
+        navMenu.setAttribute("popover", "auto");
+      }
+    }
+    syncNavPopover();
+    mqDesktop.addEventListener("change", syncNavPopover);
+    navMenu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        if (!mqDesktop.matches && navMenu.matches(":popover-open")) {
+          navMenu.hidePopover();
+        }
+      });
+    });
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="s-bertau-charpente-charmey-gruyere" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=s-bertau-charpente-charmey-gruyere" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "S. Bertau Charpente", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=s-bertau-charpente-charmey-gruyere", "slug": "s-bertau-charpente-charmey-gruyere"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

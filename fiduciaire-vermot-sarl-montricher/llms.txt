@@ -1,0 +1,14 @@
+# Fiduciaire Vermot Sàrl
+
+> Besoin d'une aide pour la gestion de votre comptabilité, de la TVA ou pour le suivi de votre déclaration d’impôts ? Contactez Vermot Sarl
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Montricher
+- Site officiel : https://www.fiduciaire-vermot.ch/
+
+## Contact
+- Adresse : Rue de la Chaudine 5, 1147 Montricher
+- Téléphone : 021 864 40 21
+- Email : info@fiduciaire-vermot.ch

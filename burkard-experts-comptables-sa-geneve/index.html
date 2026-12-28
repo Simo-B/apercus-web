@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BURKARD Experts-comptables SA — Fiduciaire &amp; fiscalité à Genève</title>
+  <meta name="description" content="BURKARD Experts-comptables SA, Rue de la Rôtisserie 6 à Genève : prestations fiduciaires pour entreprises et particuliers, comptabilité, salaires, fiscalité, digitalisation et formation.">
+  <meta property="og:title" content="BURKARD Experts-comptables SA — Genève">
+  <meta property="og:description" content="Accompagnement de A à Z pour personnes morales et physiques au cœur de Genève.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CH">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400%3B600%3B700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "BURKARD Experts-comptables SA",
+    "description": "Notre équipe d'experts offre des prestations fiduciaires pour personnes morales et physiques, avec un accompagnement de A à Z de toutes vos démarches.",
+    "url": "https://www.burkard-fiduciaire.ch/",
+    "telephone": "+41 22 817 03 10",
+    "email": "info@burkard-ge.ch",
+    "logo": "https://le-de.cdn-website.com/8c7c873b82694ef694b15227816fb563/dms3rep/multi/opt/BURKARD_LOGO-720w-1920w.jpg",
+    "image": "https://le-de.cdn-website.com/8c7c873b82694ef694b15227816fb563/dms3rep/multi/opt/UqvtaC6uTLm3KgzYmH6Q_AdobeStock_307084718.v2.0000000-1920w.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rue de la Rôtisserie 6",
+      "postalCode": "1204",
+      "addressLocality": "Genève",
+      "addressCountry": "CH"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        "opens": "08:00",
+        "closes": "12:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        "opens": "13:30",
+        "closes": "17:00"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-5: 24px;
+      --space-6: 32px;
+      --space-7: 48px;
+      --space-8: 64px;
+      --space-9: 96px;
+
+      --surface: #F4F2EE;
+      --surface-alt: #FFFFFF;
+      --surface-dark: #1B2425;
+      --surface-dark-soft: #253133;
+      --ink: #1B2425;
+      --ink-muted: #4A5455;
+      --ink-inverse: #F4F2EE;
+      --ink-inverse-muted: #C7D0CF;
+      --border: #D6D1C8;
+      --accent: #7A4E22;
+      --accent-hover: #5E3A17;
+      --accent-light: #D9A973;
+
+      --radius: 10px;
+      --font-display: "DM Serif Display", Georgia, serif;
+      --font-body: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+      --fs-sm: 0.875rem;
+      --fs-base: 1rem;
+      --fs-lg: 1.25rem;
+      --fs-xl: clamp(1.75rem, 1.35rem + 1.4vw, 2.375rem);
+      --fs-2xl: clamp(2.125rem, 1.5rem + 2.4vw, 3.25rem);
+
+      --container: 1180px;
+      --header-h: 76px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; color-scheme: light; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: var(--fs-base);
+      line-height: 1.62;
+      color: var(--ink);
+      background: var(--surface);
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    h1, h2, h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 400;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      text-wrap: balance;
+    }
+    p { margin: 0; max-width: 65ch; text-wrap: pretty; }
+    ul, ol { margin: 0; padding: 0; list-style: none; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+
+    :where(a, button):focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+    .dark-band :where(a, button):focus-visible {
+      outline-color: var(--accent-light);
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 200;
+      background: var(--surface-dark);
+      color: #FFFFFF;
+      padding: var(--space-3) var(--space-5);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .skip-link:focus { left: var(--space-4); top: var(--space-4); }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: var(--space-5);
+    }
+
+    /* Header — pure white to integrate BURKARD_LOGO seamlessly */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-5);
+      min-height: var(--header-h);
+      padding-block: var(--space-2);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      flex-shrink: 0;
+      text-decoration: none;
+    }
+    .brand img {
+      height: 52px;
+      width: auto;
+      object-fit: contain;
+    }
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      min-height: 44px;
+      min-width: 44px;
+      padding: var(--space-2) var(--space-4);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface-alt);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      padding: var(--space-5);
+      margin: 0;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface-alt);
+      box-shadow: 0 18px 40px rgba(27, 36, 37, 0.16);
+      position: fixed;
+      inset: auto;
+      top: calc(var(--header-h) + var(--space-2));
+      right: var(--space-4);
+      width: min(86vw, 320px);
+    }
+    .nav-list:not(:is(:popover-open, .\:popover-open)) { display: none; }
+    .nav-list a.nav-link {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      padding: var(--space-2) var(--space-3);
+      border-radius: var(--radius);
+      color: var(--ink);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .nav-list a.nav-link:hover {
+      background: var(--surface);
+      color: var(--accent);
+    }
+    @media (min-width: 960px) {
+      .menu-toggle { display: none; }
+      .nav-list,
+      .nav-list:not(:is(:popover-open, .\:popover-open)) {
+        position: static;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: var(--space-4);
+        width: auto;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        box-shadow: none;
+      }
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-height: 48px;
+      padding: var(--space-3) var(--space-5);
+      border-radius: var(--radius);
+      font-family: var(--font-body);
+      font-size: var(--fs-base);
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+    .btn-header {
+      min-height: 44px;
+      padding: var(--space-2) var(--space-4);
+      background: var(--surface-dark);
+      color: #FFFFFF;
+      border: 1px solid var(--surface-dark);
+      font-size: var(--fs-sm);
+      white-space: nowrap;
+    }
+    .btn-header:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+    .btn-accent {
+      background: var(--accent);
+      color: #FFFFFF;
+      border: 1px solid var(--accent);
+    }
+    .btn-accent:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+    .btn-light-outline {
+      background: transparent;
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.72);
+    }
+    .btn-light-outline:hover {
+      background: #FFFFFF;
+      color: var(--surface-dark);
+    }
+    .btn-dark-outline {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--ink);
+    }
+    .btn-dark-outline:hover {
+      background: var(--surface-dark);
+      color: #FFFFFF;
+    }
+
+    /* Full-bleed panoramic hero with elevated graphite card */
+    .hero {
+      position: relative;
+      background: var(--surface-dark);
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+    }
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(27, 36, 37, 0.9) 0%, rgba(27, 36, 37, 0.74) 55%, rgba(27, 36, 37, 0.35) 100%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding-block: var(--space-8);
+      max-width: 660px;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-5);
+      color: #FFFFFF;
+    }
+    .eyebrow {
+      font-size: var(--fs-sm);
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .hero .eyebrow { color: var(--accent-light); }
+    .hero h1 {
+      font-size: var(--fs-2xl);
+      color: #FFFFFF;
+    }
+    .hero p {
+      font-size: var(--fs-lg);
+      line-height: 1.5;
+      color: var(--ink-inverse);
+      max-width: 48ch;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      padding-top: var(--space-2);
+    }
+
+    /* Section base */
+    .section { padding-block: var(--space-8); }
+    @media (min-width: 960px) { .section { padding-block: var(--space-9); } }
+    .section-white {
+      background: var(--surface-alt);
+      border-block: 1px solid var(--border);
+    }
+    .dark-band {
+      background: var(--surface-dark);
+      color: var(--ink-inverse);
+    }
+    .dark-band .eyebrow { color: var(--accent-light); }
+    .dark-band h2, .dark-band h3 { color: #FFFFFF; }
+    .dark-band p { color: var(--ink-inverse-muted); }
+
+    /* Opposing Audience Split */
+    .split-cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-5);
+    }
+    @media (min-width: 860px) {
+      .split-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    .audience-card {
+      padding: var(--space-6);
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+    .audience-light {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+    }
+    .audience-dark {
+      background: var(--surface-dark);
+      color: var(--ink-inverse);
+    }
+    .audience-dark h2 { color: #FFFFFF; }
+    .audience-dark p { color: var(--ink-inverse-muted); }
+    .audience-dark .eyebrow { color: var(--accent-light); }
+    .audience-card h2 { font-size: var(--fs-xl); }
+    .check-list {
+      display: grid;
+      gap: var(--space-2);
+      margin-top: var(--space-2);
+    }
+    .check-list li {
+      position: relative;
+      padding-left: var(--space-5);
+      font-size: var(--fs-base);
+    }
+    .check-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    .audience-dark .check-list li::before {
+      background: var(--accent-light);
+    }
+
+    /* Sticky-Rail 01–07 Services Matrix */
+    .services-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-7);
+      align-items: start;
+    }
+    @media (min-width: 960px) {
+      .services-layout {
+        grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+      }
+      .services-rail {
+        position: sticky;
+        top: calc(var(--header-h) + var(--space-6));
+      }
+    }
+    .services-rail {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+    .services-rail h2 { font-size: var(--fs-xl); }
+    .services-rail p { color: var(--ink-muted); }
+    .rail-photo {
+      margin: var(--space-3) 0 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .rail-photo img {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+    }
+
+    .service-stack {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-4);
+    }
+    .service-row {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-5);
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr);
+      gap: var(--space-4);
+      align-items: start;
+    }
+    .service-idx {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: var(--fs-sm);
+      border: 1px solid var(--border);
+    }
+    .service-row h3 {
+      font-size: var(--fs-lg);
+      color: var(--ink);
+      margin-bottom: var(--space-2);
+    }
+    .service-row p {
+      color: var(--ink-muted);
+      margin-bottom: var(--space-2);
+    }
+    .service-bullets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+      margin-top: var(--space-2);
+    }
+    .service-bullets li {
+      font-size: var(--fs-sm);
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-1) var(--space-3);
+    }
+
+    /* Team Band */
+    .team-header {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      align-items: center;
+      margin-bottom: var(--space-7);
+    }
+    @media (min-width: 900px) {
+      .team-header {
+        grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      }
+    }
+    .team-intro {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+    .team-intro h2 { font-size: var(--fs-xl); }
+    .team-photo {
+      margin: 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .team-photo img {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+    }
+
+    .board-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-4);
+      margin-bottom: var(--space-5);
+    }
+    @media (min-width: 780px) {
+      .board-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    .person-card {
+      background: var(--surface-dark-soft);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius);
+      padding: var(--space-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+    .monogram {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: var(--fs-sm);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: var(--space-2);
+    }
+    .person-card h3 {
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: var(--fs-lg);
+      color: #FFFFFF;
+    }
+    .person-role {
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      color: var(--accent-light);
+    }
+    .person-cred {
+      font-size: var(--fs-sm);
+      color: var(--ink-inverse-muted);
+    }
+
+    .staff-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-3);
+    }
+    @media (min-width: 600px) {
+      .staff-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (min-width: 960px) {
+      .staff-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    .staff-item {
+      padding: var(--space-4);
+      border-left: 2px solid var(--accent-light);
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 0 var(--radius) var(--radius) 0;
+    }
+    .staff-item strong {
+      display: block;
+      font-size: var(--fs-base);
+      color: #FFFFFF;
+    }
+    .staff-item span {
+      display: block;
+      font-size: var(--fs-sm);
+      color: var(--ink-inverse-muted);
+      margin-top: var(--space-1);
+    }
+
+    /* Contact & Location */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      align-items: stretch;
+    }
+    @media (min-width: 900px) {
+      .contact-layout {
+        grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+      }
+    }
+    .contact-panel {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-5);
+    }
+    .contact-panel h2 { font-size: var(--fs-xl); }
+    .info-rows {
+      display: grid;
+      gap: var(--space-4);
+    }
+    .info-label {
+      display: block;
+      font-size: var(--fs-sm);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin-bottom: var(--space-1);
+    }
+    .info-val {
+      font-size: var(--fs-lg);
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    a.info-val:hover { color: var(--accent); text-decoration: underline; }
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      border-top: 1px solid var(--border);
+    }
+    .hours-table th, .hours-table td {
+      padding-block: var(--space-3);
+      border-bottom: 1px solid var(--border);
+      font-size: var(--fs-base);
+      text-align: left;
+    }
+    .hours-table td { text-align: right; color: var(--ink-muted); }
+    .location-photo {
+      margin: 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      background: var(--surface-alt);
+    }
+    .location-photo img {
+      width: 100%;
+      flex: 1;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+    }
+    .location-photo figcaption {
+      padding: var(--space-4) var(--space-5);
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--surface-alt);
+      border-top: 1px solid var(--border);
+      padding-block: var(--space-6);
+    }
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+    @media (min-width: 780px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+    .footer-left {
+      display: flex;
+      align-items: center;
+      gap: var(--space-4);
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+    }
+    .footer-left img {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+      font-size: var(--fs-sm);
+    }
+    .footer-links a {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      color: var(--ink-muted);
+      text-decoration: none;
+    }
+    .footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+    @media (forced-colors: active) {
+      .btn, .service-row, .audience-card, .person-card, .contact-panel {
+        border: 1px solid CanvasText;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="BURKARD Experts-comptables SA — Accueil">
+        <img src="https://le-de.cdn-website.com/8c7c873b82694ef694b15227816fb563/dms3rep/multi/opt/BURKARD_LOGO-720w-1920w.jpg"
+             alt="Logo BURKARD Experts-comptables SA" width="600" height="207">
+      </a>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <button class="menu-toggle" type="button" popovertarget="bk-menu" aria-controls="bk-menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="bk-menu" class="nav-list" popover="auto">
+          <li><a class="nav-link" href="#clientele">Clientèle</a></li>
+          <li><a class="nav-link" href="#prestations">Nos services</a></li>
+          <li><a class="nav-link" href="#equipe">Notre équipe</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+          <li><a class="btn btn-header" href="tel:+41228170310">+41 22 817 03 10</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="accueil" class="hero" aria-label="Présentation">
+      <img class="hero-bg"
+           src="https://le-de.cdn-website.com/8c7c873b82694ef694b15227816fb563/dms3rep/multi/opt/UqvtaC6uTLm3KgzYmH6Q_AdobeStock_307084718.v2.0000000-1920w.jpg"
+           alt="Panorama de la Vieille-Ville de Genève, de la cathédrale Saint-Pierre et du Jet d'Eau"
+           width="1920" height="1080" fetchpriority="high">
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content">
+          <p class="eyebrow">Rue de la Rôtisserie 6 · 1204 Genève</p>
+          <h1>BURKARD Experts-comptables SA</h1>
+          <p>Notre équipe d’experts offre des prestations fiduciaires pour personnes morales et physiques, avec un accompagnement de A à Z de toutes vos démarches.</p>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="#prestations">Découvrir nos services</a>
+            <a class="btn btn-light-outline" href="#contact">Contactez-nous</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="clientele" class="section">
+      <div class="container split-cards">
+        <article class="audience-card audience-light">
+          <p class="eyebrow">Personnes physiques</p>
+          <h2>Nos services pour les particuliers</h2>
+          <p>Bénéficiez d’un soutien administratif et de conseils fiscaux de professionnels pour vos démarches personnelles, que vous soyez résident du canton de Genève ou travailleur salarié international.</p>
+          <ul class="check-list">
+            <li>Établissement de votre déclaration d’impôts, quel que soit votre canton de résidence</li>
+            <li>Contrôle des bordereaux de taxation et dépôts de recours si nécessaire</li>
+            <li>Gestion administrative incluant le contrôle et le paiement de vos factures</li>
+          </ul>
+          <div style="margin-top: auto; padding-top: var(--space-3);">
+            <a class="btn btn-dark-outline" href="mailto:info@burkard-ge.ch?subject=Conseil%20particuliers%20%E2%80%94%20BURKARD">Écrire pour un dossier privé</a>
+          </div>
+        </article>
+
+        <article class="audience-card audience-dark dark-band">
+          <p class="eyebrow">Personnes morales</p>
+          <h2>Nos services pour les entreprises</h2>
+          <p>Nos prestations couvrent tous les domaines liés à la création, à la gestion, à la transformation et à la digitalisation d’une entreprise, quelle que soit sa taille ou son secteur d’activité.</p>
+          <ul class="check-list">
+            <li>Gestion globale : création, comptabilité, salaires, fiscalité et audit</li>
+            <li>Personnalisation selon votre organisation et vos équipes internes</li>
+            <li>Digitalisation documentaire et accompagnement à l’automatisation</li>
+          </ul>
+          <div style="margin-top: auto; padding-top: var(--space-3);">
+            <a class="btn btn-light-outline" href="#prestations">Voir les 7 pôles d’expertise</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="prestations" class="section section-white">
+      <div class="container services-layout">
+        <aside class="services-rail">
+          <p class="eyebrow">Des services conçus pour vous</p>
+          <h2>Sept domaines d’accompagnement sur mesure</h2>
+          <p>Nous vous accompagnons dans la création et la gestion quotidienne de votre entreprise, à distance ou dans nos bureaux à Genève.</p>
+          <figure class="rail-photo">
+            <img src="https://le-de.cdn-website.com/8c7c873b82694ef694b15227816fb563/dms3rep/multi/opt/BURKARD-%284%29-1920w.jpg"
+                 alt="Entretien conseil au sein du cabinet BURKARD Experts-comptables SA"
+                 width="960" height="640" loading="lazy">
+          </figure>
+        </aside>
+
+        <ol class="service-stack">
+          <li class="service-row">
+            <span class="service-idx" aria-hidden="true">01</span>
+            <div>
+              <h3>Création de sociétés</h3>
+              <p>Accompagnement complet lors de l’implantation et du lancement de votre structure en Suisse.</p>
+              <ul class="service-bullets">
+                <li>Domiciliation de sociétés</li>
+                <li>Création de SA, Sàrl, etc.</li>
+                <li>Mise en place de filiales</li>
+              </ul>
+            </div>
+          </li>
+          <li class="service-row">
+            <span class="service-idx" aria-hidden="true">02</span>
+            <div>
+              <h3>Comptabilité</h3>
+              <p>Tenue complète de comptabilités, assistance aux bouclements annuels, établissement des états financiers et décomptes TVA.</p>
+              <ul class="service-bullets">
+                <li>Analyse de bilan et compte de résultat</li>
+                <li>Expertises et évaluations</li>
+                <li>Décomptes TVA</li>
+              </ul>
+            </div>
+          </li>
+          <li class="service-row">
+            <span class="service-idx" aria-hidden="true">03</span>
+            <div>
+              <h3>Gestion salariale</h3>
+              <p>Mise en place de la structure, inscriptions et affiliations, demandes de permis de travail et préparation des fiches salariales mensuelles.</p>
+              <ul class="service-bullets">
+                <li>Annonces annuelles AVS</li>
+                <li>Assurances accident &amp; maladie</li>
+                <li>Impôt à la source</li>
+              </ul>
+            </div>
+          </li>
+          <li class="service-row">
+            <span class="service-idx" aria-hidden="true">04</span>
+            <div>
+              <h3>Conseils &amp; fiscalité</h3>
+              <p>Établissement de déclarations fiscales pour personnes physiques et morales, réponses aux demandes des Administrations fiscales et conseils dédiés.</p>
+              <ul class="service-bullets">
+                <li>Contrôle de bordereaux</li>
+                <li>Dépôts de recours</li>
+                <li>Gestion et paiement de factures</li>
+              </ul>
+            </div>
+          </li>
+          <li class="service-row">
+            <span class="service-idx" aria-hidden="true">05</span>
+            <div>
+              <h3>Audit</h3>
+              <p>Notre société sœur <strong>ACF Fiduciaire SA</strong> propose des prestations d’audits comptables et financiers selon les exigences légales en vigueur.</p>
+            </div>
+          </li>
+          <li class="service-row">
+            <span class="service-idx" aria-hidden="true">06</span>
+            <div>
+              <h3>Aide à la digitalisation</h3>
+              <p>Nous faisons de la digitalisation des documents et de l’automatisation des processus une opportunité concrète. Nous vous conseillons un outil adapté à vos besoins ou nous nous adaptons au vôtre.</p>
+            </div>
+          </li>
+          <li class="service-row">
+            <span class="service-idx" aria-hidden="true">07</span>
+            <div>
+              <h3>Support &amp; formation comptable</h3>
+              <p>Après un diagnostic conjoint des ressources internes, nous accompagnons vos équipes dans vos bureaux ou à distance — sur demande, ponctuellement ou de manière récurrente — afin de renforcer leur autonomie.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="equipe" class="section dark-band">
+      <div class="container">
+        <div class="team-header">
+          <div class="team-intro">
+            <p class="eyebrow">Notre équipe à Genève</p>
+            <h2>Des experts dédiés et passionnés</h2>
+            <p>Notre personnel qualifié vous accueille à Genève pour des conseils sur mesure en gestion d’entreprise et en finance, qu’il s’agisse de résidents genevois ou de salariés internationaux.</p>
+          </div>
+          <figure class="team-photo">
+            <img src="https://le-de.cdn-website.com/8c7c873b82694ef694b15227816fb563/dms3rep/multi/opt/BURKARD-%286%29-1920w.jpg"
+                 alt="Vue des quais du lac Léman à Genève"
+                 width="960" height="640" loading="lazy">
+          </figure>
+        </div>
+
+        <div class="board-grid">
+          <article class="person-card">
+            <span class="monogram" aria-hidden="true">DB</span>
+            <h3>Delphine Burkard</h3>
+            <p class="person-role">Présidente du Conseil d’Administration</p>
+            <p class="person-cred">Spécialiste en finance et comptabilité avec brevet fédéral · Réviseur agréé ASR</p>
+          </article>
+          <article class="person-card">
+            <span class="monogram" aria-hidden="true">SA</span>
+            <h3>Sandra Andenmatten</h3>
+            <p class="person-role">Sous-directrice</p>
+            <p class="person-cred">Spécialiste en finance et comptabilité avec brevet fédéral · Brevet de formatrice d’adultes</p>
+          </article>
+          <article class="person-card">
+            <span class="monogram" aria-hidden="true">CB</span>
+            <h3>Charles Burkard</h3>
+            <p class="person-role">Membre du Conseil d’Administration</p>
+            <p class="person-cred">Expert-comptable diplômé</p>
+          </article>
+        </div>
+
+        <ul class="staff-grid" aria-label="Collaborateurs du cabinet">
+          <li class="staff-item">
+            <strong>Nathalie Rubini</strong>
+            <span>Comptable sénior</span>
+          </li>
+          <li class="staff-item">
+            <strong>Maxime Michelon</strong>
+            <span>Comptable</span>
+          </li>
+          <li class="staff-item">
+            <strong>Florence Baffert</strong>
+            <span>Office Manager &amp; Gestionnaire RH / HRSE</span>
+          </li>
+          <li class="staff-item">
+            <strong>Petros Restemis</strong>
+            <span>Collaborateur BURKARD Experts-comptables SA</span>
+          </li>
+          <li class="staff-item">
+            <strong>Anaïs Gombert</strong>
+            <span>Collaboratrice BURKARD Experts-comptables SA</span>
+          </li>
+          <li class="staff-item">
+            <strong>Reza Heidari</strong>
+            <span>Apprenti Employé de commerce-CFC, maturité intégrée</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-layout">
+        <div class="contact-panel">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2 style="margin-top: var(--space-2);">Prenez le temps de contacter BURKARD</h2>
+          </div>
+
+          <div class="info-rows">
+            <div>
+              <span class="info-label">Adresse</span>
+              <address style="font-style: normal;" class="info-val">Rue de la Rôtisserie 6, 1204 Genève</address>
+            </div>
+            <div>
+              <span class="info-label">Téléphone</span>
+              <a class="info-val" href="tel:+41228170310">+41 22 817 03 10</a>
+            </div>
+            <div>
+              <span class="info-label">E-mail</span>
+              <a class="info-val" href="mailto:info@burkard-ge.ch">info@burkard-ge.ch</a>
+            </div>
+          </div>
+
+          <table class="hours-table">
+            <tbody>
+              <tr>
+                <th scope="row" style="white-space: nowrap; vertical-align: top;">Lun – Jeu</th>
+                <td>08:00 – 12:00<br>13:30 – 17:00</td>
+              </tr>
+              <tr>
+                <th scope="row">Vendredi</th>
+                <td>Fermeture à 16:00</td>
+              </tr>
+              <tr>
+                <th scope="row">Sam – Dim</th>
+                <td>Fermé</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="hero-actions" style="padding-top: 0;">
+            <a class="btn btn-accent" href="tel:+41228170310">Appeler le +41 22 817 03 10</a>
+            <a class="btn btn-dark-outline" href="mailto:info@burkard-ge.ch">Envoyer un e-mail</a>
+          </div>
+        </div>
+
+        <figure class="location-photo">
+          <img src="https://le-de.cdn-website.com/8c7c873b82694ef694b15227816fb563/dms3rep/multi/opt/BURKARD-%287%29-1920w.jpg"
+               alt="Toits de Genève et vue sur le Jet d'Eau depuis le centre-ville"
+               width="960" height="640" loading="lazy">
+          <figcaption>Au cœur des Rues Basses, Rue de la Rôtisserie 6, 1204 Genève — proche de vous pour un premier échange.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <img src="https://le-de.cdn-website.com/8c7c873b82694ef694b15227816fb563/dms3rep/multi/opt/BURKARD_LOGO-720w-1920w.jpg"
+             alt="BURKARD Experts-comptables SA" width="600" height="207" loading="lazy">
+        <span>© 2024 BURKARD Experts-comptables SA · Genève</span>
+      </div>
+      <div class="footer-links">
+        <a href="#prestations">Nos services</a>
+        <a href="#equipe">Notre équipe</a>
+        <a href="mailto:info@burkard-ge.ch">info@burkard-ge.ch</a>
+        <a href="https://www.burkard-fiduciaire.ch/" rel="noopener">burkard-fiduciaire.ch</a>
+      </div>
+    </div>
+  </footer>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="burkard-experts-comptables-sa-geneve" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=burkard-experts-comptables-sa-geneve" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "BURKARD Experts-comptables SA", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=burkard-experts-comptables-sa-geneve", "slug": "burkard-experts-comptables-sa-geneve"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

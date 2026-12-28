@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CreationPeter — Menuiserie &amp; agencement sur mesure à La Sagne</title>
+  <meta name="description" content="CreationPeter à La Sagne : cuisines agencées, dressings, bibliothèques, lits en chêne massif, escaliers et terrasses. De la conception à la pose.">
+  <meta property="og:title" content="CreationPeter — Menuiserie &amp; agencement sur mesure à La Sagne">
+  <meta property="og:description" content="La précision sur mesure : créations en bois massif, verre et panneaux depuis l'atelier de conception à La Sagne.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CH">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400%3B500%3B600&family=Space+Grotesk:wght@500%3B700&display=swap">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "CreationPeter",
+    "description": "Menuiserie et agencement sur mesure à La Sagne : cuisines agencées, meubles, dressings, bibliothèques, lits, escaliers et terrasses.",
+    "url": "https://www.creationpeter.ch/",
+    "telephone": "+41 78 894 01 64",
+    "email": "laurent@creationpeter.ch",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rue Neuve 8",
+      "addressLocality": "La Sagne",
+      "addressCountry": "CH"
+    },
+    "areaServed": "La Sagne, Suisse"
+  }
+  </script>
+  <style>
+    :root {
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-6: 24px;
+      --space-8: 32px;
+      --space-12: 48px;
+      --space-16: 64px;
+      --space-24: 96px;
+
+      --surface: #FAFAFA;
+      --surface-alt: #EFF2EF;
+      --surface-dark: #181C19;
+      --ink: #1A1D1B;
+      --ink-muted: #4C554F;
+      --ink-on-dark: #F5F7F5;
+      --ink-on-dark-muted: #C6CEC8;
+      --border: #CDD5CE;
+      --accent: #2B5936;
+      --accent-hover: #1E4127;
+      --accent-ink: #FAFAFA;
+      --radius: 0px;
+
+      --font-display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+      --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+      --fs-sm: 0.875rem;
+      --fs-base: 1rem;
+      --fs-md: 1.25rem;
+      --fs-lg: clamp(1.5rem, 1.15rem + 1.3vw, 2.25rem);
+      --fs-xl: clamp(2.125rem, 1.3rem + 2.8vw, 3.75rem);
+
+      --container: 1184px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scrollbar-gutter: stable;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: var(--fs-base);
+      line-height: 1.6;
+      color: var(--ink);
+      background-color: var(--surface);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-inline-size: 100%;
+      block-size: auto;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .on-dark :focus-visible {
+      outline-color: #8FD19E;
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100px;
+      inset-inline-start: var(--space-4);
+      padding: var(--space-3) var(--space-4);
+      background: var(--surface-dark);
+      color: var(--ink-on-dark);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      text-decoration: none;
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      inset-block-start: var(--space-4);
+    }
+
+    .container {
+      width: 100%;
+      max-inline-size: var(--container);
+      margin-inline: auto;
+      padding-inline: var(--space-6);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+      background-color: var(--surface);
+      border-block-end: 1px solid var(--ink);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-6);
+      min-block-size: 68px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-3);
+      text-decoration: none;
+      min-block-size: 44px;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      inline-size: 36px;
+      block-size: 36px;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .brand-text {
+      display: grid;
+      line-height: 1.1;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: var(--fs-base);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .brand-sub {
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      min-block-size: 44px;
+      min-inline-size: 44px;
+      padding: var(--space-2) var(--space-3);
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--ink);
+      font-family: var(--font-body);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .nav-list {
+      margin: 0;
+      padding: var(--space-4);
+      list-style: none;
+      background: var(--surface);
+      border: 1px solid var(--ink);
+      position: fixed;
+      inset: auto;
+      inset-block-start: 68px;
+      inset-inline-end: var(--space-6);
+      inline-size: min(82dvw, 280px);
+    }
+
+    .nav-list:is(:popover-open, .\:popover-open) {
+      display: grid;
+      gap: var(--space-2);
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      padding-inline: var(--space-3);
+      font-size: var(--fs-sm);
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .nav-link:hover {
+      background-color: var(--surface-alt);
+      color: var(--accent);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-block-size: 44px;
+      padding: var(--space-3) var(--space-6);
+      font-family: var(--font-display);
+      font-size: var(--fs-base);
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: var(--accent-ink);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--ink);
+      color: var(--surface);
+    }
+
+    .btn-header {
+      padding: var(--space-2) var(--space-4);
+      font-size: var(--fs-sm);
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .btn-header:hover {
+      background-color: var(--accent-hover);
+      color: var(--accent-ink);
+    }
+
+    .on-dark .btn-outline {
+      color: var(--ink-on-dark);
+      border-color: var(--ink-on-dark);
+    }
+
+    .on-dark .btn-outline:hover {
+      background-color: var(--ink-on-dark);
+      color: var(--surface-dark);
+    }
+
+    @media (min-width: 880px) {
+      .menu-toggle {
+        display: none;
+      }
+      .nav-list,
+      .nav-list[popover] {
+        position: static;
+        display: flex;
+        align-items: center;
+        gap: var(--space-2);
+        inline-size: auto;
+        padding: 0;
+        border: 0;
+        background: transparent;
+      }
+    }
+
+    /* Typography */
+    h1, h2, h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    h1 {
+      font-size: var(--fs-xl);
+      line-height: 1.04;
+    }
+
+    h2 {
+      font-size: var(--fs-lg);
+      line-height: 1.15;
+    }
+
+    h3 {
+      font-size: var(--fs-md);
+      line-height: 1.25;
+    }
+
+    p {
+      margin: 0;
+      max-inline-size: 64ch;
+    }
+
+    .eyebrow {
+      margin: 0 0 var(--space-3);
+      font-family: var(--font-display);
+      font-size: var(--fs-sm);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .on-dark .eyebrow {
+      color: #8FD19E;
+    }
+
+    /* Hero Swiss Grid */
+    .hero {
+      border-block-end: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .hero-copy {
+      padding-block: var(--space-12);
+      display: grid;
+      align-content: center;
+      gap: var(--space-6);
+    }
+
+    .hero-tag {
+      font-family: var(--font-display);
+      font-size: var(--fs-md);
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    .hero-copy p.lead {
+      color: var(--ink-muted);
+      max-inline-size: 46ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+    }
+
+    .hero-mosaic {
+      padding-block: 0 var(--space-12);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-3);
+      align-content: center;
+    }
+
+    /* Kept strictly within native 400x266 sharpness */
+    .mosaic-tile {
+      margin: 0;
+      border: 1px solid var(--border);
+      background-color: var(--surface-alt);
+      overflow: clip;
+      max-inline-size: 400px;
+    }
+
+    .mosaic-tile img {
+      inline-size: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+    }
+
+    .mosaic-tile figcaption {
+      padding: var(--space-2) var(--space-3);
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+      border-block-start: 1px solid var(--border);
+      background-color: var(--surface);
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        gap: var(--space-12);
+        align-items: stretch;
+      }
+      .hero-copy {
+        padding-block: var(--space-16);
+        padding-inline-end: var(--space-6);
+      }
+      .hero-mosaic {
+        padding-block: var(--space-16);
+        padding-inline-start: var(--space-8);
+        border-inline-start: 1px solid var(--border);
+      }
+    }
+
+    /* Statement Band */
+    .statement-band {
+      background-color: var(--surface-dark);
+      color: var(--ink-on-dark);
+      padding-block: var(--space-12);
+    }
+
+    .statement-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      align-items: center;
+    }
+
+    .statement-grid p {
+      color: var(--ink-on-dark-muted);
+    }
+
+    @media (min-width: 820px) {
+      .statement-grid {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+        gap: var(--space-12);
+      }
+    }
+
+    /* Sections */
+    .section {
+      padding-block: var(--space-16);
+      border-block-end: 1px solid var(--border);
+    }
+
+    .section-alt {
+      background-color: var(--surface-alt);
+    }
+
+    .section-head {
+      margin-block-end: var(--space-12);
+      display: grid;
+      gap: var(--space-3);
+    }
+
+    .section-head p {
+      color: var(--ink-muted);
+    }
+
+    /* Services Spec Matrix */
+    .services-matrix {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-block-start: 1px solid var(--ink);
+      border-inline-start: 1px solid var(--border);
+    }
+
+    .service-cell {
+      padding: var(--space-6);
+      border-inline-end: 1px solid var(--border);
+      border-block-end: 1px solid var(--border);
+      background-color: var(--surface);
+      display: grid;
+      gap: var(--space-2);
+    }
+
+    .service-cell .code {
+      font-family: var(--font-display);
+      font-size: var(--fs-sm);
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .service-cell p {
+      color: var(--ink-muted);
+      font-size: var(--fs-sm);
+    }
+
+    @media (min-width: 640px) {
+      .services-matrix {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 960px) {
+      .services-matrix {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    /* Gallery strictly sized <= 380px per card for crisp 400x266 native photos */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      justify-items: center;
+    }
+
+    .work-card {
+      margin: 0;
+      inline-size: 100%;
+      max-inline-size: 380px;
+      border: 1px solid var(--border);
+      background-color: var(--surface);
+      display: grid;
+      grid-template-rows: auto 1fr;
+    }
+
+    .work-card img {
+      inline-size: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+    }
+
+    .work-card figcaption {
+      padding: var(--space-4);
+      border-block-start: 1px solid var(--border);
+      display: grid;
+      gap: var(--space-1);
+    }
+
+    .work-card figcaption strong {
+      font-family: var(--font-display);
+      font-size: var(--fs-base);
+      font-weight: 700;
+    }
+
+    .work-card figcaption span {
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+    }
+
+    @media (min-width: 720px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1040px) {
+      .gallery-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    /* Atelier & Materials Split */
+    .atelier-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+      align-items: start;
+    }
+
+    .materials-list {
+      margin: var(--space-6) 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: var(--space-4);
+    }
+
+    .material-row {
+      padding-block: var(--space-4);
+      border-block-start: 1px solid var(--border);
+      display: grid;
+      gap: var(--space-1);
+    }
+
+    .material-row:last-child {
+      border-block-end: 1px solid var(--border);
+    }
+
+    .material-row strong {
+      font-family: var(--font-display);
+      font-size: var(--fs-base);
+    }
+
+    .material-row span {
+      color: var(--ink-muted);
+      font-size: var(--fs-sm);
+    }
+
+    .atelier-photos {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-4);
+      justify-items: start;
+    }
+
+    .atelier-shot {
+      margin: 0;
+      inline-size: 100%;
+      max-inline-size: 400px;
+      border: 1px solid var(--border);
+      background-color: var(--surface);
+    }
+
+    .atelier-shot img {
+      inline-size: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+    }
+
+    .atelier-shot figcaption {
+      padding: var(--space-2) var(--space-3);
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+      border-block-start: 1px solid var(--border);
+    }
+
+    @media (min-width: 860px) {
+      .atelier-grid {
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+        gap: var(--space-12);
+      }
+      .atelier-photos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    /* Contact */
+    .contact-section {
+      padding-block: var(--space-16);
+      background-color: var(--surface-dark);
+      color: var(--ink-on-dark);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+    }
+
+    .contact-lead {
+      color: var(--ink-on-dark-muted);
+      margin-block-start: var(--space-4);
+    }
+
+    .contact-details {
+      border: 1px solid #3C453E;
+      display: grid;
+    }
+
+    .detail-row {
+      padding: var(--space-4) var(--space-6);
+      border-block-end: 1px solid #3C453E;
+      display: grid;
+      gap: var(--space-1);
+    }
+
+    .detail-row:last-child {
+      border-block-end: 0;
+    }
+
+    .detail-label {
+      font-family: var(--font-display);
+      font-size: var(--fs-sm);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #8FD19E;
+    }
+
+    .detail-value {
+      font-size: var(--fs-md);
+      font-weight: 500;
+      color: var(--ink-on-dark);
+      text-decoration: none;
+      min-block-size: 44px;
+      display: inline-flex;
+      align-items: center;
+      overflow-wrap: anywhere;
+    }
+
+    a.detail-value:hover {
+      color: #8FD19E;
+      text-decoration: underline;
+    }
+
+    @media (min-width: 860px) {
+      .contact-section {
+        padding-block: var(--space-24);
+      }
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: var(--space-12);
+        align-items: start;
+      }
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: #101311;
+      color: var(--ink-on-dark-muted);
+      border-block-start: 1px solid #2A312C;
+      padding-block: var(--space-6);
+      font-size: var(--fs-sm);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      justify-content: space-between;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      min-block-size: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .footer-links a:hover {
+      color: var(--ink-on-dark);
+      text-decoration: underline;
+    }
+
+    @media (min-width: 720px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="CreationPeter — Retour en haut">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <path d="M10 6H5v12h5"></path>
+            <path d="M14 6h4a2 2 0 0 1 0 4h-4v8"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">CreationPeter</span>
+          <span class="brand-sub">La Sagne · Menuiserie</span>
+        </span>
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <button class="menu-toggle" type="button" popovertarget="nav-menu" popovertargetaction="toggle" aria-controls="nav-menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="nav-menu" class="nav-list" popover="auto">
+          <li><a class="nav-link" href="#prestations">Prestations</a></li>
+          <li><a class="nav-link" href="#realisations">Réalisations</a></li>
+          <li><a class="nav-link" href="#atelier">L'atelier</a></li>
+          <li><a class="btn btn-header" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Menuiserie &amp; agencement · La Sagne</p>
+          <h1>CreationPeter</h1>
+          <p class="hero-tag">La précision sur mesure...</p>
+          <p class="lead">
+            Du dessin à la pose, conception et fabrication de mobilier, cuisines agencées et menuiserie courante dans un atelier équipé à La Sagne.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+41788940164">+41 78 894 01 64</a>
+            <a class="btn btn-outline" href="#realisations">Découvrir les projets</a>
+          </div>
+        </div>
+
+        <div class="hero-mosaic" aria-label="Aperçu de réalisations CreationPeter">
+          <figure class="mosaic-tile">
+            <img
+              src="https://www.creationpeter.ch/img/realisations/cuisines/2.thumb.jpg"
+              alt="Cuisine agencée contemporaine réalisée sur mesure"
+              width="400"
+              height="266"
+              fetchpriority="high">
+            <figcaption>Cuisines agencées</figcaption>
+          </figure>
+          <figure class="mosaic-tile">
+            <img
+              src="https://www.creationpeter.ch/img/realisations/escaliers/2.thumb.jpg"
+              alt="Escalier moderne en bois clair et garde-corps en verre"
+              width="400"
+              height="266">
+            <figcaption>Escaliers</figcaption>
+          </figure>
+          <figure class="mosaic-tile">
+            <img
+              src="https://www.creationpeter.ch/img/realisations/lits/1.thumb.jpg"
+              alt="Lit en chêne massif huilé réalisé à l'atelier"
+              width="400"
+              height="266">
+            <figcaption>Lits en chêne massif</figcaption>
+          </figure>
+          <figure class="mosaic-tile">
+            <img
+              src="https://www.creationpeter.ch/img/realisations/terrasses/2.thumb.jpg"
+              alt="Terrasse extérieure en bois avec garde-corps"
+              width="400"
+              height="266">
+            <figcaption>Terrasses</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement-band on-dark" aria-label="Philosophie de création">
+      <div class="container statement-grid">
+        <h2>Un juste équilibre entre esthétisme et utilisation optimale de l'espace</h2>
+        <p>
+          La force de la création est la liberté de grandeurs, de formes et de dimensions. Chaque projet est étudié sur mesure avec le client, conçu dans l'atelier de La Sagne puis posé avec soin.
+        </p>
+      </div>
+    </section>
+
+    <section id="prestations" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Services</p>
+          <h2>Domaines d'intervention sur mesure</h2>
+          <p>Création et réalisation de vos projets, du dessin à la pose, en passant par la conception en atelier.</p>
+        </div>
+
+        <div class="services-matrix">
+          <article class="service-cell">
+            <span class="code">01</span>
+            <h3>Cuisines agencées</h3>
+            <p>Agencement fonctionnel et finitions personnalisées selon vos dimensions.</p>
+          </article>
+          <article class="service-cell">
+            <span class="code">02</span>
+            <h3>Dressings &amp; armoires</h3>
+            <p>Rangements optimisés du sol au plafond, adaptés à chaque pièce.</p>
+          </article>
+          <article class="service-cell">
+            <span class="code">03</span>
+            <h3>Bibliothèques</h3>
+            <p>Structures modulaires et lignes sobres conçues autour de vos volumes.</p>
+          </article>
+          <article class="service-cell">
+            <span class="code">04</span>
+            <h3>Meubles de salon</h3>
+            <p>Pièces uniques associant bois massif, verre et panneaux techniques.</p>
+          </article>
+          <article class="service-cell">
+            <span class="code">05</span>
+            <h3>Comptoirs de réception</h3>
+            <p>Banques d'accueil sur mesure pour espaces professionnels.</p>
+          </article>
+          <article class="service-cell">
+            <span class="code">06</span>
+            <h3>Lits &amp; ébénisterie</h3>
+            <p>Notamment lits en chêne massif huilé avec assemblage à enfourchement.</p>
+          </article>
+          <article class="service-cell">
+            <span class="code">07</span>
+            <h3>Escaliers &amp; portes</h3>
+            <p>Ouvrages intérieurs alliant bois, transparence du verre et rigidité.</p>
+          </article>
+          <article class="service-cell">
+            <span class="code">08</span>
+            <h3>Terrasses &amp; demandes spéciales</h3>
+            <p>Menuiserie courante, aménagements extérieurs et projets particuliers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="realisations" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Réalisations</p>
+          <h2>Sélection sortie de l'atelier</h2>
+          <p>Photos authentiques de nos aménagements intérieurs, meubles, escaliers et terrasses.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="work-card">
+            <img
+              src="https://www.creationpeter.ch/img/realisations/cuisines/2.thumb.jpg"
+              alt="Cuisine agencée avec îlot central blanc courbé"
+              width="400"
+              height="266"
+              loading="lazy">
+            <figcaption>
+              <strong>Cuisine agencée</strong>
+              <span>Îlot central et façades contrastées</span>
+            </figcaption>
+          </figure>
+
+          <figure class="work-card">
+            <img
+              src="https://www.creationpeter.ch/img/realisations/escaliers/2.thumb.jpg"
+              alt="Escalier suspendu à marches en bois et garde-corps en verre"
+              width="400"
+              height="266"
+              loading="lazy">
+            <figcaption>
+              <strong>Escalier bois &amp; verre</strong>
+              <span>Marches claires et garde-corps vitré</span>
+            </figcaption>
+          </figure>
+
+          <figure class="work-card">
+            <img
+              src="https://www.creationpeter.ch/img/realisations/lits/1.thumb.jpg"
+              alt="Lit en chêne massif huilé avec éclairage indirect"
+              width="400"
+              height="266"
+              loading="lazy">
+            <figcaption>
+              <strong>Lit en chêne massif</strong>
+              <span>Chêne huilé, assemblage à enfourchement</span>
+            </figcaption>
+          </figure>
+
+          <figure class="work-card">
+            <img
+              src="https://www.creationpeter.ch/img/realisations/meubles/4.thumb.jpg"
+              alt="Bibliothèque modulaire sur mesure blanc et bois foncé"
+              width="400"
+              height="266"
+              loading="lazy">
+            <figcaption>
+              <strong>Bibliothèque sur mesure</strong>
+              <span>Niches géométriques bicolores</span>
+            </figcaption>
+          </figure>
+
+          <figure class="work-card">
+            <img
+              src="https://www.creationpeter.ch/img/realisations/terrasses/2.thumb.jpg"
+              alt="Terrasse en lames de bois avec balustrade"
+              width="400"
+              height="266"
+              loading="lazy">
+            <figcaption>
+              <strong>Terrasse extérieure</strong>
+              <span>Platelage bois et garde-corps</span>
+            </figcaption>
+          </figure>
+
+          <figure class="work-card">
+            <img
+              src="https://www.creationpeter.ch/img/batiment.jpg"
+              alt="Intérieur de l'atelier de conception CreationPeter à La Sagne"
+              width="400"
+              height="266"
+              loading="lazy">
+            <figcaption>
+              <strong>Atelier de conception</strong>
+              <span>Équipement moderne à La Sagne</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="atelier" class="section">
+      <div class="container atelier-grid">
+        <div>
+          <p class="eyebrow">L'entreprise</p>
+          <h2>Matières choisies et fabrication locale à La Sagne</h2>
+          <p style="margin-block-start: var(--space-4); color: var(--ink-muted);">
+            Chaque projet associe liberté de dimensions et rigueur de fabrication dans notre atelier de la Rue Neuve 8, équipé de machines modernes pour travailler des matériaux variés.
+          </p>
+          <ul class="materials-list">
+            <li class="material-row">
+              <strong>Bois massif</strong>
+              <span>Chêne huilé et essences choisies pour des assemblages durables.</span>
+            </li>
+            <li class="material-row">
+              <strong>Verre &amp; transparence</strong>
+              <span>Intégration soignée dans les escaliers, garde-corps et agencements.</span>
+            </li>
+            <li class="material-row">
+              <strong>Panneaux &amp; revêtements métallisés</strong>
+              <span>Large palette de textures et de finitions contemporaines sur mesure.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="atelier-photos">
+          <figure class="atelier-shot">
+            <img
+              src="https://www.creationpeter.ch/img/batiment2.jpg"
+              alt="Façade de l'atelier CreationPeter à La Sagne"
+              width="400"
+              height="266"
+              loading="lazy">
+            <figcaption>Bâtiment de l'atelier — Rue Neuve 8, La Sagne</figcaption>
+          </figure>
+          <figure class="atelier-shot">
+            <img
+              src="https://www.creationpeter.ch/img/batiment.jpg"
+              alt="Parc machines de l'atelier de menuiserie"
+              width="400"
+              height="266"
+              loading="lazy">
+            <figcaption>Atelier équipé pour le sur-mesure</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section on-dark">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Parlez-nous de votre projet</h2>
+          <p class="contact-lead">
+            Osez tenter l'expérience du sur-mesure : nous nous ferons un plaisir d'échanger avec vous pour concevoir et réaliser votre meuble, cuisine ou agencement.
+          </p>
+          <div class="hero-actions" style="margin-block-start: var(--space-8);">
+            <a class="btn btn-primary" href="mailto:laurent@creationpeter.ch">Écrire par e-mail</a>
+            <a class="btn btn-outline" href="tel:+41788940164">Appeler</a>
+          </div>
+        </div>
+
+        <div class="contact-details">
+          <div class="detail-row">
+            <span class="detail-label">Adresse</span>
+            <span class="detail-value">Rue Neuve 8, La Sagne</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Téléphone</span>
+            <a class="detail-value" href="tel:+41788940164">+41 78 894 01 64</a>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">E-mail</span>
+            <a class="detail-value" href="mailto:laurent@creationpeter.ch">laurent@creationpeter.ch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="container footer-inner">
+      <p>CREATION PETER © 2026 — Rue Neuve 8, La Sagne</p>
+      <div class="footer-links">
+        <a href="#prestations">Prestations</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="tel:+41788940164">+41 78 894 01 64</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navMenu = document.getElementById("nav-menu");
+    const mqDesktop = window.matchMedia("(min-width: 880px)");
+    function syncNavPopover() {
+      if (mqDesktop.matches) {
+        navMenu.removeAttribute("popover");
+      } else {
+        navMenu.setAttribute("popover", "auto");
+      }
+    }
+    syncNavPopover();
+    mqDesktop.addEventListener("change", syncNavPopover);
+    navMenu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        if (!mqDesktop.matches && navMenu.matches(":popover-open")) {
+          navMenu.hidePopover();
+        }
+      });
+    });
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="creationpeter-la-sagne" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=creationpeter-la-sagne" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "CreationPeter", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=creationpeter-la-sagne", "slug": "creationpeter-la-sagne"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

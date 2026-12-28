@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Betica SA — Bureau d’études techniques CVSE &amp; Minergie à Sion</title>
+  <meta name="description" content="Betica SA, bureau d’études techniques ingénieurs conseils et associés fondé en 1977 à Sion (succursale à Lausanne). Planification chauffage, ventilation, sanitaire, électricité, Minergie et CECB.">
+  <meta property="og:title" content="Betica SA — Bureau d’études techniques CVSE &amp; Minergie à Sion">
+  <meta property="og:description" content="32 collaborateurs à Sion et Lausanne pour la planification d’installations de chauffage, ventilation, sanitaire, électricité et projets Minergie® / CECB.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500%3B600%3B700&family=IBM+Plex+Sans:wght@400%3B500%3B600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Betica SA",
+    "description": "Bureau d'Études Techniques Ingénieurs Conseils et Associés — planification d'installations de chauffage, ventilation, sanitaire, électricité, Minergie® et certification CECB.",
+    "url": "https://www.betica.ch/",
+    "telephone": "+41 27 327 22 00",
+    "email": "info@bet-solutions.ch",
+    "foundingDate": "1977",
+    "founder": {
+      "@type": "Person",
+      "name": "Edmond Sauthier"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Route des Iles 22",
+      "postalCode": "1950",
+      "addressLocality": "Sion",
+      "addressRegion": "VS",
+      "addressCountry": "CH"
+    },
+    "department": [
+      {
+        "@type": "PostalAddress",
+        "streetAddress": "Galerie Benjamin-Constant 1",
+        "postalCode": "1002",
+        "addressLocality": "Lausanne",
+        "addressRegion": "VD",
+        "addressCountry": "CH"
+      }
+    ],
+    "knowsLanguage": ["fr", "de", "en", "it", "pt", "sq"],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "12:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "13:00",
+        "closes": "17:00"
+      }
+    ],
+    "areaServed": [
+      { "@type": "City", "name": "Sion" },
+      { "@type": "City", "name": "Lausanne" },
+      { "@type": "Country", "name": "Suisse" }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      /* Spacing scale (4/8px) */
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-5: 24px;
+      --space-6: 32px;
+      --space-7: 48px;
+      --space-8: 64px;
+      --space-9: 96px;
+
+      /* Palette: Swiss Architectural Engineering Monograph */
+      --surface: #F7F9FB;
+      --surface-alt: #FFFFFF;
+      --surface-dark: #0C1F2E;
+      --surface-dark-elev: #142B3E;
+      --ink: #0F2233;
+      --ink-muted: #465B6C;
+      --ink-inverse: #F4F7FA;
+      --ink-inverse-muted: #B6C7D6;
+      --border: #D3DDE6;
+      --border-dark: #254057;
+      --accent: #0A6A9E;
+      --accent-hover: #08547E;
+      --accent-soft: #E5F1F8;
+      --radius: 2px;
+
+      /* Typography: 2 families, 5 sizes max */
+      --font-display: 'Archivo', system-ui, -apple-system, sans-serif;
+      --font-body: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+      --text-xs: 0.875rem;
+      --text-base: 1rem;
+      --text-lg: 1.25rem;
+      --text-xl: clamp(1.625rem, 1.2rem + 1.5vw, 2.25rem);
+      --text-2xl: clamp(2.125rem, 1.4rem + 2.4vw, 3.25rem);
+
+      --container-max: 1180px;
+      --gutter: 24px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      line-height: 1.6;
+      color: var(--ink);
+      background-color: var(--surface);
+    }
+
+    img {
+      display: block;
+      max-inline-size: 100%;
+      block-size: auto;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    h1, h2, h3, h4, p, ul, ol, dl, dd, figure {
+      margin: 0;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .dark-band :focus-visible {
+      outline-color: #6CC4F2;
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100px;
+      inset-inline-start: var(--space-4);
+      padding: var(--space-3) var(--space-4);
+      background: var(--surface-dark);
+      color: var(--ink-inverse);
+      text-decoration: none;
+      font-weight: 600;
+      z-index: 200;
+      border-radius: var(--radius);
+    }
+    .skip-link:focus {
+      inset-block-start: var(--space-4);
+    }
+
+    .container {
+      inline-size: 100%;
+      max-inline-size: var(--container-max);
+      margin-inline: auto;
+      padding-inline: var(--space-5);
+    }
+
+    .eyebrow {
+      font-family: var(--font-display);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .dark-band .eyebrow {
+      color: #7ACCF5;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-block-size: 44px;
+      padding: var(--space-3) var(--space-5);
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      font-weight: 600;
+      line-height: 1.2;
+      text-decoration: none;
+      border: 1px solid transparent;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      color: #FFFFFF;
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+    .btn-secondary:hover {
+      background-color: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .dark-band .btn-secondary {
+      color: var(--ink-inverse);
+      border-color: var(--ink-inverse-muted);
+    }
+    .dark-band .btn-secondary:hover {
+      background-color: var(--ink-inverse);
+      color: var(--surface-dark);
+      border-color: var(--ink-inverse);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 100;
+      background-color: var(--surface-alt);
+      border-block-end: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      min-block-size: 72px;
+      padding-block: var(--space-3);
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      flex-shrink: 0;
+      text-decoration: none;
+    }
+
+    .brand-logo {
+      inline-size: 138px;
+      block-size: auto;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-inline-size: 44px;
+      min-block-size: 44px;
+      padding: var(--space-2) var(--space-3);
+      background: var(--surface-alt);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      font-family: var(--font-body);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: var(--space-5);
+    }
+
+    .nav-links {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      gap: var(--space-5);
+    }
+
+    .nav-links a:not(.btn) {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      font-size: var(--text-xs);
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+      border-block-end: 2px solid transparent;
+      transition: border-color 150ms ease, color 150ms ease;
+    }
+
+    .nav-links a:not(.btn):hover {
+      color: var(--accent);
+      border-block-end-color: var(--accent);
+    }
+
+    /* Hero: Asymmetric Blueprint Split */
+    .hero {
+      background-color: var(--surface-alt);
+      border-block-end: 1px solid var(--border);
+      padding-block: var(--space-7) var(--space-8);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      align-items: center;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-5);
+      min-inline-size: 0;
+    }
+
+    .hero-title {
+      font-size: var(--text-2xl);
+      color: var(--ink);
+    }
+
+    .hero-subtitle {
+      font-size: var(--text-lg);
+      font-weight: 400;
+      line-height: 1.45;
+      color: var(--ink-muted);
+      max-inline-size: 42ch;
+    }
+
+    .hero-lead {
+      font-size: var(--text-base);
+      color: var(--ink);
+      max-inline-size: 62ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      padding-block-start: var(--space-2);
+    }
+
+    .hero-media {
+      margin: 0;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: clip;
+      background-color: var(--surface-dark);
+    }
+
+    .hero-media img {
+      inline-size: 100%;
+      aspect-ratio: 1920 / 1370;
+      object-fit: cover;
+    }
+
+    .hero-caption {
+      padding: var(--space-3) var(--space-4);
+      background-color: var(--surface-dark);
+      color: var(--ink-inverse-muted);
+      font-size: var(--text-xs);
+      border-block-start: 1px solid var(--border-dark);
+    }
+
+    /* Key Figures Ledger */
+    .ledger {
+      background-color: var(--surface);
+      border-block-end: 1px solid var(--border);
+    }
+
+    .ledger-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ledger-item {
+      padding: var(--space-6) var(--space-4);
+      border-block-end: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+
+    .ledger-item:nth-child(odd) {
+      border-inline-end: 1px solid var(--border);
+    }
+
+    .ledger-item:nth-last-child(-n+2) {
+      border-block-end: none;
+    }
+
+    .ledger-value {
+      font-family: var(--font-display);
+      font-size: var(--text-xl);
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.1;
+    }
+
+    .ledger-label {
+      font-size: var(--text-xs);
+      color: var(--ink-muted);
+      text-wrap: balance;
+    }
+
+    /* Generic Section */
+    .section {
+      padding-block: var(--space-8);
+    }
+
+    .section-white {
+      background-color: var(--surface-alt);
+      border-block: 1px solid var(--border);
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      margin-block-end: var(--space-7);
+      max-inline-size: 65ch;
+    }
+
+    .section-title {
+      font-size: var(--text-xl);
+      color: var(--ink);
+    }
+
+    .section-intro {
+      color: var(--ink-muted);
+    }
+
+    /* Disciplines 4-column Architectural Matrix */
+    .disciplines-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-block-start: 1px solid var(--border);
+      border-inline-start: 1px solid var(--border);
+    }
+
+    .discipline-card {
+      background-color: var(--surface-alt);
+      padding: var(--space-6);
+      border-inline-end: 1px solid var(--border);
+      border-block-end: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    .discipline-num {
+      font-family: var(--font-display);
+      font-size: var(--text-xs);
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+    }
+
+    .discipline-card h3 {
+      font-size: var(--text-lg);
+      color: var(--ink);
+    }
+
+    .discipline-card p {
+      color: var(--ink-muted);
+      font-size: var(--text-base);
+    }
+
+    .discipline-icon {
+      inline-size: 32px;
+      block-size: 32px;
+      color: var(--accent);
+    }
+
+    /* Minergie & Coordination Feature Strip */
+    .split-feature {
+      margin-block-start: var(--space-7);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      align-items: center;
+      background-color: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+    }
+
+    .split-feature-media {
+      border-radius: var(--radius);
+      overflow: clip;
+      border: 1px solid var(--border);
+    }
+
+    .split-feature-media img {
+      inline-size: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+    }
+
+    .split-feature-body {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+      max-inline-size: 62ch;
+    }
+
+    .split-feature-body h3 {
+      font-size: var(--text-lg);
+      color: var(--ink);
+    }
+
+    .tag-list {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+    }
+
+    .tag-list li {
+      padding: var(--space-1) var(--space-3);
+      font-size: var(--text-xs);
+      font-weight: 500;
+      background-color: var(--accent-soft);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    /* History & Team Section */
+    .history-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      margin-block-end: var(--space-7);
+    }
+
+    .history-prose {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+      max-inline-size: 65ch;
+    }
+
+    .history-side {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-inline-start: 4px solid var(--accent);
+      padding: var(--space-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+      align-self: start;
+    }
+
+    .history-side h3 {
+      font-size: var(--text-lg);
+    }
+
+    .lang-list {
+      color: var(--ink-muted);
+      font-size: var(--text-base);
+    }
+
+    .team-figure {
+      max-inline-size: 980px;
+      margin-inline: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: clip;
+      background-color: var(--surface);
+    }
+
+    .team-figure img {
+      inline-size: 100%;
+      aspect-ratio: 980 / 450;
+      object-fit: cover;
+      object-position: center 42%;
+    }
+
+    .team-figure figcaption {
+      padding: var(--space-3) var(--space-4);
+      font-size: var(--text-xs);
+      color: var(--ink-muted);
+      border-block-start: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-2);
+    }
+
+    /* Dark References Band */
+    .dark-band {
+      background-color: var(--surface-dark);
+      color: var(--ink-inverse);
+    }
+
+    .dark-band .section-title {
+      color: var(--ink-inverse);
+    }
+
+    .dark-band .section-intro {
+      color: var(--ink-inverse-muted);
+    }
+
+    .refs-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-7);
+      align-items: start;
+    }
+
+    .refs-table {
+      list-style: none;
+      padding: 0;
+      border-block-start: 1px solid var(--border-dark);
+    }
+
+    .refs-table li {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-1);
+      padding-block: var(--space-4);
+      border-block-end: 1px solid var(--border-dark);
+    }
+
+    .ref-project {
+      font-family: var(--font-display);
+      font-size: var(--text-base);
+      font-weight: 600;
+      color: var(--ink-inverse);
+    }
+
+    .ref-location {
+      font-size: var(--text-xs);
+      color: #8CD3F7;
+    }
+
+    .refs-photo {
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius);
+      overflow: clip;
+      background-color: var(--surface-dark-elev);
+    }
+
+    .refs-photo img {
+      inline-size: 100%;
+      aspect-ratio: 1920 / 1083;
+      object-fit: cover;
+    }
+
+    .refs-photo figcaption {
+      padding: var(--space-4);
+      font-size: var(--text-xs);
+      color: var(--ink-inverse-muted);
+      border-block-start: 1px solid var(--border-dark);
+    }
+
+    /* Contact & Offices */
+    .offices-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-5);
+    }
+
+    .office-card {
+      background-color: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    .office-card--primary {
+      border-block-start: 4px solid var(--accent);
+    }
+
+    .office-card h3 {
+      font-size: var(--text-lg);
+      color: var(--ink);
+    }
+
+    .info-list {
+      display: grid;
+      gap: var(--space-3);
+    }
+
+    .info-row {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: var(--space-3);
+      padding-block-end: var(--space-3);
+      border-block-end: 1px solid var(--border);
+      font-size: var(--text-base);
+    }
+
+    .info-row:last-child {
+      border-block-end: none;
+      padding-block-end: 0;
+    }
+
+    .info-row dt {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      color: var(--ink-muted);
+      padding-block-start: 2px;
+    }
+
+    .info-row dd a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .info-row dd a:hover {
+      color: var(--accent-hover);
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--surface-dark);
+      color: var(--ink-inverse-muted);
+      border-block-start: 1px solid var(--border-dark);
+      padding-block: var(--space-6);
+      font-size: var(--text-xs);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--ink-inverse);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 767px) {
+      .site-nav {
+        display: none;
+        position: absolute;
+        inset-block-start: 100%;
+        inset-inline: 0;
+        background-color: var(--surface-alt);
+        border-block-end: 1px solid var(--border);
+        padding: var(--space-4) var(--space-5) var(--space-5);
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-3);
+      }
+
+      .site-nav.is-open {
+        display: flex;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-1);
+      }
+
+      .nav-links a:not(.btn) {
+        padding-block: var(--space-2);
+        border-block-end: 1px solid var(--border);
+      }
+
+      .info-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-1);
+      }
+    }
+
+    @media (min-width: 640px) {
+      .disciplines-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .refs-table li {
+        grid-template-columns: 1fr auto;
+        align-items: baseline;
+        gap: var(--space-4);
+      }
+
+      .footer-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .menu-toggle {
+        display: none;
+      }
+
+      .ledger-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .ledger-item {
+        border-block-end: none;
+        border-inline-end: 1px solid var(--border);
+        padding-inline: var(--space-5);
+      }
+
+      .ledger-item:last-child {
+        border-inline-end: none;
+      }
+
+      .split-feature {
+        grid-template-columns: 5fr 7fr;
+        gap: var(--space-7);
+        padding: var(--space-7);
+      }
+
+      .history-grid {
+        grid-template-columns: 7fr 5fr;
+        gap: var(--space-7);
+      }
+
+      .offices-grid {
+        grid-template-columns: 7fr 5fr;
+        gap: var(--space-6);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero {
+        padding-block: var(--space-9);
+      }
+
+      .hero-grid {
+        grid-template-columns: 6fr 6fr;
+        gap: var(--space-7);
+      }
+
+      .disciplines-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .refs-layout {
+        grid-template-columns: 7fr 5fr;
+        gap: var(--space-8);
+      }
+
+      .section {
+        padding-block: var(--space-9);
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#accueil" aria-label="Betica SA — Accueil">
+        <img class="brand-logo" src="https://le-de.cdn-website.com/ac28ac45c2b74bf6b087ac75fb8ceaca/dms3rep/multi/opt/Logo_Betica-432w.png" alt="Logo Betica SA" width="430" height="142">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation-principale">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+        <span>Menu</span>
+      </button>
+
+      <nav class="site-nav" id="navigation-principale" aria-label="Navigation principale">
+        <ul class="nav-links">
+          <li><a href="#etudes">Études techniques</a></li>
+          <li><a href="#presentation">Présentation</a></li>
+          <li><a href="#references">Références</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary" href="tel:+41273272200">027 327 22 00</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <!-- Hero -->
+    <section class="hero" id="accueil">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Bureau d’études techniques · Sion &amp; Lausanne</p>
+          <h1 class="hero-title">Betica SA</h1>
+          <p class="hero-subtitle">Ingénieurs conseils et associés — planification d’installations techniques du bâtiment depuis 1977.</p>
+          <p class="hero-lead">Pour la planification d’installations sanitaires, chauffage, ventilation et d’électricité, nous travaillons en étroite collaboration avec l’architecte et les installateurs, en Suisse comme à l’étranger.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Contacter le bureau</a>
+            <a class="btn btn-secondary" href="mailto:info@bet-solutions.ch?subject=Demande%20d%E2%80%99%C3%A9tude%20technique%20%E2%80%94%20Betica%20SA">info@bet-solutions.ch</a>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <img src="https://le-de.cdn-website.com/ac28ac45c2b74bf6b087ac75fb8ceaca/dms3rep/multi/opt/00-Croissement-CH1-2284w.jpg" alt="Modélisation technique de réseaux de ventilation et conduites intégrés en plafond" width="1920" height="1370" fetchpriority="high">
+          <figcaption class="hero-caption">Coordination spatiale CVSE — maquettes et réseaux intégrés pour ouvrages neufs et rénovations.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Key Figures Ledger -->
+    <section class="ledger" aria-label="Repères clés Betica SA">
+      <div class="container">
+        <div class="ledger-grid">
+          <div class="ledger-item">
+            <span class="ledger-value">1977</span>
+            <span class="ledger-label">Année de création à Sion</span>
+          </div>
+          <div class="ledger-item">
+            <span class="ledger-value">32</span>
+            <span class="ledger-label">Collaborateurs, ingénieurs &amp; projeteurs</span>
+          </div>
+          <div class="ledger-item">
+            <span class="ledger-value">2 bureaux</span>
+            <span class="ledger-label">Sion (VS) &amp; Lausanne (VD)</span>
+          </div>
+          <div class="ledger-item">
+            <span class="ledger-value">6 langues</span>
+            <span class="ledger-label">FR · DE · EN · IT · PT · SQ</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Studies -->
+    <section class="section" id="etudes">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Études techniques &amp; énergie</p>
+          <h2 class="section-title">Projection précise pour chaque corps technique</h2>
+          <p class="section-intro">Une équipe jeune et dynamique met ses compétences dans la planification d’études techniques précises et détaillées, en coordination directe avec les architectes et les différents installateurs.</p>
+        </div>
+
+        <div class="disciplines-grid">
+          <article class="discipline-card">
+            <svg class="discipline-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path d="M16 4v20"></path>
+              <circle cx="16" cy="24" r="4"></circle>
+              <path d="M12 10h8M12 15h8"></path>
+            </svg>
+            <span class="discipline-num">01</span>
+            <h3>Chauffage</h3>
+            <p>Études et planification d’installations thermiques dimensionnées pour le confort durable et la maîtrise énergétique des bâtiments.</p>
+          </article>
+
+          <article class="discipline-card">
+            <svg class="discipline-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path d="M4 11h17a3 3 0 1 0-3-3"></path>
+              <path d="M4 16h21a3 3 0 1 1-3 3"></path>
+              <path d="M4 21h12"></path>
+            </svg>
+            <span class="discipline-num">02</span>
+            <h3>Ventilation</h3>
+            <p>Conception de réseaux de renouvellement d’air et coordination des gaines pour garantir la qualité de l’air intérieur.</p>
+          </article>
+
+          <article class="discipline-card">
+            <svg class="discipline-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path d="M16 5c5 6 8 10.5 8 14.5a8 8 0 1 1-16 0C8 15.5 11 11 16 5z"></path>
+            </svg>
+            <span class="discipline-num">03</span>
+            <h3>Sanitaire</h3>
+            <p>Projection complète des distributions d’eau et évacuations, intégrée dès les premières phases d’architecture.</p>
+          </article>
+
+          <article class="discipline-card">
+            <svg class="discipline-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <polygon points="18,4 8,18 16,18 14,28 24,14 16,14"></polygon>
+            </svg>
+            <span class="discipline-num">04</span>
+            <h3>Électricité</h3>
+            <p>Planification technique électrique coordonnée avec l’ensemble des lots CVSE pour des ouvrages cohérents et pérennes.</p>
+          </article>
+        </div>
+
+        <div class="split-feature">
+          <div class="split-feature-media">
+            <img src="https://le-de.cdn-website.com/ac28ac45c2b74bf6b087ac75fb8ceaca/dms3rep/multi/opt/AdobeStock_42782571-2284w.jpg" alt="Raccords en cuivre et vanne laiton posés sur un plan technique d’installation" width="1920" height="1280" loading="lazy">
+          </div>
+          <div class="split-feature-body">
+            <p class="eyebrow">Minergie® &amp; certification CECB</p>
+            <h3>Un confort d’habitat durable, adapté à tous types d’ouvrages</h3>
+            <p>Betica SA accompagne la conception de bâtiments performants selon les standards Minergie® et la certification CECB. Nous intervenons pour des mandats de toute envergure&nbsp;:</p>
+            <ul class="tag-list">
+              <li>Villas</li>
+              <li>Immeubles</li>
+              <li>Centres scolaires</li>
+              <li>Centres commerciaux</li>
+              <li>EMS &amp; crèches</li>
+              <li>Hôtels</li>
+              <li>Bains thermaux</li>
+              <li>Hôpitaux</li>
+              <li>Salles de gymnastique</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Presentation & Team -->
+    <section class="section section-white" id="presentation">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Présentation</p>
+          <h2 class="section-title">Un bureau en constante évolution depuis 1977</h2>
+        </div>
+
+        <div class="history-grid">
+          <div class="history-prose">
+            <p>Notre société Betica SA — Bureau d’Études Techniques Ingénieurs Conseils et Associés — a été créée en 1977 par M.&nbsp;Edmond Sauthier à Sion. Après une carrière d’installateur de chauffage, de monteur et de gestionnaire de chantier, puis une spécialisation dans l’hydraulique, il fonde avec un ami architecte une étude intégrale réunissant études techniques, ingénierie béton et architecture.</p>
+            <p>Aujourd’hui, <strong>32 collaborateurs</strong> — ingénieurs, techniciens, projeteurs et apprentis — travaillent pour le compte de Betica SA. Nous nous adaptons en permanence aux innovations afin de maîtriser les exigences actuelles de la technique du bâtiment.</p>
+          </div>
+
+          <aside class="history-side" aria-label="Langues et rayonnement">
+            <h3>Langues parlées</h3>
+            <p class="lang-list">Français, Allemand, Anglais, Italien, Portugais, Albanais.</p>
+            <p class="lang-list">Nous intervenons auprès de clients établis en Suisse romande, dans toute la Suisse et à l’international.</p>
+          </aside>
+        </div>
+
+        <figure class="team-figure">
+          <img src="https://le-de.cdn-website.com/ac28ac45c2b74bf6b087ac75fb8ceaca/dms3rep/multi/opt/912f9b4dec4f4d92ad1448baa52f1904-Copie-1920w.jpg" alt="L’équipe de Betica SA réunie sur la terrasse en bois et pierre d’un bâtiment alpin" width="980" height="450" loading="lazy">
+          <figcaption>
+            <span>L’équipe Betica SA — ingénieurs, techniciens, projeteurs et apprentis</span>
+            <span>Sion (VS) · Lausanne (VD)</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- References Band -->
+    <section class="section dark-band" id="references">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Références sélectionnées</p>
+          <h2 class="section-title">Des ouvrages de référence en Suisse et à l’étranger</h2>
+          <p class="section-intro">Quelques réalisations notables sur lesquelles Betica SA est déjà intervenue.</p>
+        </div>
+
+        <div class="refs-layout">
+          <ul class="refs-table">
+            <li>
+              <span class="ref-project">Le Globe de la Science et de l’Innovation «&nbsp;Expo&nbsp;02&nbsp;»</span>
+              <span class="ref-location">Neuchâtel</span>
+            </li>
+            <li>
+              <span class="ref-project">Hôtel Crowne Plaza</span>
+              <span class="ref-location">Genève</span>
+            </li>
+            <li>
+              <span class="ref-project">Les bains thermaux</span>
+              <span class="ref-location">Val d’Illiez</span>
+            </li>
+            <li>
+              <span class="ref-project">L’ensemble Soret-Rod</span>
+              <span class="ref-location">Petit-Saconnex</span>
+            </li>
+            <li>
+              <span class="ref-project">La Tour Winterthur</span>
+              <span class="ref-location">La Défense, Paris</span>
+            </li>
+            <li>
+              <span class="ref-project">L’immeuble Allianz Assurance</span>
+              <span class="ref-location">Paris</span>
+            </li>
+            <li>
+              <span class="ref-project">Le centre commercial Raduga</span>
+              <span class="ref-location">Saint-Pétersbourg</span>
+            </li>
+          </ul>
+
+          <figure class="refs-photo">
+            <img src="https://le-de.cdn-website.com/ac28ac45c2b74bf6b087ac75fb8ceaca/dms3rep/multi/opt/AdobeStock_26363686_442-2284w.jpg" alt="Intérieur architectural suisse en bois clair avec poêle contemporain et grande baie vitrée" width="1920" height="1083" loading="lazy">
+            <figcaption>Collaboration étroite avec l’architecte pour une intégration discrète des équipements techniques dans l’enveloppe bâtie.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Offices -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Contact &amp; succursales</p>
+          <h2 class="section-title">Discutons de votre projet technique</h2>
+          <p class="section-intro">Contactez directement notre siège à Sion ou notre succursale de Lausanne par téléphone ou par e-mail.</p>
+        </div>
+
+        <div class="offices-grid">
+          <div class="office-card office-card--primary">
+            <h3>Siège principal — Sion</h3>
+            <dl class="info-list">
+              <div class="info-row">
+                <dt>Adresse</dt>
+                <dd>Route des Iles 22<br>1950 Sion</dd>
+              </div>
+              <div class="info-row">
+                <dt>Téléphone</dt>
+                <dd><a href="tel:+41273272200">027 327 22 00</a></dd>
+              </div>
+              <div class="info-row">
+                <dt>E-mail</dt>
+                <dd><a href="mailto:info@bet-solutions.ch?subject=Contact%20depuis%20le%20site%20Betica%20SA">info@bet-solutions.ch</a></dd>
+              </div>
+              <div class="info-row">
+                <dt>Horaires</dt>
+                <dd>Lun – Ven&nbsp;: 8h00 – 12h00 / 13h00 – 17h00<br>Sam – Dim&nbsp;: Fermé</dd>
+              </div>
+            </dl>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="tel:+41273272200">Appeler Sion</a>
+              <a class="btn btn-secondary" href="mailto:info@bet-solutions.ch?subject=Demande%20de%20devis%20%E2%80%94%20Betica%20SA">Envoyer un e-mail</a>
+            </div>
+          </div>
+
+          <div class="office-card">
+            <h3>Succursale — Lausanne</h3>
+            <dl class="info-list">
+              <div class="info-row">
+                <dt>Adresse</dt>
+                <dd>Galerie Benjamin-Constant 1<br>1002 Lausanne</dd>
+              </div>
+              <div class="info-row">
+                <dt>Langues</dt>
+                <dd>Français, Allemand, Anglais, Italien, Portugais, Albanais</dd>
+              </div>
+              <div class="info-row">
+                <dt>Contact</dt>
+                <dd><a href="mailto:info@bet-solutions.ch?subject=Demande%20succursale%20Lausanne%20%E2%80%94%20Betica%20SA">info@bet-solutions.ch</a></dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">Betica SA — Bureau d’Études Techniques Ingénieurs Conseils et Associés</span>
+      <span>Route des Iles 22, 1950 Sion · 027 327 22 00</span>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.getElementById('navigation-principale');
+    if (toggle && nav) {
+      toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+      nav.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          nav.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+          nav.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.focus();
+        }
+      });
+    }
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="betica-sa-sion" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=betica-sa-sion" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Betica SA", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=betica-sa-sion", "slug": "betica-sa-sion"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

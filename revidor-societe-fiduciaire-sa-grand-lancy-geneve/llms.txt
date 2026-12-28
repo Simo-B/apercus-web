@@ -1,0 +1,14 @@
+# Revidor Société Fiduciaire SA
+
+> Revidor - Société Fiduciaire SA vous assiste dans toutes vos démarches fiscales et administratives à Genève, qu'elles soient personnelles ou professionnelles.
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Grand-Lancy (Genève)
+- Site officiel : https://www.revidor.ch/
+
+## Contact
+- Adresse : Place de Pont-Rouge 5, 1212 Grand-Lancy
+- Téléphone : 022 707 04 10
+- Email : contact@revidor.ch

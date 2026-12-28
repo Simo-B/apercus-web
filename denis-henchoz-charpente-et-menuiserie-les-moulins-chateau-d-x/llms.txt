@@ -1,0 +1,14 @@
+# Denis Henchoz Charpente et Menuiserie
+
+> Denis Henchoz - Charpente et Menuiserie : Experts en rénovation de chalets et menuiserie sur mesure. Travaux soignés, qualité artisanale, satisfaction garantie.
+
+## Informations principales
+- Activité : menuiserie
+- Type Schema.org : HomeAndConstructionBusiness
+- Ville : Les Moulins (Château-d'Œx)
+- Site officiel : https://www.henchozbois.ch/
+
+## Contact
+- Adresse : Route du Pré 14, 1660 Les Moulins
+- Téléphone : +41 26 924 69 40
+- Email : henchoz.bois@bluewin.ch

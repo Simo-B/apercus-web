@@ -1,0 +1,14 @@
+# Portematic SA
+
+> Portematic SA est le leader en matière de portes, portails et fenêtres de tous types pour industries et particuliers. Faites confiance à notre expertise!
+
+## Informations principales
+- Activité : portes et fenêtres
+- Type Schema.org : LocalBusiness
+- Ville : St-Légier-La Chiésaz
+- Site officiel : https://www.portematic.ch/
+
+## Contact
+- Adresse : Route Industrielle 23, 1806 St-Légier-La Chiésaz
+- Téléphone : +41 21 943 63 10
+- Email : info@portematic.ch

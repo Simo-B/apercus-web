@@ -1,0 +1,14 @@
+# Benoît Dubesset Architecte SA
+
+> Benoît Dubesset
+
+## Informations principales
+- Activité : architecture
+- Type Schema.org : ProfessionalService
+- Ville : Acacias (Genève)
+- Site officiel : https://www.dubesset-architecte.ch/
+
+## Contact
+- Adresse : Av. Vibert 27, 1227 Acacias – Genève
+- Téléphone : +41 22 342 02 06
+- Email : bdubesset@bdarch.ch

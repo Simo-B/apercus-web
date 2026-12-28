@@ -1,0 +1,14 @@
+# Fernando Almeida Menuiserie
+
+> Bienvenue sur le site internet de la société de menuiserie Fernando Almeida située à Hauterive dans le canton de Neuchâtel.
+
+## Informations principales
+- Activité : menuiserie
+- Type Schema.org : HomeAndConstructionBusiness
+- Ville : St-Blaise (Neuchâtel)
+- Site officiel : https://www.almeida-menuiserie.ch/
+
+## Contact
+- Adresse : Chemin des Perrières 26, 2072 St-Blaise
+- Téléphone : 079 696 14 74
+- Email : menuiserie.almeida@gmail.com

@@ -1,0 +1,14 @@
+# Tapparel Alexis et André SA
+
+> Ferblanterie, couverture, photovoltaïque: Tapparel Alexis et André SA est votre spécialiste en couverture du bâtiment.
+
+## Informations principales
+- Activité : toiture
+- Type Schema.org : RoofingContractor
+- Ville : Crans-Montana
+- Site officiel : https://www.tapparel-couverture.ch/
+
+## Contact
+- Adresse : Route des Jardins 21, 3963 Crans-Montana
+- Téléphone : 027 481 33 76
+- Email : andre.tapparel@gmail.com

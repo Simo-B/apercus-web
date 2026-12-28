@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charly Mabillard SA — Menuiserie sur mesure à Lens (Valais)</title>
+  <meta name="description" content="Charly Mabillard SA à Lens : conception, fabrication et rénovation de menuiseries sur mesure depuis plus de 30 ans pour particuliers et professionnels.">
+  <meta property="og:title" content="Charly Mabillard SA — Menuiserie sur mesure à Lens">
+  <meta property="og:description" content="Conception, fabrication et rénovation de menuiseries sur mesure, aménagements intérieurs, portes et fenêtres à Lens en Valais.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CH">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500%3B700&family=Work+Sans:wght@400%3B500%3B600&display=swap">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Charly Mabillard SA",
+    "description": "Votre spécialiste en menuiserie sur mesure à Lens. Conception, fabrication et rénovation de menuiseries haut de gamme pour particuliers et professionnels.",
+    "url": "https://www.charly-mabillard-sa.ch/",
+    "telephone": "+41 27 483 18 24",
+    "email": "charlymabillardsa@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Route de Sergnou 26",
+      "postalCode": "1978",
+      "addressLocality": "Lens",
+      "addressRegion": "VS",
+      "addressCountry": "CH"
+    },
+    "areaServed": "Lens, Valais"
+  }
+  </script>
+  <style>
+    :root {
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-6: 24px;
+      --space-8: 32px;
+      --space-12: 48px;
+      --space-16: 64px;
+      --space-24: 96px;
+
+      --surface: #F7F4EE;
+      --surface-alt: #ECE6DA;
+      --surface-dark: #211A14;
+      --surface-card: #FDFBF7;
+      --ink: #231C16;
+      --ink-muted: #584B3E;
+      --ink-on-dark: #F7F4EE;
+      --ink-on-dark-muted: #D5CBBF;
+      --border: #D2C7B7;
+      --accent: #7A481E;
+      --accent-hover: #5F3614;
+      --accent-ink: #FDFBF7;
+      --radius: 4px;
+
+      --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+      --font-body: "Work Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+      --fs-sm: 0.875rem;
+      --fs-base: 1rem;
+      --fs-md: 1.25rem;
+      --fs-lg: clamp(1.625rem, 1.2rem + 1.4vw, 2.375rem);
+      --fs-xl: clamp(2.125rem, 1.35rem + 2.7vw, 3.625rem);
+
+      --container: 1168px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scrollbar-gutter: stable;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: var(--fs-base);
+      line-height: 1.62;
+      color: var(--ink);
+      background-color: var(--surface);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-inline-size: 100%;
+      block-size: auto;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .on-dark :focus-visible {
+      outline-color: #E7BE8A;
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100px;
+      inset-inline-start: var(--space-4);
+      padding: var(--space-3) var(--space-4);
+      background: var(--surface-dark);
+      color: var(--ink-on-dark);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: var(--radius);
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      inset-block-start: var(--space-4);
+    }
+
+    .container {
+      width: 100%;
+      max-inline-size: var(--container);
+      margin-inline: auto;
+      padding-inline: var(--space-6);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+      background-color: var(--surface);
+      border-block-end: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-6);
+      min-block-size: 76px;
+      padding-block: var(--space-2);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-3);
+      text-decoration: none;
+      flex-shrink: 0;
+      min-block-size: 44px;
+    }
+
+    .brand-logo-wrap {
+      display: inline-flex;
+      align-items: center;
+      padding: var(--space-1) var(--space-2);
+      background-color: #EFE4CD;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .brand-logo-wrap img {
+      inline-size: 144px;
+      block-size: auto;
+      mix-blend-mode: multiply;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      min-block-size: 44px;
+      min-inline-size: 44px;
+      padding: var(--space-2) var(--space-3);
+      background: var(--surface-card);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      font-family: var(--font-body);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .nav-list {
+      margin: 0;
+      padding: var(--space-4);
+      list-style: none;
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: 0 12px 32px rgba(35, 28, 22, 0.14);
+      position: fixed;
+      inset: auto;
+      inset-block-start: 72px;
+      inset-inline-end: var(--space-6);
+      inline-size: min(82dvw, 280px);
+    }
+
+    .nav-list:is(:popover-open, .\:popover-open) {
+      display: grid;
+      gap: var(--space-2);
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      padding-inline: var(--space-3);
+      font-size: var(--fs-sm);
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+      border-radius: var(--radius);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--accent);
+      background-color: var(--surface-alt);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-block-size: 44px;
+      padding: var(--space-3) var(--space-6);
+      font-family: var(--font-body);
+      font-size: var(--fs-base);
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: var(--accent-ink);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--ink);
+      color: var(--surface);
+    }
+
+    .btn-header {
+      padding: var(--space-2) var(--space-4);
+      font-size: var(--fs-sm);
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .btn-header:hover {
+      background-color: var(--accent-hover);
+      color: var(--accent-ink);
+    }
+
+    .on-dark .btn-secondary {
+      color: var(--ink-on-dark);
+      border-color: var(--ink-on-dark-muted);
+    }
+
+    .on-dark .btn-secondary:hover {
+      background-color: var(--ink-on-dark);
+      color: var(--surface-dark);
+      border-color: var(--ink-on-dark);
+    }
+
+    @media (min-width: 900px) {
+      .menu-toggle {
+        display: none;
+      }
+      .nav-list,
+      .nav-list[popover] {
+        position: static;
+        display: flex;
+        align-items: center;
+        gap: var(--space-2);
+        inline-size: auto;
+        padding: 0;
+        background: transparent;
+        border: 0;
+        box-shadow: none;
+      }
+    }
+
+    /* Typography helpers */
+    .eyebrow {
+      margin: 0 0 var(--space-3);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .on-dark .eyebrow {
+      color: #E7BE8A;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.015em;
+    }
+
+    .on-dark h1, .on-dark h2, .on-dark h3 {
+      color: var(--ink-on-dark);
+    }
+
+    h1 {
+      font-size: var(--fs-xl);
+      line-height: 1.08;
+    }
+
+    h2 {
+      font-size: var(--fs-lg);
+      line-height: 1.18;
+    }
+
+    h3 {
+      font-size: var(--fs-md);
+      line-height: 1.3;
+    }
+
+    p {
+      margin: 0;
+      max-inline-size: 64ch;
+    }
+
+    /* Hero */
+    .hero {
+      padding-block: var(--space-12) var(--space-16);
+      border-block-end: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+      align-items: center;
+    }
+
+    .hero-lead {
+      margin-block-start: var(--space-6);
+      color: var(--ink-muted);
+      font-size: var(--fs-md);
+      line-height: 1.5;
+      max-inline-size: 46ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      margin-block-start: var(--space-8);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-6);
+      margin-block-start: var(--space-8);
+      padding-block-start: var(--space-6);
+      border-block-start: 1px solid var(--border);
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+    }
+
+    .hero-meta strong {
+      display: block;
+      color: var(--ink);
+      font-size: var(--fs-base);
+      font-weight: 600;
+    }
+
+    .hero-figure {
+      margin: 0;
+      position: relative;
+    }
+
+    .hero-frame {
+      overflow: clip;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background-color: var(--surface-alt);
+      aspect-ratio: 4 / 3;
+    }
+
+    .hero-frame img {
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+      object-position: left center;
+    }
+
+    .hero-caption {
+      margin-block-start: var(--space-3);
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: var(--space-4);
+    }
+
+    @media (min-width: 900px) {
+      .hero {
+        padding-block: var(--space-16) var(--space-24);
+      }
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.1fr);
+        gap: var(--space-12);
+      }
+      .hero-frame {
+        aspect-ratio: 5 / 4;
+      }
+    }
+
+    /* Fact Ribbon */
+    .facts-band {
+      background-color: var(--surface-alt);
+      border-block-end: 1px solid var(--border);
+      padding-block: var(--space-8);
+    }
+
+    .facts-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+    }
+
+    .fact-item {
+      padding-inline-start: var(--space-4);
+      border-inline-start: 2px solid var(--accent);
+    }
+
+    .fact-value {
+      font-family: var(--font-display);
+      font-size: var(--fs-md);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .fact-label {
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+      margin-block-start: var(--space-1);
+    }
+
+    @media (min-width: 720px) {
+      .facts-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-8);
+      }
+    }
+
+    /* Sections */
+    .section {
+      padding-block: var(--space-16);
+    }
+
+    .section-alt {
+      background-color: var(--surface-alt);
+      border-block: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-4);
+      margin-block-end: var(--space-12);
+      align-items: end;
+    }
+
+    .section-desc {
+      color: var(--ink-muted);
+    }
+
+    @media (min-width: 820px) {
+      .section {
+        padding-block: var(--space-24);
+      }
+      .section-head {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+        gap: var(--space-12);
+      }
+    }
+
+    /* Craft Pillars */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+    }
+
+    .pillar-card {
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: grid;
+      grid-template-rows: auto auto 1fr;
+      gap: var(--space-3);
+    }
+
+    .pillar-num {
+      font-family: var(--font-display);
+      font-size: var(--fs-sm);
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+    }
+
+    .pillar-card p {
+      color: var(--ink-muted);
+    }
+
+    @media (min-width: 760px) {
+      .pillars-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-6);
+      }
+      .pillar-card {
+        padding: var(--space-8);
+      }
+    }
+
+    /* Editorial Gallery */
+    .gallery-feature {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+    }
+
+    .shot {
+      margin: 0;
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: clip;
+      display: grid;
+      grid-template-rows: auto 1fr;
+    }
+
+    .shot-media {
+      overflow: clip;
+      background-color: var(--surface-alt);
+      aspect-ratio: 3 / 2;
+    }
+
+    .shot-media img {
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .shot:hover .shot-media img {
+      transform: scale(1.025);
+    }
+
+    .shot figcaption {
+      padding: var(--space-4);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-3);
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+      border-block-start: 1px solid var(--border);
+    }
+
+    .shot figcaption strong {
+      color: var(--ink);
+      font-size: var(--fs-base);
+      font-weight: 600;
+    }
+
+    .gallery-secondary {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      margin-block-start: var(--space-6);
+    }
+
+    .gallery-secondary .shot figcaption {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--space-1);
+    }
+
+    @media (min-width: 820px) {
+      .gallery-feature {
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      }
+      .gallery-feature .shot-tall .shot-media {
+        aspect-ratio: auto;
+        block-size: 100%;
+        min-block-size: 360px;
+      }
+      .gallery-secondary {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    /* Atelier Process Split */
+    .process-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+      align-items: center;
+    }
+
+    .process-media {
+      overflow: clip;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      aspect-ratio: 3 / 2;
+    }
+
+    .process-media img {
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+    }
+
+    .steps-list {
+      margin: var(--space-6) 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: var(--space-4);
+    }
+
+    .step-row {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: var(--space-4);
+      padding-block-end: var(--space-4);
+      border-block-end: 1px solid var(--border);
+      align-items: start;
+    }
+
+    .step-row:last-child {
+      border-block-end: 0;
+      padding-block-end: 0;
+    }
+
+    .step-idx {
+      display: grid;
+      place-items: center;
+      inline-size: 32px;
+      block-size: 32px;
+      border: 1px solid var(--accent);
+      border-radius: var(--radius);
+      font-size: var(--fs-sm);
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .step-row p {
+      color: var(--ink-muted);
+      margin-block-start: var(--space-1);
+    }
+
+    @media (min-width: 860px) {
+      .process-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+        gap: var(--space-12);
+      }
+    }
+
+    /* Dark Contact Band */
+    .contact-section {
+      background-color: var(--surface-dark);
+      color: var(--ink-on-dark);
+      padding-block: var(--space-16);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-12);
+    }
+
+    .contact-intro p {
+      color: var(--ink-on-dark-muted);
+      margin-block-start: var(--space-4);
+    }
+
+    .contact-card {
+      background-color: #2B221B;
+      border: 1px solid #4A3B2F;
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: grid;
+      gap: var(--space-6);
+    }
+
+    .contact-row {
+      display: grid;
+      gap: var(--space-1);
+      padding-block-end: var(--space-4);
+      border-block-end: 1px solid #43352A;
+    }
+
+    .contact-row:last-child {
+      border-block-end: 0;
+      padding-block-end: 0;
+    }
+
+    .contact-label {
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #E7BE8A;
+    }
+
+    .contact-value {
+      color: var(--ink-on-dark);
+      font-size: var(--fs-md);
+      font-weight: 500;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      overflow-wrap: anywhere;
+    }
+
+    a.contact-value:hover {
+      color: #E7BE8A;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    @media (min-width: 860px) {
+      .contact-section {
+        padding-block: var(--space-24);
+      }
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: start;
+      }
+      .contact-card {
+        padding: var(--space-8);
+      }
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: #17120E;
+      color: var(--ink-on-dark-muted);
+      border-block-start: 1px solid #332920;
+      padding-block: var(--space-8);
+      font-size: var(--fs-sm);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      justify-content: space-between;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      min-block-size: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .footer-links a:hover {
+      color: var(--ink-on-dark);
+      text-decoration: underline;
+    }
+
+    @media (min-width: 720px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="Charly Mabillard SA — Retour en haut">
+        <span class="brand-logo-wrap">
+          <img
+            src="https://le-de.cdn-website.com/bcc67f9b12eb47dab0d979f0c25c7d55/dms3rep/multi/opt/Logo-Charly-Mabillard+%281%29+%281%29-1920w.jpg"
+            alt="Logo Charly Mabillard SA"
+            width="400"
+            height="126">
+        </span>
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <button class="menu-toggle" type="button" popovertarget="nav-menu" popovertargetaction="toggle" aria-controls="nav-menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="nav-menu" class="nav-list" popover="auto">
+          <li><a class="nav-link" href="#savoir-faire">Savoir-faire</a></li>
+          <li><a class="nav-link" href="#realisations">Réalisations</a></li>
+          <li><a class="nav-link" href="#demarche">Atelier</a></li>
+          <li><a class="btn btn-header" href="#contact">Demander un devis</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Menuiserie sur mesure · Lens, Valais</p>
+          <h1>Charly Mabillard SA</h1>
+          <p class="hero-lead">
+            Conception, fabrication et rénovation de menuiseries haut de gamme pour particuliers et professionnels, façonnées avec précision dans le respect du bois.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+41792785256">Appeler le +41 79 278 52 56</a>
+            <a class="btn btn-secondary" href="#realisations">Voir les réalisations</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <strong>Route de Sergnou 26</strong>
+              1978 Lens, Valais
+            </div>
+            <div>
+              <strong>Atelier &amp; chantier</strong>
+              +41 27 483 18 24
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <div class="hero-frame">
+            <img
+              src="https://le-de.cdn-website.com/bcc67f9b12eb47dab0d979f0c25c7d55/dms3rep/multi/opt/AdobeStock_103101401-1920w.jpg"
+              alt="Menuisier à l'établi contrôlant la préparation de pièces de bois massif"
+              width="1920"
+              height="1215"
+              fetchpriority="high">
+          </div>
+          <figcaption class="hero-caption">
+            <span>Travail d'atelier et sélection du bois</span>
+            <span>Particuliers &amp; professionnels</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="facts-band" aria-label="Repères de l'entreprise">
+      <div class="container facts-grid">
+        <div class="fact-item">
+          <p class="fact-value">Plus de 30 ans d'expérience</p>
+          <p class="fact-label">Savoir-faire artisanal éprouvé en menuiserie sur mesure.</p>
+        </div>
+        <div class="fact-item">
+          <p class="fact-value">Conception, fabrication &amp; pose</p>
+          <p class="fact-label">Accompagnement complet du plan aux finitions sur site.</p>
+        </div>
+        <div class="fact-item">
+          <p class="fact-value">Devis gratuit et sans engagement</p>
+          <p class="fact-label">Étude adaptée aux besoins des particuliers et des professionnels.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="savoir-faire" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Professionnels du bois</p>
+            <h2>Des réalisations adaptées à vos espaces et à vos envies</h2>
+          </div>
+          <p class="section-desc">
+            Notre équipe d'artisans qualifiés conçoit des menuiseries durables où se conjuguent précision d'assemblage, matériaux sélectionnés et finitions soignées.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-num">01</span>
+            <h3>Aménagement intérieur unique</h3>
+            <p>
+              Étude et agencement d'espaces intérieurs pensés au millimètre pour valoriser la lumière, les volumes et la fonctionnalité de votre habitat ou de vos locaux.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">02</span>
+            <h3>Meubles sur mesure</h3>
+            <p>
+              Fabrication en atelier de mobilier personnalisé répondant précisément à vos dimensions, aux essences recherchées et à votre usage quotidien.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">03</span>
+            <h3>Rénovation portes &amp; fenêtres</h3>
+            <p>
+              Remise en état et remplacement soigné de menuiseries extérieures et intérieures, afin de préserver le caractère du bâtiment et le confort de vos pièces.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="realisations" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Nos projets en images</p>
+            <h2>Menuiserie intérieure, rénovation et finitions d'atelier</h2>
+          </div>
+          <p class="section-desc">
+            Chaque chantier témoigne d'une exigence constante : justesse des coupes, qualité des surfaces et harmonie durable avec l'architecture existante.
+          </p>
+        </div>
+
+        <div class="gallery-feature">
+          <figure class="shot shot-tall">
+            <div class="shot-media">
+              <img
+                src="https://le-de.cdn-website.com/bcc67f9b12eb47dab0d979f0c25c7d55/dms3rep/multi/opt/AdobeStock_331213478-2880w.jpg"
+                alt="Intérieur contemporain avec escalier et agencements bois"
+                width="1920"
+                height="1280"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Agencement intérieur &amp; escaliers</strong>
+              <span>Conception sur mesure</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot shot-tall">
+            <div class="shot-media">
+              <img
+                src="https://le-de.cdn-website.com/bcc67f9b12eb47dab0d979f0c25c7d55/dms3rep/multi/opt/AdobeStock_361256864+%281%29-1920w.jpg"
+                alt="Rabotage artisanal du bois à l'établi"
+                width="1920"
+                height="1280"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Façonnage en atelier</strong>
+              <span>Gestes traditionnels</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="gallery-secondary">
+          <figure class="shot">
+            <div class="shot-media">
+              <img
+                src="https://le-de.cdn-website.com/bcc67f9b12eb47dab0d979f0c25c7d55/dms3rep/multi/opt/AdobeStock_199927447+%281%29-2880w.jpg"
+                alt="Ponçage manuel d'un cadre en bois"
+                width="1920"
+                height="1281"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Assemblage &amp; ponçage</strong>
+              <span>Préparation fine</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot">
+            <div class="shot-media">
+              <img
+                src="https://le-de.cdn-website.com/bcc67f9b12eb47dab0d979f0c25c7d55/dms3rep/multi/opt/AdobeStock_329585414-1920w.jpg"
+                alt="Application d'une finition protectrice au pinceau sur du bois"
+                width="950"
+                height="633"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Finitions &amp; teintes</strong>
+              <span>Protection durable</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot">
+            <div class="shot-media">
+              <img
+                src="https://le-de.cdn-website.com/bcc67f9b12eb47dab0d979f0c25c7d55/dms3rep/multi/opt/AdobeStock_423597645-1920w.jpg"
+                alt="Terrasse en lames de bois posées avec soin"
+                width="950"
+                height="633"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Menuiserie extérieure</strong>
+              <span>Lignes épurées</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="demarche" class="section">
+      <div class="container process-grid">
+        <div class="process-media">
+          <img
+            src="https://le-de.cdn-website.com/bcc67f9b12eb47dab0d979f0c25c7d55/dms3rep/multi/opt/AdobeStock_560816077-c8304917-1920w.jpg"
+            alt="Étude conjointe de plans de menuiserie à l'atelier"
+            width="1920"
+            height="1282"
+            loading="lazy">
+        </div>
+
+        <div>
+          <p class="eyebrow">Notre démarche</p>
+          <h2>De l'idée initiale à la pose dans votre espace</h2>
+          <ol class="steps-list">
+            <li class="step-row">
+              <span class="step-idx" aria-hidden="true">1</span>
+              <div>
+                <h3>Écoute &amp; prise de mesures</h3>
+                <p>Échange direct sur vos besoins, contraintes techniques et choix de matériaux afin d'établir un devis clair.</p>
+              </div>
+            </li>
+            <li class="step-row">
+              <span class="step-idx" aria-hidden="true">2</span>
+              <div>
+                <h3>Conception &amp; fabrication</h3>
+                <p>Préparation précise des éléments sur mesure à l'atelier avec un soin constant porté aux assemblages.</p>
+              </div>
+            </li>
+            <li class="step-row">
+              <span class="step-idx" aria-hidden="true">3</span>
+              <div>
+                <h3>Rénovation &amp; finitions</h3>
+                <p>Pose soignée sur chantier et contrôle final des ajustements pour un résultat pérenne.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section on-dark">
+      <div class="container contact-grid">
+        <div class="contact-intro">
+          <p class="eyebrow">Contact &amp; Devis</p>
+          <h2>Discutons de votre projet de menuiserie</h2>
+          <p>
+            Que vous envisagiez un aménagement intérieur sur mesure, un meuble unique ou la rénovation de vos portes et fenêtres à Lens et environs, contactez directement notre atelier par téléphone ou par e-mail pour un devis gratuit et sans engagement.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:charlymabillardsa@gmail.com">Envoyer un e-mail</a>
+            <a class="btn btn-secondary" href="tel:+41274831824">Appeler l'atelier</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-row">
+            <span class="contact-label">Adresse</span>
+            <span class="contact-value">Route de Sergnou 26, 1978 Lens</span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">Téléphone fixe</span>
+            <a class="contact-value" href="tel:+41274831824">+41 27 483 18 24</a>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">Téléphone direct</span>
+            <a class="contact-value" href="tel:+41792785256">+41 79 278 52 56</a>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">E-mail</span>
+            <a class="contact-value" style="font-size: var(--fs-base);" href="mailto:charlymabillardsa@gmail.com">charlymabillardsa@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="container footer-inner">
+      <p>© Charly Mabillard SA — Route de Sergnou 26, 1978 Lens</p>
+      <div class="footer-links">
+        <a href="#savoir-faire">Savoir-faire</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="tel:+41274831824">+41 27 483 18 24</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navMenu = document.getElementById("nav-menu");
+    const mqDesktop = window.matchMedia("(min-width: 900px)");
+    function syncNavPopover() {
+      if (mqDesktop.matches) {
+        navMenu.removeAttribute("popover");
+      } else {
+        navMenu.setAttribute("popover", "auto");
+      }
+    }
+    syncNavPopover();
+    mqDesktop.addEventListener("change", syncNavPopover);
+    navMenu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        if (!mqDesktop.matches && navMenu.matches(":popover-open")) {
+          navMenu.hidePopover();
+        }
+      });
+    });
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="charly-mabillard-sa-lens" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=charly-mabillard-sa-lens" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Charly Mabillard SA", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=charly-mabillard-sa-lens", "slug": "charly-mabillard-sa-lens"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

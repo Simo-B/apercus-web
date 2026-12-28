@@ -1,0 +1,14 @@
+# Betica SA
+
+> Pour la planification d'installations sanitaires, chauffage, d'électricité …, nous travaillons en étroite collaboration avec l’architecte et les installateurs
+
+## Informations principales
+- Activité : bureau technique
+- Type Schema.org : LocalBusiness
+- Ville : Sion
+- Site officiel : https://www.betica.ch/
+
+## Contact
+- Adresse : Route des Iles 22, 1950 Sion
+- Téléphone : 027 327 22 00
+- Email : info@bet-solutions.ch

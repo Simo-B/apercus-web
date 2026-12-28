@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BF Fiduciaire SA — Fiscalité, comptabilité &amp; révision à Genève</title>
+  <meta name="description" content="BF Fiduciaire SA à Genève (Rue du Mont-Blanc 21) accompagne PME et particuliers en comptabilité, fiscalité suisse, TVA, RH et contrôle restreint. Membre de FIDUCIAIRE|SUISSE.">
+  <meta property="og:title" content="BF Fiduciaire SA — Fiscalité &amp; comptabilité à Genève">
+  <meta property="og:description" content="Des experts de la fiscalité et de la comptabilité à votre écoute à Genève, en français, allemand et anglais, depuis 2009.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CH">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500%3B600%3B700&family=Source+Sans+3:wght@400%3B600%3B700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "BF Fiduciaire SA",
+    "description": "Des experts de la fiscalité et de la comptabilité, à votre écoute à Genève, pour clients privés et sociétés.",
+    "url": "https://www.bffiduciaire.ch/",
+    "telephone": "+41 22 552 22 69",
+    "email": "info@bffiduciaire.ch",
+    "foundingDate": "2009",
+    "logo": "https://le-de.cdn-website.com/8b1ac25cae14403a9611b9468a36a3f2/dms3rep/multi/opt/LogoBFFiduciaireSA-1920w.jpeg",
+    "image": "https://le-de.cdn-website.com/8b1ac25cae14403a9611b9468a36a3f2/dms3rep/multi/opt/BFFiduciaireSA-Genve1-1920w.jpeg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rue du Mont-Blanc 21",
+      "postalCode": "1201",
+      "addressLocality": "Genève",
+      "addressCountry": "CH"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "12:15"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "13:00",
+        "closes": "17:00"
+      }
+    ],
+    "knowsLanguage": ["fr", "de", "en"],
+    "memberOf": {
+      "@type": "Organization",
+      "name": "FIDUCIAIRE|SUISSE"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-5: 24px;
+      --space-6: 32px;
+      --space-7: 48px;
+      --space-8: 64px;
+      --space-9: 96px;
+
+      --surface: #F7F9F8;
+      --surface-alt: #FFFFFF;
+      --surface-deep: #103A49;
+      --surface-deep-soft: #164B5D;
+      --ink: #13232A;
+      --ink-muted: #425861;
+      --ink-inverse: #F4F8F9;
+      --ink-inverse-muted: #C7DCE3;
+      --border: #D3DDDC;
+      --accent: #1B5E73;
+      --accent-hover: #134454;
+
+      --radius: 4px;
+      --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --font-body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+      --fs-sm: 0.875rem;
+      --fs-base: 1rem;
+      --fs-lg: 1.25rem;
+      --fs-xl: clamp(1.75rem, 1.35rem + 1.5vw, 2.375rem);
+      --fs-2xl: clamp(2.25rem, 1.55rem + 2.6vw, 3.5rem);
+
+      --container: 1180px;
+      --header-h: 80px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; color-scheme: light; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: var(--fs-base);
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--surface);
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    h1, h2, h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+      text-wrap: balance;
+    }
+    p { margin: 0; max-width: 65ch; text-wrap: pretty; }
+    ul { margin: 0; padding: 0; list-style: none; }
+
+    :where(a, button):focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+    .surface-deep :where(a, button):focus-visible {
+      outline-color: #FFFFFF;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 200;
+      background: var(--surface-deep);
+      color: #FFFFFF;
+      padding: var(--space-3) var(--space-5);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .skip-link:focus {
+      left: var(--space-4);
+      top: var(--space-4);
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: var(--space-5);
+    }
+
+    /* Header — pure white to integrate BF Fiduciaire SA JPEG logo seamlessly */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-5);
+      min-height: var(--header-h);
+      padding-block: var(--space-2);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-3);
+      text-decoration: none;
+      color: var(--ink);
+      flex-shrink: 0;
+      min-height: 44px;
+    }
+    .brand img {
+      height: 58px;
+      width: auto;
+      object-fit: contain;
+    }
+    .brand-meta {
+      display: none;
+      border-left: 1px solid var(--border);
+      padding-left: var(--space-3);
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    @media (min-width: 1024px) {
+      .brand-meta { display: inline-block; }
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+    }
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      min-height: 44px;
+      min-width: 44px;
+      padding: var(--space-2) var(--space-4);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface-alt);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      padding: var(--space-5);
+      margin: 0;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface-alt);
+      box-shadow: 0 16px 40px rgba(16, 58, 73, 0.14);
+      position: fixed;
+      inset: auto;
+      top: calc(var(--header-h) + var(--space-2));
+      right: var(--space-4);
+      width: min(86vw, 320px);
+    }
+    .nav-list:not(:is(:popover-open, .\:popover-open)) {
+      display: none;
+    }
+    .nav-list a.nav-link {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      padding: var(--space-2) var(--space-3);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      border-radius: var(--radius);
+    }
+    .nav-list a.nav-link:hover {
+      background: var(--surface);
+      color: var(--accent);
+    }
+
+    @media (min-width: 900px) {
+      .menu-toggle { display: none; }
+      .nav-list,
+      .nav-list:not(:is(:popover-open, .\:popover-open)) {
+        position: static;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: var(--space-4);
+        width: auto;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        box-shadow: none;
+      }
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-height: 48px;
+      padding: var(--space-3) var(--space-5);
+      border-radius: var(--radius);
+      font-family: var(--font-body);
+      font-size: var(--fs-base);
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      border: 1px solid var(--accent);
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--ink);
+    }
+    .btn-outline:hover {
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+    .btn-light {
+      background: #FFFFFF;
+      color: var(--surface-deep);
+      border: 1px solid #FFFFFF;
+    }
+    .btn-light:hover {
+      background: #E5EEF0;
+      border-color: #E5EEF0;
+    }
+    .btn-header {
+      background: var(--surface-deep);
+      color: #FFFFFF;
+      border: 1px solid var(--surface-deep);
+      font-size: var(--fs-sm);
+      min-height: 44px;
+      padding: var(--space-2) var(--space-4);
+      white-space: nowrap;
+    }
+    .btn-header:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Hero — asymmetric editorial split */
+    .hero {
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        min-height: 540px;
+      }
+    }
+    .hero-copy {
+      padding: var(--space-7) var(--space-5);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: var(--space-5);
+      background: var(--surface-alt);
+    }
+    @media (min-width: 960px) {
+      .hero-copy {
+        padding: var(--space-8) var(--space-7) var(--space-8) max(var(--space-5), calc((100vw - var(--container)) / 2 + var(--space-5)));
+      }
+    }
+    .eyebrow {
+      font-family: var(--font-body);
+      font-size: var(--fs-sm);
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .hero-copy h1 {
+      font-size: var(--fs-2xl);
+      color: var(--ink);
+    }
+    .hero-lead {
+      font-size: var(--fs-lg);
+      line-height: 1.5;
+      color: var(--ink-muted);
+      max-width: 44ch;
+    }
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2) var(--space-5);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      color: var(--ink);
+      padding-top: var(--space-2);
+      border-top: 1px solid var(--border);
+    }
+    .hero-tags span::before {
+      content: "→ ";
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      padding-top: var(--space-2);
+    }
+    .hero-media {
+      position: relative;
+      min-height: 280px;
+      background: var(--surface-deep);
+      overflow: hidden;
+    }
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 38%;
+      aspect-ratio: 3 / 2;
+    }
+    @media (min-width: 960px) {
+      .hero-media img {
+        position: absolute;
+        inset: 0;
+        aspect-ratio: auto;
+      }
+    }
+    .hero-caption {
+      position: absolute;
+      left: var(--space-4);
+      bottom: var(--space-4);
+      background: rgba(16, 58, 73, 0.9);
+      color: #FFFFFF;
+      padding: var(--space-2) var(--space-3);
+      font-size: var(--fs-sm);
+      border-radius: var(--radius);
+    }
+
+    /* Credentials Strip */
+    .trust-strip {
+      background: var(--surface-deep);
+      color: var(--ink-inverse);
+      padding-block: var(--space-5);
+    }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-5);
+    }
+    @media (min-width: 520px) {
+      .trust-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (min-width: 900px) {
+      .trust-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+    .trust-item {
+      border-left: 2px solid #76AFC0;
+      padding-left: var(--space-4);
+      min-width: 0;
+      overflow-wrap: break-word;
+    }
+    .trust-item strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: var(--fs-lg);
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+    .trust-item span {
+      display: block;
+      font-size: var(--fs-sm);
+      color: var(--ink-inverse-muted);
+      margin-top: var(--space-1);
+    }
+
+    /* Sections */
+    .section {
+      padding-block: var(--space-8);
+    }
+    @media (min-width: 960px) {
+      .section { padding-block: var(--space-9); }
+    }
+    .section-alt {
+      background: var(--surface-alt);
+      border-block: 1px solid var(--border);
+    }
+    .section-deep {
+      background: var(--surface-deep);
+      color: var(--ink-inverse);
+    }
+    .section-deep .eyebrow { color: #9AD0DF; }
+    .section-deep h2 { color: #FFFFFF; }
+    .section-deep p,
+    .section-deep .section-head p { color: var(--ink-inverse-muted); }
+
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      margin-bottom: var(--space-7);
+      max-width: 64ch;
+    }
+    .section-head h2 {
+      font-size: var(--fs-xl);
+    }
+    .section-head p {
+      color: var(--ink-muted);
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-7);
+      align-items: center;
+    }
+    @media (min-width: 900px) {
+      .about-grid {
+        grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      }
+    }
+    .about-body {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+    .about-body h2 { font-size: var(--fs-xl); }
+    .about-note {
+      padding: var(--space-5);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius);
+      margin-top: var(--space-2);
+    }
+    .about-note p { color: var(--ink); font-weight: 600; }
+    .about-figure {
+      margin: 0;
+      max-width: 555px;
+      justify-self: center;
+    }
+    .about-figure img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .about-figure figcaption {
+      margin-top: var(--space-2);
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+    }
+
+    /* Services — Hairline Ledger */
+    .ledger {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid var(--ink);
+    }
+    @media (min-width: 820px) {
+      .ledger {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: var(--space-7);
+      }
+      .ledger-item:last-child {
+        grid-column: 1 / -1;
+        padding: var(--space-5);
+        margin-top: var(--space-3);
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-left: 3px solid var(--accent);
+        border-radius: var(--radius);
+      }
+    }
+    .ledger-item {
+      display: grid;
+      grid-template-columns: 48px minmax(0, 1fr);
+      gap: var(--space-4);
+      padding-block: var(--space-5);
+      border-bottom: 1px solid var(--border);
+      align-items: start;
+    }
+    .ledger-num {
+      font-family: var(--font-display);
+      font-size: var(--fs-lg);
+      font-weight: 600;
+      color: var(--accent);
+      line-height: 1.2;
+      padding-top: var(--space-1);
+    }
+    .ledger-item h3 {
+      font-size: var(--fs-lg);
+      color: var(--ink);
+      margin-bottom: var(--space-2);
+    }
+    .ledger-item p {
+      color: var(--ink-muted);
+      font-size: var(--fs-base);
+    }
+    .ledger-ref {
+      display: inline-block;
+      margin-top: var(--space-2);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    /* Commitments */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      align-items: start;
+    }
+    @media (min-width: 900px) {
+      .pillars-grid {
+        grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+        gap: var(--space-7);
+      }
+    }
+    .commitments-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-5);
+    }
+    @media (min-width: 640px) {
+      .commitments-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    .commitment-card {
+      padding: var(--space-5);
+      background: var(--surface-deep-soft);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius);
+    }
+    .commitment-card h3 {
+      color: #FFFFFF;
+      font-size: var(--fs-lg);
+      margin-bottom: var(--space-2);
+    }
+    .commitment-card p {
+      font-size: var(--fs-base);
+      color: var(--ink-inverse-muted);
+    }
+    .pillars-photo {
+      margin: 0;
+      max-width: 480px;
+      justify-self: center;
+    }
+    .pillars-photo img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: var(--radius);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .pillars-photo figcaption {
+      margin-top: var(--space-2);
+      font-size: var(--fs-sm);
+      color: var(--ink-inverse-muted);
+    }
+
+    /* Languages */
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      margin-top: var(--space-4);
+    }
+    .lang-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: var(--space-1) var(--space-3);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: var(--radius);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+    }
+    @media (min-width: 860px) {
+      .contact-grid {
+        grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+        gap: var(--space-7);
+      }
+    }
+    .contact-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-5);
+    }
+    .contact-details {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-5);
+    }
+    @media (min-width: 600px) {
+      .contact-details {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    .detail-label {
+      display: block;
+      font-size: var(--fs-sm);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin-bottom: var(--space-1);
+    }
+    .detail-value {
+      font-size: var(--fs-base);
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    a.detail-value:hover { color: var(--accent); text-decoration: underline; }
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .hours-table th,
+    .hours-table td {
+      padding-block: var(--space-3);
+      border-bottom: 1px solid var(--border);
+      font-size: var(--fs-base);
+      text-align: left;
+      vertical-align: top;
+    }
+    .hours-table th {
+      font-weight: 600;
+      color: var(--ink);
+      padding-right: var(--space-4);
+    }
+    .hours-table td {
+      color: var(--ink-muted);
+      text-align: right;
+    }
+    .hours-table tr:last-child th,
+    .hours-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--surface-alt);
+      border-top: 1px solid var(--border);
+      padding-block: var(--space-6);
+    }
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+    @media (min-width: 768px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: var(--space-4);
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+    }
+    .footer-brand img {
+      height: 40px;
+      width: auto;
+      object-fit: contain;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+      font-size: var(--fs-sm);
+    }
+    .footer-links a {
+      color: var(--ink-muted);
+      text-decoration: none;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+    .footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+    @media (forced-colors: active) {
+      .btn, .commitment-card, .contact-card, .trust-item {
+        border: 1px solid CanvasText;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="BF Fiduciaire SA — Accueil">
+        <img src="https://le-de.cdn-website.com/8b1ac25cae14403a9611b9468a36a3f2/dms3rep/multi/opt/LogoBFFiduciaireSA-1920w.jpeg"
+             alt="Logo BF Fiduciaire SA" width="270" height="169">
+        <span class="brand-meta">Conseils fiscaux &amp; comptables</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <button class="menu-toggle" type="button" popovertarget="bf-menu" aria-controls="bf-menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="bf-menu" class="nav-list" popover="auto">
+          <li><a class="nav-link" href="#a-propos">À propos</a></li>
+          <li><a class="nav-link" href="#services">Activités</a></li>
+          <li><a class="nav-link" href="#engagements">Engagements</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+          <li><a class="btn btn-header" href="tel:+41225522269">+41 22 552 22 69</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="accueil" class="hero" aria-label="Présentation">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Genève · Rue du Mont-Blanc 21</p>
+          <h1>BF Fiduciaire SA</h1>
+          <p class="hero-lead">Des experts de la fiscalité et de la comptabilité, à votre écoute à Genève, pour clients privés et sociétés.</p>
+          <div class="hero-tags" aria-label="Publics accompagnés">
+            <span>PME &amp; particuliers</span>
+            <span>Tous secteurs</span>
+            <span>Spécialiste &amp; généraliste</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Prendre rendez-vous</a>
+            <a class="btn btn-outline" href="mailto:info@bffiduciaire.ch">info@bffiduciaire.ch</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://le-de.cdn-website.com/8b1ac25cae14403a9611b9468a36a3f2/dms3rep/multi/opt/BFFiduciaireSA-Genve1-1920w.jpeg"
+               alt="Vue aérienne de la rade de Genève et du Jet d'Eau"
+               width="1920" height="1280" fetchpriority="high">
+          <span class="hero-caption">Français · Deutsch · English</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip surface-deep" aria-label="Repères clés">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <strong>Fondée en 2009</strong>
+          <span>Par Bruno Faessler, agent fiduciaire avec brevet fédéral</span>
+        </div>
+        <div class="trust-item">
+          <strong>FIDUCIAIRE|SUISSE</strong>
+          <span>Membre d'un label de compétence, qualité et fiabilité</span>
+        </div>
+        <div class="trust-item">
+          <strong>Registre n° 504087</strong>
+          <span>Agrément réviseur pour le contrôle restreint des sociétés</span>
+        </div>
+        <div class="trust-item">
+          <strong>4 jours / an minimum</strong>
+          <span>Formation continue annuelle pour chaque collaborateur</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="a-propos" class="section">
+      <div class="container about-grid">
+        <div class="about-body">
+          <p class="eyebrow">À propos de la fiduciaire</p>
+          <h2>Un partenaire de confiance à deux pas de la gare Cornavin</h2>
+          <p>BF Fiduciaire SA a été créée en 2009 par Bruno Faessler, agent fiduciaire avec brevet fédéral. Avec son équipe, ils se sont spécialisés au fil du temps dans la comptabilité et la fiscalité des sociétés, ainsi que dans les déclarations d’impôts des personnes physiques.</p>
+          <p>Ensemble, ils assurent un service complet et de grande qualité dans les domaines économiques, comptables, fiscaux et de gestion d’entreprise, avec intégrité professionnelle.</p>
+          <div class="about-note">
+            <p>En plus de leurs diplômes et de leur expérience, les collaborateurs bénéficient au minimum de 4 jours par an de formations continues afin d’actualiser leurs connaissances professionnelles.</p>
+          </div>
+        </div>
+        <figure class="about-figure">
+          <img src="https://le-de.cdn-website.com/8b1ac25cae14403a9611b9468a36a3f2/dms3rep/multi/opt/BFFiduciaireSA-Genve3_292-1920w.jpeg"
+               alt="Analyse comptable et financière autour d'états financiers"
+               width="555" height="417" loading="lazy">
+          <figcaption>Accompagnement structuré des PME et des particuliers, du lundi au vendredi.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Activités de BF Fiduciaire SA</p>
+          <h2>Des prestations complètes pour piloter vos obligations en Suisse</h2>
+          <p>Du lancement de votre société à la clôture annuelle des comptes, nous intervenons sur mesure pour les personnes morales et physiques.</p>
+        </div>
+
+        <ol class="ledger">
+          <li class="ledger-item">
+            <span class="ledger-num" aria-hidden="true">01</span>
+            <div>
+              <h3>Constitution &amp; gestion de sociétés suisses</h3>
+              <p>Ouverture de nouvelles sociétés, aspects administratifs, mise en relation avec le notaire pour inscription au registre du commerce, ainsi que toutes démarches auprès des administrations fiscales et des assurances.</p>
+            </div>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-num" aria-hidden="true">02</span>
+            <div>
+              <h3>Domiciliation &amp; family office</h3>
+              <p>Domiciliation de sociétés suisses avec mise à disposition d’une adresse à Genève et accompagnement de type family office.</p>
+            </div>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-num" aria-hidden="true">03</span>
+            <div>
+              <h3>Comptabilité générale</h3>
+              <p>Tenue de la comptabilité générale, établissement des états financiers, élaboration des budgets et clôture des comptes annuels.</p>
+            </div>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-num" aria-hidden="true">04</span>
+            <div>
+              <h3>Gestion RH et salaires</h3>
+              <p>Établissement des fiches de salaires et organisation des assurances sociales liées à votre personnel.</p>
+            </div>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-num" aria-hidden="true">05</span>
+            <div>
+              <h3>Fiscalité suisse</h3>
+              <p>Personnes morales et personnes physiques : préparation des déclarations d’impôts pour tous les cantons suisses et suivi attentif des taxations.</p>
+            </div>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-num" aria-hidden="true">06</span>
+            <div>
+              <h3>TVA CH</h3>
+              <p>Préparation des comptes périodiques, inscription au registre TVA et représentation fiscale pour les sociétés étrangères.</p>
+            </div>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-num" aria-hidden="true">07</span>
+            <div>
+              <h3>Contrôle restreint &amp; révision</h3>
+              <p>Révision des comptes et contrôle restreint pour les sociétés selon le cadre légal suisse.</p>
+              <span class="ledger-ref">Agrément réviseur · n° registre : 504087</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="engagements" class="section section-deep surface-deep">
+      <div class="container pillars-grid">
+        <div>
+          <div class="section-head">
+            <p class="eyebrow">Les engagements de BF Fiduciaire SA</p>
+            <h2>Sérieux &amp; convivialité au service de vos décisions</h2>
+            <p>Une proximité directe avec votre dossier, dans la langue qui vous convient le mieux.</p>
+          </div>
+          <div class="commitments-list">
+            <div class="commitment-card">
+              <h3>Grandes connaissances métier</h3>
+              <p>Maîtrise approfondie des domaines économiques, comptables, fiscaux et de révision, actualisée chaque année par la formation continue.</p>
+            </div>
+            <div class="commitment-card">
+              <h3>Suivi minutieux</h3>
+              <p>Un suivi régulier adapté à votre rythme d’activité pour rester constamment à jour dans vos obligations légales et fiscales.</p>
+            </div>
+            <div class="commitment-card">
+              <h3>Services multilangues</h3>
+              <p>BF Fiduciaire SA vous accompagne avec la même exigence en français, en allemand et en anglais.</p>
+              <div class="lang-bar">
+                <span class="lang-pill" lang="fr">Français</span>
+                <span class="lang-pill" lang="de">Deutsch</span>
+                <span class="lang-pill" lang="en">English</span>
+              </div>
+            </div>
+            <div class="commitment-card">
+              <h3>Intégrité professionnelle</h3>
+              <p>Membre de FIDUCIAIRE|SUISSE, un label respecté synonyme de compétence professionnelle, de qualité et de fiabilité.</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="pillars-photo">
+          <img src="https://le-de.cdn-website.com/8b1ac25cae14403a9611b9468a36a3f2/dms3rep/multi/opt/BFFiduciaireSA-Genve4_266-1920w.jpeg"
+               alt="Échange entre conseiller fiduciaire et dirigeant autour d'un poste de travail"
+               width="555" height="555" loading="lazy">
+          <figcaption>Des conseils personnalisés pour PME, indépendants et particuliers.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Contact</p>
+          <h2>Contactez notre fiduciaire à Genève</h2>
+          <p>N’hésitez pas à nous appeler ou à nous écrire pour un premier échange confidentiel concernant votre situation privée ou professionnelle.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-details">
+              <div>
+                <span class="detail-label">Adresse</span>
+                <address style="font-style: normal;" class="detail-value">Rue du Mont-Blanc 21<br>1201 Genève</address>
+              </div>
+              <div>
+                <span class="detail-label">Téléphone</span>
+                <a class="detail-value" href="tel:+41225522269">+41 22 552 22 69</a>
+              </div>
+              <div>
+                <span class="detail-label">E-mail</span>
+                <a class="detail-value" href="mailto:info@bffiduciaire.ch">info@bffiduciaire.ch</a>
+              </div>
+              <div>
+                <span class="detail-label">Langues</span>
+                <span class="detail-value">Français, allemand, anglais</span>
+              </div>
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="tel:+41225522269">Appeler le cabinet</a>
+              <a class="btn btn-outline" href="mailto:info@bffiduciaire.ch?subject=Demande%20de%20rendez-vous%20%E2%80%94%20BF%20Fiduciaire%20SA">Envoyer un e-mail</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <h3 style="font-size: var(--fs-lg);">Horaires d’ouverture</h3>
+            <table class="hours-table">
+              <tbody>
+                <tr>
+                  <th scope="row">Lun – Ven</th>
+                  <td>08:00 – 12:15<br>13:00 – 17:00</td>
+                </tr>
+                <tr>
+                  <th scope="row">Sam – Dim</th>
+                  <td>Fermé</td>
+                </tr>
+              </tbody>
+            </table>
+            <p style="font-size: var(--fs-sm); color: var(--ink-muted);">Membre de FIDUCIAIRE|SUISSE · Agrément réviseur n° 504087.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="https://le-de.cdn-website.com/8b1ac25cae14403a9611b9468a36a3f2/dms3rep/multi/opt/LogoBFFiduciaireSA-1920w.jpeg"
+             alt="BF Fiduciaire SA" width="270" height="169" loading="lazy">
+        <span>BF Fiduciaire SA · Rue du Mont-Blanc 21, 1201 Genève</span>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Activités</a>
+        <a href="#engagements">Engagements</a>
+        <a href="mailto:info@bffiduciaire.ch">info@bffiduciaire.ch</a>
+        <a href="https://www.bffiduciaire.ch/" rel="noopener">bffiduciaire.ch</a>
+      </div>
+    </div>
+  </footer>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="bf-fiduciaire-sa-geneve" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=bf-fiduciaire-sa-geneve" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "BF Fiduciaire SA", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=bf-fiduciaire-sa-geneve", "slug": "bf-fiduciaire-sa-geneve"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

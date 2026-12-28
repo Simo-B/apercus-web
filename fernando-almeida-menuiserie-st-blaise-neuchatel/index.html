@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fernando Almeida Menuiserie — St-Blaise &amp; Hauterive (Neuchâtel)</title>
+  <meta name="description" content="Fernando Almeida Menuiserie à St-Blaise (Neuchâtel) : menuiserie intérieure et extérieure sur mesure, cuisines, armoires, placards, parquets et volets. Titulaire d'un CFC.">
+  <meta property="og:title" content="Fernando Almeida Menuiserie — St-Blaise (Neuchâtel)">
+  <meta property="og:description" content="Agencement, cuisines sur mesure, armoires, rangements et menuiserie extérieure dans tout le canton de Neuchâtel.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CH">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400%3B500%3B600&family=Playfair+Display:wght@500%3B700&display=swap">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Fernando Almeida Menuiserie",
+    "description": "Menuiserie, agencement et rénovation intérieure et extérieure sur mesure à St-Blaise et Hauterive dans tout le canton de Neuchâtel.",
+    "url": "https://www.almeida-menuiserie.ch/",
+    "telephone": "+41 79 696 14 74",
+    "faxNumber": "+41 32 753 31 49",
+    "email": "menuiserie.almeida@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Chemin des Perrières 26",
+      "postalCode": "2072",
+      "addressLocality": "St-Blaise",
+      "addressRegion": "NE",
+      "addressCountry": "CH"
+    },
+    "areaServed": "Canton de Neuchâtel, St-Blaise, Hauterive"
+  }
+  </script>
+  <style>
+    :root {
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-6: 24px;
+      --space-8: 32px;
+      --space-12: 48px;
+      --space-16: 64px;
+      --space-24: 96px;
+
+      --surface: #FBF9F6;
+      --surface-alt: #F1ECE4;
+      --surface-card: #FFFFFF;
+      --surface-dark: #1B282E;
+      --ink: #1B282E;
+      --ink-muted: #4A575E;
+      --ink-on-dark: #FBF9F6;
+      --ink-on-dark-muted: #C8D4DA;
+      --border: #DCD4C9;
+      --accent: #9C4221;
+      --accent-hover: #7D3318;
+      --accent-ink: #FFFFFF;
+      --radius: 12px;
+
+      --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+      --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+      --fs-sm: 0.875rem;
+      --fs-base: 1rem;
+      --fs-md: 1.25rem;
+      --fs-lg: clamp(1.5rem, 1.15rem + 1.4vw, 2.25rem);
+      --fs-xl: clamp(2rem, 1.35rem + 2.5vw, 3.375rem);
+
+      --container: 1160px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scrollbar-gutter: stable;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: var(--fs-base);
+      line-height: 1.62;
+      color: var(--ink);
+      background-color: var(--surface);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-inline-size: 100%;
+      block-size: auto;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .on-dark :focus-visible {
+      outline-color: #F0B69C;
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100px;
+      inset-inline-start: var(--space-4);
+      padding: var(--space-3) var(--space-4);
+      background: var(--surface-dark);
+      color: var(--ink-on-dark);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: var(--radius);
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      inset-block-start: var(--space-4);
+    }
+
+    .container {
+      width: 100%;
+      max-inline-size: var(--container);
+      margin-inline: auto;
+      padding-inline: var(--space-6);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 40;
+      background-color: var(--surface);
+      border-block-end: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-6);
+      min-block-size: 72px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-3);
+      text-decoration: none;
+      min-block-size: 44px;
+      flex-shrink: 0;
+    }
+
+    .brand-monogram {
+      display: grid;
+      place-items: center;
+      inline-size: 40px;
+      block-size: 40px;
+      border-radius: var(--radius);
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-family: var(--font-display);
+      font-size: var(--fs-md);
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .brand-copy {
+      display: grid;
+      line-height: 1.18;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: var(--fs-base);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .brand-loc {
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      min-block-size: 44px;
+      min-inline-size: 44px;
+      padding: var(--space-2) var(--space-3);
+      background: var(--surface-card);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      font-family: var(--font-body);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .nav-list {
+      margin: 0;
+      padding: var(--space-4);
+      list-style: none;
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: 0 12px 32px rgba(27, 40, 46, 0.14);
+      position: fixed;
+      inset: auto;
+      inset-block-start: 72px;
+      inset-inline-end: var(--space-6);
+      inline-size: min(82dvw, 280px);
+    }
+
+    .nav-list:is(:popover-open, .\:popover-open) {
+      display: grid;
+      gap: var(--space-2);
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      padding-inline: var(--space-3);
+      font-size: var(--fs-sm);
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+      border-radius: var(--radius);
+    }
+
+    .nav-link:hover {
+      background-color: var(--surface-alt);
+      color: var(--accent);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-block-size: 44px;
+      padding: var(--space-3) var(--space-6);
+      font-family: var(--font-body);
+      font-size: var(--fs-base);
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: var(--accent-ink);
+    }
+
+    .btn-secondary-dark {
+      background-color: transparent;
+      color: var(--ink-on-dark);
+      border-color: var(--ink-on-dark-muted);
+    }
+
+    .btn-secondary-dark:hover {
+      background-color: var(--ink-on-dark);
+      color: var(--surface-dark);
+      border-color: var(--ink-on-dark);
+    }
+
+    .btn-header {
+      padding: var(--space-2) var(--space-4);
+      font-size: var(--fs-sm);
+      background-color: var(--surface-dark);
+      color: var(--ink-on-dark);
+      border-color: var(--surface-dark);
+      white-space: nowrap;
+    }
+
+    .btn-header:hover {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    @media (min-width: 900px) {
+      .menu-toggle {
+        display: none;
+      }
+      .nav-list,
+      .nav-list[popover] {
+        position: static;
+        display: flex;
+        align-items: center;
+        gap: var(--space-2);
+        inline-size: auto;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        box-shadow: none;
+      }
+    }
+
+    /* Typography */
+    h1, h2, h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    h1 {
+      font-size: var(--fs-xl);
+      line-height: 1.08;
+    }
+
+    h2 {
+      font-size: var(--fs-lg);
+      line-height: 1.2;
+    }
+
+    h3 {
+      font-size: var(--fs-md);
+      line-height: 1.3;
+    }
+
+    p {
+      margin: 0;
+      max-inline-size: 64ch;
+    }
+
+    .eyebrow {
+      margin: 0 0 var(--space-3);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .on-dark .eyebrow {
+      color: #F0B69C;
+    }
+
+    /* Split Panel Hero */
+    .hero {
+      padding-block: var(--space-8) var(--space-12);
+    }
+
+    .hero-shell {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-radius: var(--radius);
+      overflow: clip;
+      background-color: var(--surface-dark);
+      color: var(--ink-on-dark);
+      border: 1px solid var(--border);
+    }
+
+    .hero-copy {
+      padding: var(--space-8) var(--space-6);
+      display: grid;
+      align-content: center;
+      gap: var(--space-4);
+    }
+
+    .hero-copy p.lead {
+      color: var(--ink-on-dark-muted);
+      font-size: var(--fs-md);
+      line-height: 1.5;
+      max-inline-size: 42ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      margin-block-start: var(--space-4);
+    }
+
+    .hero-media {
+      aspect-ratio: 4 / 3;
+      background-color: #24353D;
+    }
+
+    .hero-media img {
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+    }
+
+    @media (min-width: 900px) {
+      .hero {
+        padding-block: var(--space-12) var(--space-16);
+      }
+      .hero-shell {
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+      }
+      .hero-copy {
+        padding: var(--space-16) var(--space-12);
+      }
+      .hero-media {
+        aspect-ratio: auto;
+        min-block-size: 460px;
+      }
+    }
+
+    /* Credentials Bar */
+    .credentials-bar {
+      background-color: var(--surface-alt);
+      border-block: 1px solid var(--border);
+      padding-block: var(--space-6);
+    }
+
+    .credentials-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-4);
+    }
+
+    .cred-item {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+    }
+
+    .cred-item strong {
+      display: block;
+      font-size: var(--fs-base);
+      color: var(--ink);
+    }
+
+    .cred-icon {
+      flex-shrink: 0;
+      inline-size: 40px;
+      block-size: 40px;
+      display: grid;
+      place-items: center;
+      border-radius: var(--radius);
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      color: var(--accent);
+    }
+
+    @media (min-width: 760px) {
+      .credentials-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-6);
+      }
+    }
+
+    /* Sections */
+    .section {
+      padding-block: var(--space-16);
+    }
+
+    .section-alt {
+      background-color: var(--surface-alt);
+      border-block: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: grid;
+      gap: var(--space-3);
+      margin-block-end: var(--space-12);
+      max-inline-size: 62ch;
+    }
+
+    .section-head p {
+      color: var(--ink-muted);
+    }
+
+    /* Interior vs Exterior Comparative Cards */
+    .duo-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+    }
+
+    .duo-card {
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-8);
+      display: grid;
+      gap: var(--space-4);
+      align-content: start;
+    }
+
+    .duo-card p {
+      color: var(--ink-muted);
+    }
+
+    .check-list {
+      margin: var(--space-2) 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: var(--space-2);
+    }
+
+    .check-list li {
+      display: flex;
+      align-items: baseline;
+      gap: var(--space-3);
+      padding-block: var(--space-2);
+      border-block-start: 1px solid var(--border);
+      font-size: var(--fs-base);
+    }
+
+    .check-list li::before {
+      content: "";
+      inline-size: 8px;
+      block-size: 8px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 820px) {
+      .duo-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-6);
+      }
+    }
+
+    /* Curated Portrait Gallery matching native 478x640 aspect ratios */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+    }
+
+    .gallery-item {
+      margin: 0;
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: clip;
+      display: grid;
+      grid-template-rows: auto 1fr;
+    }
+
+    .gallery-frame {
+      overflow: clip;
+      aspect-ratio: 3 / 4;
+      background-color: var(--surface-alt);
+    }
+
+    .gallery-frame img {
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+    }
+
+    .gallery-item figcaption {
+      padding: var(--space-4);
+      border-block-start: 1px solid var(--border);
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+    }
+
+    .gallery-item figcaption strong {
+      display: block;
+      font-size: var(--fs-base);
+      color: var(--ink);
+    }
+
+    @media (min-width: 640px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 960px) {
+      .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    /* Secondary Landscape Row */
+    .landscape-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      margin-block-start: var(--space-6);
+    }
+
+    .landscape-item {
+      margin: 0;
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: clip;
+    }
+
+    .landscape-item .frame {
+      aspect-ratio: 4 / 3;
+      background-color: var(--surface-alt);
+    }
+
+    .landscape-item img {
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+    }
+
+    .landscape-item figcaption {
+      padding: var(--space-4);
+      border-block-start: 1px solid var(--border);
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+    }
+
+    .landscape-item figcaption strong {
+      display: block;
+      font-size: var(--fs-base);
+      color: var(--ink);
+    }
+
+    @media (min-width: 720px) {
+      .landscape-row {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Quote Band */
+    .quote-band {
+      background-color: var(--accent);
+      color: #FFFFFF;
+      padding-block: var(--space-16);
+    }
+
+    .quote-block {
+      margin: 0;
+      display: grid;
+      gap: var(--space-4);
+      max-inline-size: 56ch;
+    }
+
+    .quote-block p {
+      font-family: var(--font-display);
+      font-size: var(--fs-lg);
+      font-weight: 500;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    .quote-block footer {
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #F7DCD2;
+    }
+
+    /* Contact Card */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+    }
+
+    .contact-panel {
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: grid;
+      gap: var(--space-4);
+    }
+
+    .info-row {
+      padding-block-end: var(--space-4);
+      border-block-end: 1px solid var(--border);
+      display: grid;
+      gap: var(--space-1);
+    }
+
+    .info-row:last-child {
+      padding-block-end: 0;
+      border-block-end: 0;
+    }
+
+    .info-label {
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .info-value {
+      font-size: var(--fs-md);
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      overflow-wrap: anywhere;
+    }
+
+    a.info-value:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .zone-box {
+      background-color: var(--surface-dark);
+      color: var(--ink-on-dark);
+      border-radius: var(--radius);
+      padding: var(--space-8);
+      display: grid;
+      gap: var(--space-4);
+      align-content: space-between;
+    }
+
+    .zone-box p {
+      color: var(--ink-on-dark-muted);
+    }
+
+    @media (min-width: 860px) {
+      .contact-grid {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+        gap: var(--space-8);
+      }
+      .contact-panel {
+        padding: var(--space-8);
+      }
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--surface-dark);
+      color: var(--ink-on-dark-muted);
+      padding-block: var(--space-8);
+      font-size: var(--fs-sm);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      justify-content: space-between;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      min-block-size: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .footer-links a:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+
+    @media (min-width: 720px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="Fernando Almeida Menuiserie — Retour en haut">
+        <span class="brand-monogram" aria-hidden="true">FA</span>
+        <span class="brand-copy">
+          <span class="brand-name">Fernando Almeida</span>
+          <span class="brand-loc">Menuiserie · St-Blaise (NE)</span>
+        </span>
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <button class="menu-toggle" type="button" popovertarget="nav-menu" popovertargetaction="toggle" aria-controls="nav-menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="nav-menu" class="nav-list" popover="auto">
+          <li><a class="nav-link" href="#prestations">Prestations</a></li>
+          <li><a class="nav-link" href="#realisations">Réalisations</a></li>
+          <li><a class="nav-link" href="#presentation">Présentation</a></li>
+          <li><a class="btn btn-header" href="#contact">Nous contacter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="accueil" class="hero">
+      <div class="container">
+        <div class="hero-shell on-dark">
+          <div class="hero-copy">
+            <p class="eyebrow">St-Blaise / Hauterive · Canton de Neuchâtel</p>
+            <h1>Fernando Almeida Menuiserie</h1>
+            <p class="lead">
+              Menuiserie, agencement et rénovation sur mesure pour vos intérieurs et vos extérieurs, en construction neuve comme en transformation.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="tel:+41796961474">Appeler le 079 696 14 74</a>
+              <a class="btn btn-secondary-dark" href="#realisations">Voir les réalisations</a>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <img
+              src="https://le-de.cdn-website.com/bac08c46568b44d7861a42aaa3c17090/dms3rep/multi/opt/82a0f481f9324edfb0ce08f5658d9714-1920w.jpg"
+              alt="Dressing et armoire sur mesure intégrés toute hauteur réalisés par Fernando Almeida Menuiserie"
+              width="1024"
+              height="768"
+              fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="credentials-bar" aria-label="Repères de la menuiserie">
+      <div class="container credentials-grid">
+        <div class="cred-item">
+          <span class="cred-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3l8 4v6c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V7l8-4z"></path>
+              <path d="m9 12 2 2 4-4"></path>
+            </svg>
+          </span>
+          <div>
+            <strong>Titulaire d'un CFC de menuiserie</strong>
+            Fabrication, préfabrication, pose et assemblage.
+          </div>
+        </div>
+        <div class="cred-item">
+          <span class="cred-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </span>
+          <div>
+            <strong>St-Blaise / Hauterive (NE)</strong>
+            Intervention sur tout le canton de Neuchâtel.
+          </div>
+        </div>
+        <div class="cred-item">
+          <span class="cred-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+              <line x1="7" y1="8" x2="17" y2="8"></line>
+              <line x1="7" y1="12" x2="17" y2="12"></line>
+            </svg>
+          </span>
+          <div>
+            <strong>Catalogues d'exposition</strong>
+            Choix de matériaux et couleurs pour votre cuisine.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="prestations" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Savoir-faire</p>
+          <h2>Menuiserie intérieure et extérieure sur mesure</h2>
+          <p>
+            Le travail bien fait et la satisfaction devant le résultat escompté guident chaque projet, qu'il s'agisse de construction neuve ou de rénovation.
+          </p>
+        </div>
+
+        <div class="duo-grid">
+          <article class="duo-card">
+            <p class="eyebrow" style="margin: 0;">Intérieur</p>
+            <h3>Menuiserie intérieure &amp; agencement</h3>
+            <p>
+              Solutions fonctionnelles pensées pour optimiser vos espaces de vie au quotidien.
+            </p>
+            <ul class="check-list">
+              <li>Cuisines sur mesure (matériaux et couleurs sur catalogue)</li>
+              <li>Armoires, placards et dressings intégrés</li>
+              <li>Rangements, étagères et bureaux muraux</li>
+              <li>Pose de portes intérieures</li>
+              <li>Pose de parquets</li>
+            </ul>
+          </article>
+
+          <article class="duo-card">
+            <p class="eyebrow" style="margin: 0;">Extérieur</p>
+            <h3>Menuiserie extérieure &amp; rénovation</h3>
+            <p>
+              Ouvrages bois conçus pour résister durablement aux saisons tout en s'harmonisant à votre façade ou jardin.
+            </p>
+            <ul class="check-list">
+              <li>Volets en bois sur mesure</li>
+              <li>Cabanes de jardin et aménagements extérieurs</li>
+              <li>Préfabrication et assemblage soigné</li>
+              <li>Interventions en construction et en rénovation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="realisations" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Réalisations</p>
+          <h2>Exemples d'aménagements posés dans la région</h2>
+          <p>
+            Armoires encastrées, rangements optimisés, rayonnages et cuisines compactes réalisés directement sur chantier.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <div class="gallery-frame">
+              <img
+                src="https://le-de.cdn-website.com/bac08c46568b44d7861a42aaa3c17090/dms3rep/multi/opt/3416afed0b9041cf9bc4a2ce5866dd3f-1920w.jpg"
+                alt="Armoire murale sur mesure posée dans une entrée"
+                width="478"
+                height="640"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Armoire intégrée</strong>
+              Agencement toute hauteur
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-frame">
+              <img
+                src="https://le-de.cdn-website.com/bac08c46568b44d7861a42aaa3c17090/dms3rep/multi/opt/5beb9a763dce4316b7ff724f46524101-1920w.jpg"
+                alt="Grand placard blanc avec paniers coulissants"
+                width="478"
+                height="640"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Dressing modulable</strong>
+              Tiroirs et penderies intégrés
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-frame">
+              <img
+                src="https://le-de.cdn-website.com/bac08c46568b44d7861a42aaa3c17090/dms3rep/multi/opt/6c2cace78ee949ef802e78463953aba1-1920w.jpg"
+                alt="Étagères en bois ajustées dans un renfoncement mural"
+                width="478"
+                height="640"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Rayonnages muraux</strong>
+              Ajustement précis en niche
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-frame">
+              <img
+                src="https://le-de.cdn-website.com/bac08c46568b44d7861a42aaa3c17090/dms3rep/multi/opt/8f303685572d46af82a7e274058420c7-1920w.jpg"
+                alt="Placard d'angle sur mesure posé sur parquet"
+                width="478"
+                height="640"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Placard &amp; parquet</strong>
+              Finitions claires et soignées
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="landscape-row">
+          <figure class="landscape-item">
+            <div class="frame">
+              <img
+                src="https://le-de.cdn-website.com/bac08c46568b44d7861a42aaa3c17090/dms3rep/multi/opt/ca03dc009d444353a85004c1dd0d101b-1920w.jpg"
+                alt="Dressing complet aménagé sur mesure avec penderies et étagères"
+                width="640"
+                height="480"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Dressing sur mesure</strong>
+              Organisation optimale des rangements
+            </figcaption>
+          </figure>
+
+          <figure class="landscape-item">
+            <div class="frame">
+              <img
+                src="https://le-de.cdn-website.com/bac08c46568b44d7861a42aaa3c17090/dms3rep/multi/opt/19da98ffa47a47ccacd8d5f12a54a1d6-1920w.jpg"
+                alt="Meuble bureau et bibliothèque sur mesure blanc"
+                width="640"
+                height="478"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Ensemble bureau &amp; rangement</strong>
+              Fabrication adaptée aux dimensions de la pièce
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="presentation" class="quote-band">
+      <div class="container">
+        <blockquote class="quote-block">
+          <p>
+            « Parce que j'aime le bois… je fabrique, préfabrique, pose et assemble sur mesure. »
+          </p>
+          <footer>Fernando Almeida — St-Blaise &amp; Hauterive (NE)</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-panel">
+          <div>
+            <p class="eyebrow">Infos pratiques</p>
+            <h2>Prendre contact</h2>
+          </div>
+
+          <div class="info-row">
+            <span class="info-label">Adresse</span>
+            <span class="info-value">Chemin des Perrières 26, 2072 St-Blaise</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Téléphone</span>
+            <a class="info-value" href="tel:+41796961474">079 696 14 74</a>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Fax</span>
+            <span class="info-value">032 753 31 49</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">E-mail</span>
+            <a class="info-value" style="font-size: var(--fs-base);" href="mailto:menuiserie.almeida@gmail.com">menuiserie.almeida@gmail.com</a>
+          </div>
+        </div>
+
+        <aside class="zone-box on-dark">
+          <div>
+            <p class="eyebrow">Zone d'intervention</p>
+            <h2>Tout le canton de Neuchâtel</h2>
+            <p style="margin-block-start: var(--space-4);">
+              Basée à St-Blaise / Hauterive, l'entreprise se déplace dans l'ensemble du canton de Neuchâtel pour évaluer vos projets de menuiserie intérieure, agencement de cuisine et ouvrages extérieurs.
+            </p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:menuiserie.almeida@gmail.com">Envoyer un e-mail</a>
+            <a class="btn btn-secondary-dark" href="tel:+41796961474">Appeler</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="container footer-inner">
+      <p>© Fernando Almeida Menuiserie — Chemin des Perrières 26, 2072 St-Blaise</p>
+      <div class="footer-links">
+        <a href="#prestations">Prestations</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="tel:+41796961474">079 696 14 74</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navMenu = document.getElementById("nav-menu");
+    const mqDesktop = window.matchMedia("(min-width: 900px)");
+    function syncNavPopover() {
+      if (mqDesktop.matches) {
+        navMenu.removeAttribute("popover");
+      } else {
+        navMenu.setAttribute("popover", "auto");
+      }
+    }
+    syncNavPopover();
+    mqDesktop.addEventListener("change", syncNavPopover);
+    navMenu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        if (!mqDesktop.matches && navMenu.matches(":popover-open")) {
+          navMenu.hidePopover();
+        }
+      });
+    });
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="fernando-almeida-menuiserie-st-blaise-neuchatel" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=fernando-almeida-menuiserie-st-blaise-neuchatel" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Fernando Almeida Menuiserie", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=fernando-almeida-menuiserie-st-blaise-neuchatel", "slug": "fernando-almeida-menuiserie-st-blaise-neuchatel"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

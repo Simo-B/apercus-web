@@ -1,0 +1,14 @@
+# Sanfer SA
+
+> Bienvenue sur le site internet de la société Sanfer SA située à Thônex.
+
+## Informations principales
+- Activité : sanitaire
+- Type Schema.org : LocalBusiness
+- Ville : Thônex (Genève)
+- Site officiel : https://www.sanfer-sa.ch/
+
+## Contact
+- Adresse : Rue de Genève 140, 1226 Thônex
+- Téléphone : +41 22 328 04 26
+- Email : sanfersa.sanfersa@gmail.com

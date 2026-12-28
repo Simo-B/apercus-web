@@ -1,0 +1,12 @@
+# CreationPeter
+
+## Informations principales
+- Activité : menuiserie
+- Type Schema.org : HomeAndConstructionBusiness
+- Ville : La Sagne
+- Site officiel : https://www.creationpeter.ch/
+
+## Contact
+- Adresse : Rue Neuve 8, La Sagne
+- Téléphone : +41 78 894 01 64
+- Email : laurent@creationpeter.ch

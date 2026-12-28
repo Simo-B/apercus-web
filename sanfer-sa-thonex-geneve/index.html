@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sanfer SA — Installations sanitaires &amp; dépannage 24h/24 à Thônex (Genève)</title>
+  <meta name="description" content="Sanfer SA à Thônex : entreprise familiale d’installations sanitaires depuis 1977 (concession gaz, CFC). Dépannage rapide 24h/24 dans le canton de Genève et la région de la Côte.">
+  <meta property="og:title" content="Sanfer SA — Installations sanitaires &amp; dépannage 24h/24 à Thônex">
+  <meta property="og:description" content="Installations sanitaires modernes et dépannage rapide 24h/24 pour régies immobilières et particuliers à Thônex, Genève et sur la Côte.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500%3B600%3B700&family=Work+Sans:wght@400%3B500%3B600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Plumber",
+    "name": "Sanfer SA",
+    "description": "Entreprise familiale d'installations sanitaires à Thônex depuis 1977, avec concession gaz et dépannage rapide 24h/24 dans le canton de Genève.",
+    "url": "https://www.sanfer-sa.ch/",
+    "telephone": "+41 22 328 04 26",
+    "email": "sanfersa.sanfersa@gmail.com",
+    "foundingDate": "1977",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rue de Genève 140",
+      "postalCode": "1226",
+      "addressLocality": "Thônex",
+      "addressRegion": "GE",
+      "addressCountry": "CH"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "07:30",
+        "closes": "17:00"
+      }
+    ],
+    "areaServed": [
+      { "@type": "City", "name": "Thônex" },
+      { "@type": "AdministrativeArea", "name": "Canton de Genève" },
+      { "@type": "City", "name": "Coppet" },
+      { "@type": "City", "name": "Nyon" }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      /* Spacing scale (4/8px) */
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-5: 24px;
+      --space-6: 32px;
+      --space-7: 48px;
+      --space-8: 64px;
+      --space-9: 96px;
+
+      /* Palette: Geneva Heritage Sanitary & Stone */
+      --surface: #FFFFFF;
+      --surface-alt: #F3F5F4;
+      --surface-dark: #162B2F;
+      --ink: #172427;
+      --ink-muted: #46575A;
+      --ink-inverse: #F3F6F6;
+      --ink-inverse-muted: #B8CACC;
+      --border: #D2DBDA;
+      --border-dark: #2C484E;
+      --accent: #1B5E63;
+      --accent-hover: #14494D;
+      --accent-soft: #E5F0F1;
+      --urgent: #A62626;
+      --urgent-hover: #871D1D;
+      --radius: 6px;
+
+      /* Typography: 2 families, 5 sizes max */
+      --font-display: 'Bitter', Georgia, serif;
+      --font-body: 'Work Sans', system-ui, -apple-system, sans-serif;
+      --text-xs: 0.875rem;
+      --text-base: 1rem;
+      --text-lg: 1.25rem;
+      --text-xl: clamp(1.625rem, 1.25rem + 1.4vw, 2.25rem);
+      --text-2xl: clamp(2.125rem, 1.4rem + 2.4vw, 3.125rem);
+
+      --container-max: 1160px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      line-height: 1.62;
+      color: var(--ink);
+      background-color: var(--surface);
+    }
+
+    img {
+      display: block;
+      max-inline-size: 100%;
+      block-size: auto;
+    }
+
+    h1, h2, h3, p, ul, ol, dl, dd, figure {
+      margin: 0;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      line-height: 1.18;
+      letter-spacing: -0.015em;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .utility-bar :focus-visible,
+    .dark-band :focus-visible,
+    .urgency-card :focus-visible {
+      outline-color: #8BE0E5;
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100px;
+      inset-inline-start: var(--space-4);
+      padding: var(--space-3) var(--space-4);
+      background: var(--surface-dark);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: var(--radius);
+      z-index: 200;
+    }
+    .skip-link:focus {
+      inset-block-start: var(--space-4);
+    }
+
+    .container {
+      inline-size: 100%;
+      max-inline-size: var(--container-max);
+      margin-inline: auto;
+      padding-inline: var(--space-5);
+    }
+
+    .eyebrow {
+      font-family: var(--font-body);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-block-size: 44px;
+      padding: var(--space-3) var(--space-5);
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      font-weight: 600;
+      line-height: 1.2;
+      text-decoration: none;
+      border: 1.5px solid transparent;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      color: #FFFFFF;
+    }
+
+    .btn-urgent {
+      background-color: var(--urgent);
+      color: #FFFFFF;
+    }
+    .btn-urgent:hover {
+      background-color: var(--urgent-hover);
+      color: #FFFFFF;
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+    .btn-outline:hover {
+      background-color: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.72);
+    }
+    .btn-outline-light:hover {
+      background-color: #FFFFFF;
+      color: var(--surface-dark);
+      border-color: #FFFFFF;
+    }
+
+    /* Emergency Top Utility Bar */
+    .utility-bar {
+      background-color: var(--surface-dark);
+      color: var(--ink-inverse);
+      font-size: var(--text-xs);
+    }
+
+    .utility-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-2) var(--space-4);
+      padding-block: var(--space-2);
+    }
+
+    .utility-label {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      font-weight: 500;
+    }
+
+    .pulse-dot {
+      inline-size: 8px;
+      block-size: 8px;
+      border-radius: 50%;
+      background-color: #FF6B6B;
+      flex-shrink: 0;
+    }
+
+    .utility-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-4);
+    }
+
+    .utility-links a {
+      color: #FFFFFF;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      min-block-size: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    /* Main Header */
+    .site-header {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 100;
+      background-color: var(--surface);
+      border-block-end: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      min-block-size: 72px;
+      padding-block: var(--space-2);
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-3);
+      min-block-size: 44px;
+      text-decoration: none;
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+
+    .brand-monogram {
+      display: grid;
+      place-items: center;
+      inline-size: 44px;
+      block-size: 44px;
+      border: 2px solid var(--accent);
+      border-radius: var(--radius);
+      font-family: var(--font-display);
+      font-size: var(--text-xs);
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: -0.02em;
+    }
+
+    .brand-wordmark {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-wordmark strong {
+      font-family: var(--font-display);
+      font-size: var(--text-base);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .brand-wordmark span {
+      font-size: var(--text-xs);
+      color: var(--ink-muted);
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-inline-size: 44px;
+      min-block-size: 44px;
+      padding: var(--space-2) var(--space-3);
+      background-color: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      font-family: var(--font-body);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: var(--space-5);
+    }
+
+    .nav-links {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      gap: var(--space-5);
+    }
+
+    .nav-links a:not(.btn) {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      font-size: var(--text-xs);
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .nav-links a:not(.btn):hover {
+      color: var(--accent);
+    }
+
+    /* Stacked Editorial Masthead + Split Visual Hero */
+    .hero {
+      padding-block: var(--space-7) var(--space-8);
+      border-block-end: 1px solid var(--border);
+      background-color: var(--surface);
+    }
+
+    .masthead {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-5);
+      align-items: end;
+      margin-block-end: var(--space-6);
+    }
+
+    .masthead-left {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+
+    .hero-title {
+      font-size: var(--text-2xl);
+      color: var(--ink);
+    }
+
+    .hero-subtitle {
+      font-size: var(--text-lg);
+      color: var(--ink-muted);
+      max-inline-size: 48ch;
+      line-height: 1.45;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+    }
+
+    .hero-stage {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-5);
+      align-items: stretch;
+    }
+
+    .hero-photo-frame {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: clip;
+      background-color: var(--surface-alt);
+    }
+
+    .hero-photo-frame img {
+      inline-size: 100%;
+      block-size: 100%;
+      aspect-ratio: 980 / 450;
+      object-fit: cover;
+    }
+
+    .urgency-card {
+      background-color: var(--surface-dark);
+      color: var(--ink-inverse);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-5);
+    }
+
+    .urgency-badge {
+      display: inline-flex;
+      align-self: flex-start;
+      padding: var(--space-1) var(--space-3);
+      border-radius: var(--radius);
+      background-color: var(--urgent);
+      color: #FFFFFF;
+      font-size: var(--text-xs);
+      font-weight: 600;
+    }
+
+    .urgency-card h2 {
+      font-size: var(--text-lg);
+      color: #FFFFFF;
+    }
+
+    .urgency-card p {
+      color: var(--ink-inverse-muted);
+      font-size: var(--text-base);
+    }
+
+    .urgency-nums {
+      display: grid;
+      gap: var(--space-3);
+      border-block-start: 1px solid var(--border-dark);
+      padding-block-start: var(--space-4);
+    }
+
+    .urgency-nums a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      font-family: var(--font-display);
+      font-size: var(--text-lg);
+      font-weight: 700;
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+
+    .urgency-nums a:hover {
+      text-decoration: underline;
+    }
+
+    .urgency-nums span {
+      display: block;
+      font-size: var(--text-xs);
+      color: var(--ink-inverse-muted);
+    }
+
+    /* Sections */
+    .section {
+      padding-block: var(--space-8);
+    }
+
+    .section-stone {
+      background-color: var(--surface-alt);
+      border-block: 1px solid var(--border);
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      margin-block-end: var(--space-6);
+      max-inline-size: 64ch;
+    }
+
+    .section-title {
+      font-size: var(--text-xl);
+      color: var(--ink);
+    }
+
+    .section-intro {
+      color: var(--ink-muted);
+    }
+
+    /* Heritage & Credentials Split */
+    .heritage-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-7);
+      align-items: start;
+    }
+
+    .heritage-prose {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+      max-inline-size: 64ch;
+    }
+
+    .heritage-ledger {
+      list-style: none;
+      padding: 0;
+      border-block-start: 2px solid var(--accent);
+      background-color: var(--surface);
+      border-inline: 1px solid var(--border);
+      border-block-end: 1px solid var(--border);
+      border-radius: 0 0 var(--radius) var(--radius);
+    }
+
+    .heritage-ledger li {
+      padding: var(--space-4) var(--space-5);
+      border-block-end: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-1);
+    }
+
+    .heritage-ledger li:last-child {
+      border-block-end: none;
+    }
+
+    .ledger-key {
+      font-family: var(--font-display);
+      font-size: var(--text-lg);
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .ledger-desc {
+      font-size: var(--text-xs);
+      color: var(--ink-muted);
+    }
+
+    /* 2-Column Photo Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+    }
+
+    .service-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: clip;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card img {
+      inline-size: 100%;
+      aspect-ratio: 980 / 450;
+      object-fit: cover;
+    }
+
+    .service-card-body {
+      padding: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      flex: 1;
+    }
+
+    .service-card-body h3 {
+      font-size: var(--text-lg);
+      color: var(--ink);
+    }
+
+    .service-card-body p {
+      color: var(--ink-muted);
+      max-inline-size: 56ch;
+    }
+
+    /* Intervention Area Strip */
+    .zone-box {
+      background-color: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-inline-start: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-5);
+      align-items: center;
+    }
+
+    .zone-places {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+    }
+
+    .zone-places li {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-2) var(--space-4);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Contact Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+    }
+
+    .contact-card {
+      background-color: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    .contact-card h3 {
+      font-size: var(--text-lg);
+      color: var(--ink);
+    }
+
+    .contact-dl {
+      display: grid;
+      gap: var(--space-3);
+    }
+
+    .contact-row {
+      display: grid;
+      grid-template-columns: 112px 1fr;
+      gap: var(--space-3);
+      padding-block-end: var(--space-3);
+      border-block-end: 1px solid var(--border);
+    }
+
+    .contact-row:last-child {
+      border-block-end: none;
+      padding-block-end: 0;
+    }
+
+    .contact-row dt {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      color: var(--ink-muted);
+      padding-block-start: 2px;
+    }
+
+    .contact-row dd a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-row dd a:hover {
+      color: var(--accent-hover);
+    }
+
+    .dark-band {
+      background-color: var(--surface-dark);
+      color: var(--ink-inverse);
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--surface-dark);
+      color: var(--ink-inverse-muted);
+      padding-block: var(--space-6);
+      font-size: var(--text-xs);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+
+    .footer-inner strong {
+      color: #FFFFFF;
+    }
+
+    /* Responsive */
+    @media (max-width: 767px) {
+      .site-nav {
+        display: none;
+        position: absolute;
+        inset-block-start: 100%;
+        inset-inline: 0;
+        background-color: var(--surface);
+        border-block-end: 1px solid var(--border);
+        padding: var(--space-4) var(--space-5) var(--space-5);
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-3);
+      }
+
+      .site-nav.is-open {
+        display: flex;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-1);
+      }
+
+      .nav-links a:not(.btn) {
+        border-block-end: 1px solid var(--border);
+      }
+
+      .contact-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-1);
+      }
+    }
+
+    @media (min-width: 640px) {
+      .footer-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .menu-toggle {
+        display: none;
+      }
+
+      .masthead {
+        grid-template-columns: 7fr 5fr;
+        gap: var(--space-6);
+      }
+
+      .masthead .hero-actions {
+        justify-content: flex-end;
+      }
+
+      .heritage-grid {
+        grid-template-columns: 7fr 5fr;
+        gap: var(--space-8);
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .zone-box {
+        grid-template-columns: 5fr 7fr;
+        gap: var(--space-6);
+      }
+
+      .contact-grid {
+        grid-template-columns: 7fr 5fr;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-stage {
+        grid-template-columns: 8fr 4fr;
+        gap: var(--space-5);
+      }
+
+      .section {
+        padding-block: var(--space-9);
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+  <!-- Emergency Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span class="utility-label">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        Dépannage rapide 24h/24 — Canton de Genève
+      </span>
+      <div class="utility-links">
+        <a href="tel:+41223280426">+41 22 328 04 26</a>
+        <a href="tel:+41787746473">+41 78 774 64 73</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#accueil" aria-label="Sanfer SA — Accueil">
+        <span class="brand-monogram" aria-hidden="true">SSA</span>
+        <span class="brand-wordmark">
+          <strong>Sanfer SA</strong>
+          <span>Thônex · Genève</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation-principale">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+        <span>Menu</span>
+      </button>
+
+      <nav class="site-nav" id="navigation-principale" aria-label="Navigation principale">
+        <ul class="nav-links">
+          <li><a href="#presentation">Présentation</a></li>
+          <li><a href="#services">Installation sanitaire</a></li>
+          <li><a href="#zone">Zone d’intervention</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary" href="#contact">Nous contacter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <!-- Hero -->
+    <section class="hero" id="accueil">
+      <div class="container">
+        <div class="masthead">
+          <div class="masthead-left">
+            <p class="eyebrow">Entreprise familiale depuis 1977 · Thônex (Genève)</p>
+            <h1 class="hero-title">Sanfer SA</h1>
+            <p class="hero-subtitle">Plus de 30 ans d’expérience dans l’installation sanitaire dans la région genevoise et sur la Côte.</p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-urgent" href="tel:+41787746473">Urgence 24h/24</a>
+            <a class="btn btn-outline" href="mailto:sanfersa.sanfersa@gmail.com?subject=Demande%20sanitaire%20%E2%80%94%20Sanfer%20SA">Envoyer un e-mail</a>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <figure class="hero-photo-frame">
+            <img src="https://le-de.cdn-website.com/11249dc640e148c39a40cbb057a915f4/dms3rep/multi/opt/e1bf27b7e12449dd90a2412bea287f5c-1200w.jpg" alt="Salle de bains moderne avec paroi en pierre d’ardoise, baignoire îlot et vasque suspendue" width="980" height="450" fetchpriority="high">
+          </figure>
+
+          <aside class="urgency-card" aria-label="Coordonnées rapides">
+            <div>
+              <span class="urgency-badge">Dépannage 24h/24</span>
+              <h2 style="margin-block-start: var(--space-3);">Intervention rapide à Genève</h2>
+              <p style="margin-block-start: var(--space-2);">Pour les régies immobilières et les particuliers, du lundi au vendredi (07h30–17h00) et en dépannage rapide 24h/24.</p>
+            </div>
+            <div class="urgency-nums">
+              <div>
+                <span>Fixe bureau</span>
+                <a href="tel:+41223280426">+41 22 328 04 26</a>
+              </div>
+              <div>
+                <span>Mobile / dépannage</span>
+                <a href="tel:+41787746473">+41 78 774 64 73</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Heritage -->
+    <section class="section section-stone" id="presentation">
+      <div class="container heritage-grid">
+        <div class="heritage-prose">
+          <p class="eyebrow">Présentation</p>
+          <h2 class="section-title">Un savoir-faire familial transmis depuis 1977</h2>
+          <p>Située à Thônex, l’entreprise Sanfer SA s’occupe de vos installations sanitaires depuis 1977. Détenteur d’un CFC de ferblantier installateur sanitaire avec une concession gaz, Monsieur Tafer a repris l’entreprise familiale en 2014.</p>
+          <p>Que ce soit pour une régie immobilière ou pour des particuliers, nous mettons à votre service notre expérience et notre rigueur pour des installations modernes et performantes dans votre villa, maison ou appartement.</p>
+        </div>
+
+        <ul class="heritage-ledger" aria-label="Repères Sanfer SA">
+          <li>
+            <span class="ledger-key">Depuis 1977</span>
+            <span class="ledger-desc">Présence continue dans la région genevoise</span>
+          </li>
+          <li>
+            <span class="ledger-key">Reprise en 2014</span>
+            <span class="ledger-desc">Entreprise familiale dirigée par M.&nbsp;Tafer</span>
+          </li>
+          <li>
+            <span class="ledger-key">CFC &amp; concession gaz</span>
+            <span class="ledger-desc">Ferblantier installateur sanitaire qualifié</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Installation sanitaire</p>
+          <h2 class="section-title">Installations neuves, rénovations et dépannage</h2>
+          <p class="section-intro">Des solutions modernes et performantes pour les bâtiments résidentiels gérés par les régies comme pour les logements de particuliers.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <img src="https://le-de.cdn-website.com/11249dc640e148c39a40cbb057a915f4/dms3rep/multi/opt/f5ce84b1f59245d6b9565b77a5916241-1200w.jpg" alt="Raccordement d’une vanne sanitaire en laiton DN15 par un installateur" width="980" height="450" loading="lazy">
+            <div class="service-card-body">
+              <h3>Installations sanitaires &amp; concession gaz</h3>
+              <p>Des installations modernes et performantes pour votre villa, maison ou appartement. Travaux sanitaires réalisés dans les règles de l’art avec maîtrise de la concession gaz.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <img src="https://le-de.cdn-website.com/11249dc640e148c39a40cbb057a915f4/dms3rep/multi/opt/915bb775d6da4321a8a9ff6656e51374-1200w.jpg" alt="Réglage de température d’eau chaude sur tableau de commande sanitaire" width="980" height="450" loading="lazy">
+            <div class="service-card-body">
+              <h3>Dépannage rapide 24h/24</h3>
+              <p>Un service de dépannage rapide disponible 24h/24 dans l’ensemble du canton de Genève pour répondre sans attendre aux urgences sanitaires des particuliers et des régies immobilières.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intervention Zone -->
+    <section class="section" id="zone" style="padding-block-start: 0;">
+      <div class="container">
+        <div class="zone-box">
+          <div>
+            <p class="eyebrow">Zone d’intervention</p>
+            <h2 class="section-title" style="margin-block-start: var(--space-2);">Genève &amp; région de la Côte</h2>
+            <p style="margin-block-start: var(--space-3); color: var(--ink-muted);">Basée rue de Genève 140 à Thônex, l’équipe se déplace dans l’ensemble du canton de Genève ainsi que dans la région de la Côte.</p>
+          </div>
+          <ul class="zone-places">
+            <li>Thônex</li>
+            <li>Canton de Genève</li>
+            <li>Coppet</li>
+            <li>Nyon</li>
+            <li>Région de la Côte</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-stone" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Infos pratiques &amp; contact</p>
+          <h2 class="section-title">Contacter Sanfer SA</h2>
+          <p class="section-intro">Par téléphone ou par e-mail pour toute installation sanitaire ou demande de dépannage.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Coordonnées</h3>
+            <dl class="contact-dl">
+              <div class="contact-row">
+                <dt>Adresse</dt>
+                <dd>Rue de Genève 140<br>1226 Thônex</dd>
+              </div>
+              <div class="contact-row">
+                <dt>Téléphone</dt>
+                <dd><a href="tel:+41223280426">+41 22 328 04 26</a></dd>
+              </div>
+              <div class="contact-row">
+                <dt>Mobile</dt>
+                <dd><a href="tel:+41787746473">+41 78 774 64 73</a></dd>
+              </div>
+              <div class="contact-row">
+                <dt>E-mail</dt>
+                <dd><a href="mailto:sanfersa.sanfersa@gmail.com?subject=Contact%20depuis%20le%20site%20Sanfer%20SA">sanfersa.sanfersa@gmail.com</a></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="contact-card">
+            <h3>Horaires &amp; urgence</h3>
+            <dl class="contact-dl">
+              <div class="contact-row">
+                <dt>Bureau</dt>
+                <dd>Lun – Ven&nbsp;: 07h30 – 17h00</dd>
+              </div>
+              <div class="contact-row">
+                <dt>Dépannage</dt>
+                <dd>Service rapide 24h/24 dans le canton de Genève</dd>
+              </div>
+            </dl>
+            <div class="hero-actions" style="margin-block-start: var(--space-3);">
+              <a class="btn btn-primary" href="tel:+41223280426">Appeler le bureau</a>
+              <a class="btn btn-urgent" href="tel:+41787746473">Urgence mobile</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>Sanfer SA</strong> — Installation sanitaire &amp; dépannage 24h/24</span>
+      <span>Rue de Genève 140, 1226 Thônex · +41 22 328 04 26</span>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.getElementById('navigation-principale');
+    if (toggle && nav) {
+      toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+      nav.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          nav.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+          nav.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.focus();
+        }
+      });
+    }
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="sanfer-sa-thonex-geneve" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=sanfer-sa-thonex-geneve" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Sanfer SA", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=sanfer-sa-thonex-geneve", "slug": "sanfer-sa-thonex-geneve"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

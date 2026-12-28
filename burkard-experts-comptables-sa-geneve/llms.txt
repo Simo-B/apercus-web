@@ -1,0 +1,14 @@
+# BURKARD Experts-comptables SA
+
+> Notre équipe d'experts offre des prestations fiduciaires pour personnes morales et physiques, avec un accompagnement de A à Z de toutes vos démarches.
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Genève
+- Site officiel : https://www.burkard-fiduciaire.ch/
+
+## Contact
+- Adresse : Rue de la Rôtisserie 6, 1204 Genève
+- Téléphone : +41 22 817 03 10
+- Email : info@burkard-ge.ch
