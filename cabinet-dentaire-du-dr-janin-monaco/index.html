@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cabinet dentaire du Dr Janin — Chirurgien-Dentiste à Monaco</title>
+  <meta name="description" content="Cabinet dentaire du Dr Janin à Monaco (26 bis Boulevard Princesse Charlotte) : soins dentaires, prévention, traitement des gencives, prothèses, implants, dentisterie esthétique et urgences.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500%3B600%3B700&family=DM+Sans:wght@400%3B500%3B600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Cabinet dentaire du Dr Janin",
+    "url": "https://www.dentistesmonaco.com/",
+    "telephone": "+377 93 30 46 08",
+    "email": "r.janin@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "26 bis Boulevard Princesse Charlotte",
+      "postalCode": "98000",
+      "addressLocality": "Monaco",
+      "addressCountry": "MC"
+    },
+    "openingHours": [
+      "Mo-Fr 09:00-13:00",
+      "Mo-Fr 14:00-19:00"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --chalk: #F9F8F5;
+      --white: #FFFFFF;
+      --sage-slate: #264348;
+      --sage-slate-dark: #1B3135;
+      --sage: #6A8A82;
+      --sage-ink: #435E57;
+      --sage-tint: #EEF2EF;
+      --ink: #1E2424;
+      --ink-muted: #4D5756;
+      --border: #E0DDD4;
+      --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --container: 1160px;
+      --radius: 12px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--ink);
+      background-color: var(--chalk);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--sage-slate);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 1000;
+      background: var(--sage-slate);
+      color: #FFFFFF;
+      padding: 12px 18px;
+      font-weight: 600;
+    }
+    .skip-link:focus { left: 0; }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: clamp(16px, 4vw, 32px);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(249, 248, 245, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      min-height: 78px;
+      padding-block: 10px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 13px;
+      min-width: 0;
+    }
+    .brand-monogram {
+      flex-shrink: 0;
+      width: 44px;
+      height: 44px;
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+      min-width: 0;
+    }
+    .brand-name {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--sage-slate);
+      letter-spacing: -0.01em;
+    }
+    .brand-sub {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--sage-ink);
+      font-weight: 500;
+    }
+
+    .nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .nav-list {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-list a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink);
+      padding-block: 4px;
+      transition: color 0.18s ease;
+    }
+    .nav-list a:hover {
+      color: var(--sage-slate);
+      text-decoration: underline;
+      text-underline-offset: 6px;
+      text-decoration-color: var(--sage);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      font-weight: 600;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--sage-slate);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover {
+      background: var(--sage-slate-dark);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--sage-slate);
+      border-color: var(--sage-slate);
+    }
+    .btn-outline:hover {
+      background: var(--sage-tint);
+    }
+    .btn-sm {
+      padding: 9px 18px;
+      font-size: 0.86rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--white);
+      color: var(--sage-slate);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--border);
+      background: var(--white);
+      padding: 16px clamp(16px, 4vw, 32px) 24px;
+    }
+    .mobile-drawer.is-open { display: block; }
+    .mobile-drawer ul {
+      list-style: none;
+      margin: 0 0 16px;
+      padding: 0;
+    }
+    .mobile-drawer li a {
+      display: block;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--border);
+      color: var(--sage-slate);
+      font-weight: 500;
+    }
+    .mobile-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Typography */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--sage-ink);
+      margin-bottom: 16px;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: var(--sage);
+    }
+
+    .section {
+      padding-block: clamp(60px, 7.5vw, 96px);
+    }
+    .section-white {
+      background: var(--white);
+      border-block: 1px solid var(--border);
+    }
+    .section-head {
+      max-width: 680px;
+      margin-bottom: clamp(32px, 4vw, 52px);
+    }
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: clamp(2rem, 1.45rem + 2.1vw, 2.9rem);
+      line-height: 1.14;
+      color: var(--sage-slate);
+      margin: 0 0 12px;
+      letter-spacing: -0.015em;
+    }
+    .section-head p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 1.02rem;
+    }
+
+    /* Architectural Typographic Hero */
+    .hero {
+      padding-block: clamp(48px, 7vw, 92px) clamp(44px, 5vw, 68px);
+      border-bottom: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+      gap: clamp(32px, 5vw, 64px);
+      align-items: center;
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: clamp(2.5rem, 1.65rem + 3.4vw, 4.1rem);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: var(--sage-slate);
+      margin: 0 0 20px;
+    }
+    .hero-lead {
+      font-size: clamp(1rem, 0.96rem + 0.3vw, 1.14rem);
+      color: var(--ink-muted);
+      max-width: 54ch;
+      margin: 0 0 30px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Architectural SVG card in Hero (zero stretched stock images) */
+    .hero-panel {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 160px 160px 16px 16px;
+      padding: 40px 32px 32px;
+      text-align: center;
+      position: relative;
+      box-shadow: 0 18px 44px rgba(38, 67, 72, 0.06);
+    }
+    .hero-emblem {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 20px;
+    }
+    .hero-panel-title {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: 1.45rem;
+      color: var(--sage-slate);
+      margin: 0 0 8px;
+    }
+    .hero-panel-text {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      margin: 0 0 20px;
+    }
+    .hero-panel-meta {
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 0.86rem;
+    }
+    .hero-panel-meta strong {
+      color: var(--sage-slate);
+    }
+    .hero-panel-meta span {
+      color: var(--ink-muted);
+    }
+
+    /* Calm access ribbon */
+    .access-bar {
+      background: var(--sage-slate);
+      color: #F4F7F5;
+      padding-block: 22px;
+    }
+    .access-bar-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(0, 0.75fr) minmax(0, 0.9fr);
+      gap: 18px 28px;
+    }
+    .access-bar-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .access-bar-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #BDD0CA;
+      font-weight: 600;
+    }
+    .access-bar-val {
+      font-size: 0.96rem;
+      font-weight: 500;
+      color: #FFFFFF;
+    }
+    .access-bar-val a:hover { text-decoration: underline; }
+
+    /* Disciplines 2x3 */
+    .disciplines-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0;
+      border-top: 1px solid var(--border);
+    }
+    .discipline-item {
+      padding: 32px 30px 32px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+    .discipline-item:nth-child(even) {
+      padding-left: 34px;
+      padding-right: 0;
+      border-left: 1px solid var(--border);
+    }
+    .discipline-num {
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--sage);
+      min-width: 34px;
+      flex-shrink: 0;
+    }
+    .discipline-item h3 {
+      margin: 0 0 8px;
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--sage-slate);
+      line-height: 1.2;
+    }
+    .discipline-item p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+
+    /* Practitioners */
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .team-card {
+      background: var(--chalk);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .team-monogram {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--sage-tint);
+      border: 1px solid #C8D6D0;
+      color: var(--sage-slate);
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+    }
+    .team-card h3 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--sage-slate);
+      line-height: 1.18;
+    }
+    .team-role {
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--sage-ink);
+    }
+    .team-card ul {
+      list-style: none;
+      margin: 4px 0 0;
+      padding: 12px 0 0;
+      border-top: 1px solid var(--border);
+      display: grid;
+      gap: 6px;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    /* Fiches conseils (3 verified 600x400 editorial images cleanly bounded) */
+    .articles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 26px;
+    }
+    .article-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .article-media {
+      aspect-ratio: 3 / 2;
+      background: var(--sage-tint);
+      overflow: hidden;
+    }
+    .article-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    .article-body {
+      padding: 22px 24px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+    .article-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--sage-ink);
+    }
+    .article-body h3 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      font-weight: 600;
+      color: var(--sage-slate);
+      line-height: 1.24;
+    }
+    .article-body p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    /* Contact split */
+    .contact-card {
+      background: var(--chalk);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: clamp(28px, 4vw, 48px);
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: clamp(28px, 4vw, 52px);
+      align-items: start;
+    }
+    .contact-card h2 {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: clamp(1.9rem, 1.4rem + 1.8vw, 2.6rem);
+      line-height: 1.15;
+      color: var(--sage-slate);
+      margin: 0 0 14px;
+    }
+    .contact-card p {
+      margin: 0 0 24px;
+      color: var(--ink-muted);
+    }
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 22px;
+    }
+    .hours-table th,
+    .hours-table td {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+    .hours-table th {
+      text-align: left;
+      color: var(--sage-slate);
+      font-weight: 600;
+    }
+    .hours-table td {
+      text-align: right;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      padding-left: 12px;
+    }
+    .coord-list {
+      display: grid;
+      gap: 12px;
+    }
+    .coord-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 16px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.94rem;
+    }
+    .coord-row strong {
+      color: var(--sage-slate);
+    }
+    .coord-row a {
+      color: var(--sage-ink);
+      font-weight: 600;
+    }
+    .coord-row a:hover { text-decoration: underline; }
+
+    /* Footer */
+    .site-footer {
+      background: var(--sage-slate);
+      color: #DCE6E2;
+      padding-block: 44px 28px;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px 40px;
+      padding-bottom: 26px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .footer-brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: #FFFFFF;
+      margin: 0 0 6px;
+    }
+    .footer-text {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #C9D8D2;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.9rem;
+    }
+    .footer-links a:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.82rem;
+      color: #B7C9C2;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero-grid,
+      .contact-card {
+        grid-template-columns: 1fr;
+      }
+      .hero-panel {
+        border-radius: 20px;
+        max-width: 480px;
+        width: 100%;
+      }
+      .team-grid,
+      .articles-grid {
+        grid-template-columns: 1fr;
+        max-width: 560px;
+      }
+      .disciplines-grid {
+        grid-template-columns: 1fr;
+      }
+      .discipline-item,
+      .discipline-item:nth-child(even) {
+        padding: 26px 0;
+        border-left: 0;
+      }
+    }
+    @media (max-width: 820px) {
+      .nav-desktop { display: none; }
+      .menu-toggle { display: inline-flex; }
+      .access-bar-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+    }
+    @media (max-width: 540px) {
+      .brand-name { font-size: 1.08rem; }
+      .brand-sub { font-size: 0.66rem; }
+      .hero-actions { flex-direction: column; }
+      .hero-actions .btn { width: 100%; }
+      .coord-row {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu" class="skip-link">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#accueil" class="brand" aria-label="Cabinet dentaire du Dr Janin — Accueil">
+        <svg class="brand-monogram" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M8 22C8 11.5 15.2 4 24 4C32.8 4 40 11.5 40 22V42H8V22Z" stroke="#264348" stroke-width="1.5"/>
+          <path d="M12 22.5C12 14.3 17.4 8 24 8C30.6 8 36 14.3 36 22.5V38H12V22.5Z" stroke="#6A8A82" stroke-width="1"/>
+          <text x="24" y="29" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="16" font-weight="600" fill="#264348" letter-spacing="1">DJ</text>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Cabinet dentaire du Dr Janin</span>
+          <span class="brand-sub">Chirurgien-Dentiste · Monaco</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#soins">Soins</a></li>
+          <li><a href="#equipe">Praticiens</a></li>
+          <li><a href="#conseils">Prévention</a></li>
+          <li><a href="#contact">Contact &amp; Accès</a></li>
+        </ul>
+        <a href="tel:+37793304608" class="btn btn-primary btn-sm">+377 93 30 46 08</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+        aria-label="Ouvrir le menu de navigation"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-label="Menu mobile">
+      <ul>
+        <li><a href="#soins">Nos soins dentaires</a></li>
+        <li><a href="#equipe">Équipe de praticiens</a></li>
+        <li><a href="#conseils">Fiches conseils &amp; prévention</a></li>
+        <li><a href="#contact">Contact, horaires &amp; accès</a></li>
+      </ul>
+      <div class="mobile-actions">
+        <a href="tel:+37793304608" class="btn btn-primary">Appeler : +377 93 30 46 08</a>
+        <a href="mailto:r.janin@gmail.com" class="btn btn-outline">r.janin@gmail.com</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- Hero -->
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Principauté de Monaco · Boulevard Princesse Charlotte</span>
+          <h1>Cabinet dentaire du Dr&nbsp;Janin</h1>
+          <p class="hero-lead">
+            Une approche sereine et attentive de la santé bucco-dentaire à Monaco : prévention, soins conservateurs, parodontologie, implantologie, prothèses et dentisterie esthétique, au service de toute la famille.
+          </p>
+          <div class="hero-actions">
+            <a href="tel:+37793304608" class="btn btn-primary">Appeler le cabinet</a>
+            <a href="#soins" class="btn btn-outline">Découvrir nos soins</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Informations essentielles du cabinet">
+          <svg class="hero-emblem" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="60" cy="60" r="56" stroke="#E0DDD4" stroke-width="1"/>
+            <path d="M28 58C28 38.1 42.3 22 60 22C77.7 22 92 38.1 92 58V92H28V58Z" stroke="#6A8A82" stroke-width="1.2"/>
+            <line x1="60" y1="30" x2="60" y2="86" stroke="#E0DDD4" stroke-width="1"/>
+            <text x="60" y="69" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="30" font-weight="600" fill="#264348" letter-spacing="2">DJ</text>
+          </svg>
+          <p class="hero-panel-title">26 bis Bd Princesse Charlotte</p>
+          <p class="hero-panel-text">98000 Monaco · Du lundi au vendredi sur rendez-vous</p>
+          <div class="hero-panel-meta">
+            <strong>09:00 – 13:00 &amp; 14:00 – 19:00</strong>
+            <span>Urgences dentaires accueillies sur appel préalable</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Access Ribbon -->
+    <div class="access-bar">
+      <div class="container access-bar-grid">
+        <div class="access-bar-item">
+          <span class="access-bar-label">Adresse</span>
+          <span class="access-bar-val">26 bis Boulevard Princesse Charlotte, 98000 Monaco</span>
+        </div>
+        <div class="access-bar-item">
+          <span class="access-bar-label">Téléphone</span>
+          <span class="access-bar-val"><a href="tel:+37793304608">+377 93 30 46 08</a></span>
+        </div>
+        <div class="access-bar-item">
+          <span class="access-bar-label">E-mail</span>
+          <span class="access-bar-val"><a href="mailto:r.janin@gmail.com">r.janin@gmail.com</a></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Disciplines / Soins -->
+    <section id="soins" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Nos disciplines</span>
+          <h2>Soins complets et accompagnement personnalisé</h2>
+          <p>Du suivi préventif de l'enfant aux réhabilitations implantaires et esthétiques, chaque plan de traitement est expliqué avec clarté dans le respect des règles d'hygiène et d'asepsie.</p>
+        </div>
+
+        <div class="disciplines-grid">
+          <article class="discipline-item">
+            <span class="discipline-num">01</span>
+            <div>
+              <h3>Soins, hygiène &amp; prévention</h3>
+              <p>Traitement des caries, traitement endodontique (dévitalisation), hygiène et brossage, ainsi que prévention chez l'enfant par scellement des sillons.</p>
+            </div>
+          </article>
+
+          <article class="discipline-item">
+            <span class="discipline-num">02</span>
+            <div>
+              <h3>Traitement des gencives</h3>
+              <p>Prise en charge préventive et thérapeutique des pathologies gingivales et du tissu de soutien afin de préserver la santé durable de votre dentition.</p>
+            </div>
+          </article>
+
+          <article class="discipline-item">
+            <span class="discipline-num">03</span>
+            <div>
+              <h3>Prothèses dentaires</h3>
+              <p>Restaurations sur mesure : inlay/onlay, remplacement d'amalgame, bridge, couronne sur implant dentaire et stabilisation de prothèse sur 4 implants.</p>
+            </div>
+          </article>
+
+          <article class="discipline-item">
+            <span class="discipline-num">04</span>
+            <div>
+              <h3>Implants dentaires</h3>
+              <p>Solutions implantaires adaptées à chaque situation clinique : pose d'implant simple, comblement de sinus par abord crestal et régénération osseuse.</p>
+            </div>
+          </article>
+
+          <article class="discipline-item">
+            <span class="discipline-num">05</span>
+            <div>
+              <h3>Dentisterie esthétique</h3>
+              <p>Harmonisation naturelle du sourire grâce aux facettes dentaires et à l'éclaircissement ambulatoire, réalisés après un bilan complet.</p>
+            </div>
+          </article>
+
+          <article class="discipline-item">
+            <span class="discipline-num">06</span>
+            <div>
+              <h3>Urgences dentaires &amp; sommeil</h3>
+              <p>Accueil des urgences dentaires sur appel au cabinet et prise en charge du ronflement ou de l'apnée du sommeil par orthèse d'avancée mandibulaire (en collaboration avec pneumologues et ORL).</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Practitioners -->
+    <section id="equipe" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Les praticiens</span>
+          <h2>Une équipe dédiée à votre suivi</h2>
+          <p>Trois chirurgiens-dentistes exercent au cabinet du 26 bis Boulevard Princesse Charlotte à Monaco.</p>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card">
+            <span class="team-monogram" aria-hidden="true">RJ</span>
+            <span class="team-role">Chirurgien-Dentiste</span>
+            <h3>Dr Rémy Janin</h3>
+            <ul>
+              <li>Docteur en chirurgie dentaire</li>
+              <li>Diplômé de la faculté dentaire de Nancy</li>
+              <li>DU d'implantologie prothétique</li>
+              <li>Membre de l'Association Française d'Implantologie</li>
+            </ul>
+          </article>
+
+          <article class="team-card">
+            <span class="team-monogram" aria-hidden="true">FS</span>
+            <span class="team-role">Collaborateur</span>
+            <h3>Dr Frederic Sebag</h3>
+            <ul>
+              <li>Docteur en chirurgie dentaire</li>
+              <li>Diplômé de l'Université libre de Bruxelles</li>
+              <li>DU en implantologie</li>
+            </ul>
+          </article>
+
+          <article class="team-card">
+            <span class="team-monogram" aria-hidden="true">AL</span>
+            <span class="team-role">Chirurgien-Dentiste</span>
+            <h3>Dr Alejandra Lasser</h3>
+            <ul>
+              <li>Docteur en chirurgie dentaire</li>
+              <li>Esthétique dentaire</li>
+              <li>Réhabilitation dentaire &amp; éclaircissement</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fiches conseils (3 real 600x400 articles) -->
+    <section id="conseils" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Information patient</span>
+          <h2>Fiches conseils &amp; prévention</h2>
+          <p>Des repères simples pour mieux comprendre votre santé bucco-dentaire et celle de vos enfants.</p>
+        </div>
+
+        <div class="articles-grid">
+          <article class="article-card">
+            <div class="article-media">
+              <img
+                src="https://files.sbcdnsb.com/images/cRMY4pZo2pkObIHS1Lvi_Q/content/1740649187/4914284/600/7f859216e87e3e2f48d220241214-86983-7yqiny.jpeg"
+                alt="Enfant présentant une maquette dentaire pour illustrer la prévention bucco-dentaire"
+                width="600"
+                height="400"
+                loading="lazy"
+              >
+            </div>
+            <div class="article-body">
+              <span class="article-tag">Anatomie dentaire</span>
+              <h3>La dent : composition, forme et fonction</h3>
+              <p>Chez l'enfant, la dentition compte 20 dents de lait dès 30 mois environ. La dentition définitive de l'adulte réunit 32 dents : incisives, canines, prémolaires et molaires.</p>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <div class="article-media">
+              <img
+                src="https://files.sbcdnsb.com/images/cRMY4pZo2pkObIHS1Lvi_Q/content/1740649199/4914389/600/9aa659b1a969813c810320241214-86983-gbs2m6.jpeg"
+                alt="Adulte présentant des signes de fatigue au réveil évoquant l'apnée du sommeil"
+                width="600"
+                height="400"
+                loading="lazy"
+              >
+            </div>
+            <div class="article-body">
+              <span class="article-tag">Sommeil &amp; santé</span>
+              <h3>Syndrome d'apnées obstructives du sommeil (SAOS)</h3>
+              <p>Affectant entre 5 et 15 % des adultes, le SAOS peut être pris en charge après dépistage par une orthèse d'avancée mandibulaire sur mesure, en lien avec les médecins spécialistes.</p>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <div class="article-media">
+              <img
+                src="https://files.sbcdnsb.com/images/cRMY4pZo2pkObIHS1Lvi_Q/content/1740649166/4913967/600/e353206eb54c1c48dc7820241214-86983-1dsslbm.jpeg"
+                alt="Jeune garçon souriant lors d'un examen dentaire préventif"
+                width="600"
+                height="400"
+                loading="lazy"
+              >
+            </div>
+            <div class="article-body">
+              <span class="article-tag">Prévention enfant</span>
+              <h3>Le scellement des sillons</h3>
+              <p>Geste totalement indolore et sans anesthésie, le scellement consiste à appliquer une résine fluorée dans les sillons des molaires permanentes après évaluation du Risque Carieux Individuel.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Horaires -->
+    <section id="contact" class="section section-white">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <span class="eyebrow">Rendez-vous &amp; accès</span>
+            <h2>Contacter le cabinet à Monaco</h2>
+            <p>
+              Pour toute demande de consultation, de bilan esthétique ou d'urgence dentaire, notre secrétariat vous répond par téléphone ou par e-mail aux horaires d'ouverture du cabinet.
+            </p>
+            <div class="hero-actions">
+              <a href="tel:+37793304608" class="btn btn-primary">+377 93 30 46 08</a>
+              <a href="mailto:r.janin@gmail.com" class="btn btn-outline">Écrire au cabinet</a>
+            </div>
+          </div>
+
+          <div>
+            <table class="hours-table">
+              <caption class="skip-link">Horaires d'ouverture du Cabinet dentaire du Dr Janin</caption>
+              <tbody>
+                <tr>
+                  <th scope="row">Lundi – Vendredi (matin)</th>
+                  <td>09:00 – 13:00</td>
+                </tr>
+                <tr>
+                  <th scope="row">Lundi – Vendredi (après-midi)</th>
+                  <td>14:00 – 19:00</td>
+                </tr>
+                <tr>
+                  <th scope="row">Samedi &amp; Dimanche</th>
+                  <td>Fermé</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="coord-list">
+              <div class="coord-row">
+                <strong>Adresse</strong>
+                <span>26 bis Bd Princesse Charlotte, 98000 Monaco</span>
+              </div>
+              <div class="coord-row">
+                <strong>Téléphone</strong>
+                <a href="tel:+37793304608">+377 93 30 46 08</a>
+              </div>
+              <div class="coord-row">
+                <strong>E-mail</strong>
+                <a href="mailto:r.janin@gmail.com">r.janin@gmail.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <p class="footer-brand-name">Cabinet dentaire du Dr Janin</p>
+          <p class="footer-text">26 bis Boulevard Princesse Charlotte, 98000 Monaco · +377 93 30 46 08</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#soins">Soins</a></li>
+          <li><a href="#equipe">Praticiens</a></li>
+          <li><a href="#conseils">Prévention</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Cabinet dentaire du Dr Janin</span>
+        <span>Principauté de Monaco · Code de déontologie du Chirurgien-Dentiste</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.menu-toggle');
+      var drawer = document.getElementById('mobile-drawer');
+      if (!btn || !drawer) return;
+      function closeMenu() {
+        drawer.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+        btn.setAttribute('aria-label', 'Ouvrir le menu de navigation');
+      }
+      btn.addEventListener('click', function () {
+        var open = drawer.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Fermer le menu de navigation' : 'Ouvrir le menu de navigation');
+      });
+      drawer.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeMenu();
+      });
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="cabinet-dentaire-du-dr-janin-monaco" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=cabinet-dentaire-du-dr-janin-monaco" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Cabinet dentaire du Dr Janin", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=cabinet-dentaire-du-dr-janin-monaco", "slug": "cabinet-dentaire-du-dr-janin-monaco"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

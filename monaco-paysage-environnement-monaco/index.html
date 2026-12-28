@@ -1,0 +1,1452 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monaco Paysage Environnement — Conception, création &amp; entretien de jardins à Monaco</title>
+  <meta name="description" content="Monaco Paysage Environnement conçoit, crée et entretient des jardins et aménagements paysagers sur mesure pour particuliers et professionnels à Monaco et sur la Côte d'Azur.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400%3B500%3B600&family=Lora:wght@500%3B600%3B700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Monaco Paysage Environnement",
+    "description": "Monaco Paysage Environnement — création, conception et entretien de jardins et aménagements paysagers à Monaco et sur la Côte d'Azur.",
+    "url": "https://www.paysage-environnement.fr/",
+    "telephone": "+377 99 92 09 51",
+    "email": "contact@mpe.mc",
+    "logo": "https://www.paysage-environnement.fr/templates/captain/img/interface/logo.png",
+    "image": "https://media.jalis.pro/images/da91fc07-1b22-4ee3-8c26-558731efd99f/large.webp",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "27/29 Avenue des Papalins",
+      "postalCode": "98000",
+      "addressLocality": "Monaco",
+      "addressCountry": "MC"
+    },
+    "areaServed": [
+      "Monaco",
+      "Côte d'Azur",
+      "Alpes-Maritimes",
+      "Nice",
+      "Antibes",
+      "Èze"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --sand: #F6F3EC;
+      --sand-deep: #EAE4D7;
+      --cream: #FAF8F4;
+      --white: #FFFFFF;
+      --cypress: #1E3A2F;
+      --cypress-deep: #152B22;
+      --terracotta: #B06241;
+      --terracotta-text: #8F4A2D;
+      --ink: #222B26;
+      --muted: #4D5952;
+      --line: rgba(30, 58, 47, 0.14);
+      --line-light: rgba(255, 255, 255, 0.18);
+      --font-serif: "Lora", Georgia, "Times New Roman", serif;
+      --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --radius: 14px;
+      --radius-sm: 6px;
+      --container: min(1220px, 100% - 2.5rem);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1.02rem;
+      line-height: 1.65;
+      color: var(--ink);
+      background: var(--sand);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--cypress);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: var(--container);
+      margin-inline: auto;
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100%;
+      inset-inline-start: 1rem;
+      background: var(--cypress);
+      color: var(--white);
+      padding: 0.6rem 1rem;
+      border-radius: var(--radius-sm);
+      z-index: 1000;
+    }
+    .skip-link:focus {
+      inset-block-start: 1rem;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(246, 243, 236, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 4.9rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.85rem;
+      flex-shrink: 0;
+    }
+
+    .brand img {
+      height: 40px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .brand-sep {
+      width: 1px;
+      height: 28px;
+      background: var(--line);
+    }
+
+    .brand-copy {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--cypress);
+      white-space: nowrap;
+    }
+
+    .brand-loc {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--terracotta-text);
+    }
+
+    .nav-toggle {
+      display: none;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.48rem 0.85rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--cypress);
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 1.65rem;
+    }
+
+    .site-nav a.nav-link {
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--cypress);
+      white-space: nowrap;
+      transition: color 0.2s var(--ease);
+    }
+
+    .site-nav a.nav-link:hover {
+      color: var(--terracotta-text);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.78rem 1.5rem;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.94rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.22s var(--ease), color 0.22s var(--ease), border-color 0.22s var(--ease);
+    }
+
+    .btn-cypress {
+      background: var(--cypress);
+      color: var(--white);
+    }
+
+    .btn-cypress:hover {
+      background: var(--cypress-deep);
+    }
+
+    .btn-terracotta {
+      background: var(--terracotta-text);
+      color: var(--white);
+    }
+
+    .btn-terracotta:hover {
+      background: #773B23;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--cypress);
+      border-color: var(--cypress);
+    }
+
+    .btn-outline:hover {
+      background: var(--cypress);
+      color: var(--white);
+    }
+
+    /* Centered Editorial Hero */
+    .hero {
+      padding-block: clamp(2.1rem, 3.8vw, 3.2rem) clamp(2rem, 3.5vw, 3rem);
+      text-align: center;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--terracotta-text);
+      margin-bottom: 1.15rem;
+    }
+
+    .hero-eyebrow::before,
+    .hero-eyebrow::after {
+      content: "";
+      width: 20px;
+      height: 1px;
+      background: var(--terracotta);
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.15rem, 4.4vw, 3.65rem);
+      font-weight: 600;
+      line-height: 1.14;
+      letter-spacing: -0.015em;
+      color: var(--cypress);
+      max-width: 19ch;
+      margin: 0 auto 1.2rem;
+    }
+
+    .hero-lead {
+      font-size: clamp(1.02rem, 1.4vw, 1.16rem);
+      color: var(--muted);
+      max-width: 58ch;
+      margin: 0 auto 1.9rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-bottom: clamp(2.25rem, 4vw, 3.25rem);
+    }
+
+    .hero-stage {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+      background: var(--sand-deep);
+      box-shadow: 0 28px 70px rgba(30, 58, 47, 0.16);
+      border: 1px solid var(--line);
+    }
+
+    .hero-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-stage-caption {
+      position: absolute;
+      inset-inline-start: 1.25rem;
+      inset-block-end: 1.25rem;
+      background: rgba(246, 243, 236, 0.94);
+      backdrop-filter: blur(8px);
+      color: var(--cypress);
+      padding: 0.7rem 1.1rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line);
+      text-align: left;
+      font-size: 0.86rem;
+      line-height: 1.35;
+    }
+
+    .hero-stage-caption strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 0.96rem;
+      font-weight: 600;
+    }
+
+    /* Sections */
+    .section {
+      padding-block: clamp(3.75rem, 6.5vw, 6rem);
+    }
+
+    .section-cream {
+      background: var(--cream);
+      border-block: 1px solid var(--line);
+    }
+
+    .section-cypress {
+      background: var(--cypress);
+      color: var(--white);
+    }
+
+    .kicker {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--terracotta-text);
+      margin-bottom: 0.55rem;
+    }
+
+    .section-cypress .kicker {
+      color: #E7B39C;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem, 3.1vw, 2.55rem);
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--cypress);
+      margin: 0 0 0.85rem;
+    }
+
+    .section-cypress .section-title {
+      color: var(--white);
+    }
+
+    .section-desc {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.01rem;
+      max-width: 58ch;
+    }
+
+    .section-cypress .section-desc {
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    /* Story split */
+    .story-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: clamp(2.25rem, 5vw, 4.25rem);
+      align-items: center;
+    }
+
+    .story-photo {
+      border-radius: var(--radius);
+      overflow: hidden;
+      aspect-ratio: 1024 / 839;
+      background: var(--sand-deep);
+      border: 1px solid var(--line);
+      box-shadow: 0 22px 48px rgba(30, 58, 47, 0.11);
+    }
+
+    .story-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+
+    .facts-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .fact-num {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 600;
+      color: var(--cypress);
+      line-height: 1.15;
+    }
+
+    .fact-lbl {
+      display: block;
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-top: 0.25rem;
+    }
+
+    /* Panorama band */
+    .panorama-section {
+      padding-block: 0;
+      background: var(--sand);
+    }
+
+    .panorama-frame {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      aspect-ratio: 1920 / 935;
+      min-height: 240px;
+      border: 1px solid var(--line);
+      background: var(--cypress-deep);
+    }
+
+    .panorama-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .panorama-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(21, 43, 34, 0) 45%, rgba(21, 43, 34, 0.82) 100%);
+      display: flex;
+      align-items: flex-end;
+      padding: clamp(1.25rem, 3vw, 2.5rem);
+      color: var(--white);
+    }
+
+    .panorama-overlay p {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(1.15rem, 2.2vw, 1.75rem);
+      font-weight: 500;
+      max-width: 34ch;
+      line-height: 1.3;
+    }
+
+    /* Dual Audience Showcase */
+    .dual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin-top: 2.75rem;
+    }
+
+    .audience-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .audience-media {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: var(--sand-deep);
+    }
+
+    .audience-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .audience-body {
+      padding: 1.85rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .audience-body h3 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      color: var(--cypress);
+      margin: 0 0 0.65rem;
+    }
+
+    .audience-body > p {
+      margin: 0 0 1.25rem;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .check-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .check-list li {
+      padding-block: 0.68rem;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.94rem;
+      color: var(--ink);
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+    }
+
+    .check-list svg {
+      flex-shrink: 0;
+      margin-top: 0.25rem;
+      color: var(--terracotta-text);
+    }
+
+    .pro-refs {
+      margin-top: auto;
+      padding-top: 1.35rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .pro-refs strong {
+      color: var(--cypress);
+    }
+
+    /* Technique cypress grid */
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1.15rem;
+      margin-top: 2.5rem;
+    }
+
+    .tech-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--line-light);
+      border-radius: var(--radius-sm);
+      padding: 1.35rem 1.2rem;
+    }
+
+    .tech-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      background: rgba(176, 98, 65, 0.28);
+      color: #F4C4AE;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0.85rem;
+    }
+
+    .tech-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--white);
+      margin: 0 0 0.45rem;
+      line-height: 1.3;
+    }
+
+    .tech-card p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    /* Exotic & savoir-faire note */
+    .botanical-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 2rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--line-light);
+    }
+
+    .botanical-pill {
+      font-size: 0.84rem;
+      padding: 0.34rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: clamp(2.25rem, 5vw, 4.25rem);
+      align-items: start;
+    }
+
+    .info-cards {
+      margin-top: 1.75rem;
+      display: grid;
+      gap: 0.95rem;
+    }
+
+    .info-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 1.15rem 1.35rem;
+    }
+
+    .info-card.secondary {
+      background: transparent;
+      border-style: dashed;
+    }
+
+    .info-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--terracotta-text);
+      margin-bottom: 0.25rem;
+      display: block;
+    }
+
+    .info-card strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      color: var(--cypress);
+      margin-bottom: 0.2rem;
+    }
+
+    .info-card a {
+      color: var(--cypress);
+      font-weight: 600;
+    }
+
+    .info-card a:hover {
+      color: var(--terracotta-text);
+      text-decoration: underline;
+    }
+
+    .form-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: clamp(1.75rem, 3vw, 2.4rem);
+      box-shadow: 0 20px 50px rgba(30, 58, 47, 0.06);
+    }
+
+    .form-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      color: var(--cypress);
+      margin: 0 0 0.35rem;
+    }
+
+    .form-card > p {
+      margin: 0 0 1.4rem;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.9rem;
+    }
+
+    .field {
+      margin-bottom: 0.95rem;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--cypress);
+      margin-bottom: 0.3rem;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 0.72rem 0.85rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      background: var(--cream);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 0.96rem;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--cypress);
+      background: var(--white);
+    }
+
+    .field textarea {
+      min-height: 108px;
+      resize: vertical;
+    }
+
+    .form-status {
+      margin-top: 0.75rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--terracotta-text);
+      min-height: 1.2rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--cypress);
+      color: rgba(255, 255, 255, 0.88);
+      padding-block: 3.25rem 2rem;
+      border-top: 3px solid var(--terracotta);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 2.25rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .footer-logo-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      background: var(--sand);
+      color: var(--cypress);
+      padding: 0.5rem 0.9rem;
+      border-radius: var(--radius-sm);
+      margin-bottom: 0.9rem;
+    }
+
+    .footer-logo-pill img {
+      height: 32px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .footer-col h4 {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      color: var(--white);
+      margin: 0 0 0.8rem;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .footer-col li {
+      margin-bottom: 0.42rem;
+      font-size: 0.92rem;
+    }
+
+    .footer-col a:hover {
+      color: #F4C4AE;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 1.35rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.76);
+    }
+
+    /* Responsive */
+    @media (max-width: 1080px) {
+      .tech-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 960px) {
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .site-nav {
+        display: none;
+        position: absolute;
+        inset-inline: 0;
+        inset-block-start: 100%;
+        background: var(--cream);
+        border-bottom: 1px solid var(--line);
+        padding: 1.25rem 1.25rem 1.5rem;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.8rem;
+        box-shadow: 0 18px 36px rgba(30, 58, 47, 0.12);
+      }
+
+      .site-nav.is-open {
+        display: flex;
+      }
+
+      .site-nav a.nav-link {
+        padding-block: 0.45rem;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .story-grid,
+      .dual-grid,
+      .contact-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        width: min(100% - 1.5rem, 1220px);
+      }
+
+      .brand {
+        flex-shrink: 1;
+        min-width: 0;
+        gap: 0.55rem;
+      }
+
+      .brand img {
+        height: 30px;
+      }
+
+      .brand-sep,
+      .brand-loc {
+        display: none;
+      }
+
+      .brand-name {
+        font-size: 0.78rem;
+        line-height: 1.15;
+        white-space: normal;
+      }
+
+      .nav-toggle {
+        flex-shrink: 0;
+        padding: 0.44rem 0.72rem;
+        font-size: 0.84rem;
+      }
+
+      .hero-stage-caption {
+        position: static;
+        border: 0;
+        border-top: 1px solid var(--line);
+        border-radius: 0;
+      }
+
+      .panorama-section {
+        overflow-x: clip;
+      }
+
+      .panorama-frame {
+        aspect-ratio: 4 / 3;
+        min-height: 0;
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .hero-stage {
+        aspect-ratio: auto;
+      }
+
+      .hero-stage img {
+        aspect-ratio: 4 / 3;
+      }
+
+      .facts-row,
+      .tech-grid,
+      .field-row {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="Monaco Paysage Environnement — Accueil">
+        <img src="https://www.paysage-environnement.fr/templates/captain/img/interface/logo.png" alt="Logo Monaco Paysage Environnement" width="82" height="40">
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-copy">
+          <span class="brand-name">Monaco Paysage Environnement</span>
+          <span class="brand-loc">Fontvieille &middot; Monaco</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" id="nav-toggle">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+        <span>Menu</span>
+      </button>
+
+      <nav class="site-nav" id="main-nav" aria-label="Navigation principale">
+        <a class="nav-link" href="#maison">La maison</a>
+        <a class="nav-link" href="#prestations">Prestations</a>
+        <a class="nav-link" href="#technique">Savoir-faire</a>
+        <a class="btn btn-cypress" href="#contact">Nous contacter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" id="accueil">
+      <div class="container">
+        <span class="hero-eyebrow">Fontvieille &middot; Principauté de Monaco</span>
+        <h1>L'art du jardin méditerranéen à Monaco et sur la Côte d'Azur</h1>
+        <p class="hero-lead">
+          Monaco Paysage Environnement conçoit, réalise et entretient des jardins et aménagements paysagers sur mesure pour particuliers et professionnels, du premier croquis au suivi horticole.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-terracotta" href="#contact">Demander une étude paysagère</a>
+          <a class="btn btn-outline" href="tel:+37799920951">+377 99 92 09 51</a>
+        </div>
+
+        <div class="hero-stage">
+          <img
+            src="https://media.jalis.pro/images/da91fc07-1b22-4ee3-8c26-558731efd99f/large.webp"
+            alt="Aménagement paysager contemporain méditerranéen face à la mer à Monaco"
+            width="1920"
+            height="1440"
+            fetchpriority="high"
+          >
+          <div class="hero-stage-caption">
+            <strong>Monaco Paysage Environnement</strong>
+            27/29 Avenue des Papalins, 98000 Monaco
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="maison">
+      <div class="container story-grid">
+        <div class="story-photo">
+          <img
+            src="https://media.jalis.pro/images/5ef74be6-87b8-4d9b-87d9-3521a5ebd28e/medium.webp"
+            alt="Paysagiste de Monaco Paysage Environnement entretenant une terrasse végétalisée face à la mer à Monaco"
+            width="1024"
+            height="839"
+            loading="lazy"
+          >
+        </div>
+
+        <div>
+          <span class="kicker">Histoire &amp; équipe</span>
+          <h2 class="section-title">Un accompagnement passionné, du sol au végétal</h2>
+          <p class="section-desc">
+            Fondée en 2007 par Patrick Jacob (diplômé du Campus Vert d'Azur d'Antibes, BEPA aménagement de l'espace et BTSA Aménagement paysager), rejoint en 2012 par son associé Daniel Veyssi, la structure unit les équipes françaises et monégasques de Nice à Monaco.
+          </p>
+          <p class="section-desc" style="margin-top:0.85rem;">
+            Chaque intervention conjugue maîtrise botanique, respect du monde végétal et exigence technique — qu'il s'agisse d'un jardin exotique de villa, d'une terrasse suspendue en Principauté ou d'un espace vert de copropriété.
+          </p>
+
+          <div class="facts-row">
+            <div>
+              <span class="fact-num">2007</span>
+              <span class="fact-lbl">Création de l'entreprise</span>
+            </div>
+            <div>
+              <span class="fact-num">32</span>
+              <span class="fact-lbl">Collaborateurs formés au paysage</span>
+            </div>
+            <div>
+              <span class="fact-num">9 000 m&sup2;</span>
+              <span class="fact-lbl">Dépôt logistique (Nice Saint-Isidore)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panorama-section" aria-label="Panorama paysager Monte-Carlo">
+      <div class="container">
+        <div class="panorama-frame">
+          <img
+            src="https://media.jalis.pro/images/ed6c86c4-c242-4932-8a7f-6ef23b45a6bb/large.webp"
+            alt="Perspective sur les jardins fleuris et pelouses face au Casino de Monte-Carlo à Monaco"
+            width="1920"
+            height="935"
+            loading="lazy"
+          >
+          <div class="panorama-overlay">
+            <p>Un rayonnement de la Principauté de Monaco à Antibes et l'arrière-pays niçois.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cream" id="prestations">
+      <div class="container">
+        <span class="kicker">Particuliers &amp; Professionnels</span>
+        <h2 class="section-title">Des jardins pensés pour durer sur la Riviera</h2>
+        <p class="section-desc">
+          De la conception sur plan et photomontage réaliste jusqu'à l'entretien raisonné tout au long de l'année.
+        </p>
+
+        <div class="dual-grid">
+          <article class="audience-card">
+            <div class="audience-media">
+              <img
+                src="https://media.jalis.pro/images/451dee7d-2c78-412d-bf7a-febbfb3029c9/medium.webp"
+                alt="Jardin privé arboré avec pelouse soignée et espace repas en bois"
+                width="1024"
+                height="768"
+                loading="lazy"
+              >
+            </div>
+            <div class="audience-body">
+              <h3>Particuliers &amp; villas</h3>
+              <p>Conception et réalisation de jardins exotiques, à la française ou à l'anglaise adaptés à votre mode de vie et à votre microclimat.</p>
+              <ul class="check-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Conception avec carnets de détails et photomontages réalistes</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Platelages bois, murets en pierre sèche, allées travertin &amp; bassins</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Arrosage automatique économe en eau &amp; éclairage paysager LED</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Entretien régulier, taille de haies, élagage et gestion différenciée</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="audience-card">
+            <div class="audience-body" style="padding-top:2rem;">
+              <span class="kicker">Syndics, hôtellerie &amp; collectivités</span>
+              <h3>Professionnels &amp; projets d'exception</h3>
+              <p>Accompagnement complet des copropriétés, résidences de prestige, établissements hôteliers et projets immobiliers en Principauté et sur la Côte d'Azur.</p>
+              <ul class="check-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Études techniques et plans d'aménagements paysagers</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Création d'espaces verts, jardins sur dalle et bandes stériles</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Transplantation de grands végétaux et sujets d'exception</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Débroussaillement, remise en état et mise aux normes anti-incendie</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Stabilisation de talus, soutènement bois, fascines et gabions</span>
+                </li>
+              </ul>
+              <p class="pro-refs">
+                <strong>Interventions citées sur le site :</strong> Café de Paris / restaurant Amazonico (Monaco), Le Palais Honoria (Monaco), platelage du jardin-école au Festival des Jardins de la Côte d'Azur.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cypress" id="technique">
+      <div class="container">
+        <span class="kicker">Nos 5 métiers clés</span>
+        <h2 class="section-title">La technique au service du paysage</h2>
+        <p class="section-desc">
+          Des solutions maîtrisées de l'esquisse à la mise en forme de terrains complexes, dans le respect durable des végétaux et des sols méditerranéens.
+        </p>
+
+        <div class="tech-grid">
+          <article class="tech-card">
+            <span class="tech-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20V10"></path><path d="M12 14c-4 0-6-3-6-7 4 0 6 3 6 7Z"></path><path d="M12 11c4 0 6-3 6-7-4 0-6 3-6 7Z"></path></svg>
+            </span>
+            <h3>Conception de jardins</h3>
+            <p>Plans sur mesure, choix botaniques adaptés et carnets de détails pour particuliers.</p>
+          </article>
+
+          <article class="tech-card">
+            <span class="tech-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18M9 21V9"></path></svg>
+            </span>
+            <h3>Création paysagère</h3>
+            <p>Plantations exotiques ou méditerranéennes, platelages bois, pierre sèche et arrosage.</p>
+          </article>
+
+          <article class="tech-card">
+            <span class="tech-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14"></path><path d="M12 5v14"></path><circle cx="12" cy="12" r="9"></circle></svg>
+            </span>
+            <h3>Entretien des espaces verts</h3>
+            <p>Suivi saisonnier, taille raisonnée, élagage, tonte et soin des massifs.</p>
+          </article>
+
+          <article class="tech-card">
+            <span class="tech-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18"></path><path d="M5 21V7l7-4 7 4v14"></path></svg>
+            </span>
+            <h3>Études professionnels</h3>
+            <p>Aménagements paysagers de copropriétés, résidences, hôtels et chantiers immobiliers.</p>
+          </article>
+
+          <article class="tech-card">
+            <span class="tech-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 8-8"></path><path d="M17 7h4v4"></path></svg>
+            </span>
+            <h3>Débroussaillement &amp; terrains</h3>
+            <p>Mise en forme de parcelle, broyage mécanique, talus et conformité anti-incendie.</p>
+          </article>
+        </div>
+
+        <div class="botanical-strip" aria-label="Styles et essences travaillées">
+          <span class="botanical-pill">Jardins exotiques</span>
+          <span class="botanical-pill">Jardins à la française</span>
+          <span class="botanical-pill">Jardins à l'anglaise</span>
+          <span class="botanical-pill">Palmiers &amp; essences méditerranéennes</span>
+          <span class="botanical-pill">Goutte-à-goutte &amp; gestion de l'eau</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <span class="kicker">Contact &amp; étude</span>
+          <h2 class="section-title">Échanger avec notre équipe à Monaco</h2>
+          <p class="section-desc">
+            Parlez-nous de votre jardin, terrasse, copropriété ou projet d'aménagement sur la Principauté et la Côte d'Azur.
+          </p>
+
+          <div class="info-cards">
+            <div class="info-card">
+              <span class="info-label">Principauté de Monaco</span>
+              <strong>Monaco Paysage Environnement</strong>
+              <p style="margin:0 0 0.45rem; color:var(--muted); font-size:0.95rem;">27/29 Avenue des Papalins, 98000 Monaco</p>
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem 1.25rem;">
+                <a href="tel:+37799920951">+377 99 92 09 51</a>
+                <a href="mailto:contact@mpe.mc">contact@mpe.mc</a>
+              </div>
+            </div>
+
+            <div class="info-card secondary">
+              <span class="info-label">Antenne Alpes-Maritimes</span>
+              <strong>Nice Paysage Environnement</strong>
+              <p style="margin:0; color:var(--muted); font-size:0.9rem;">492 boulevard du Mercantour, 06200 Nice</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3>Demande de devis paysager</h3>
+          <p>Votre messagerie s'ouvrira avec votre message pré-rempli vers contact@mpe.mc.</p>
+          <form id="mpe-form">
+            <div class="field-row">
+              <div class="field">
+                <label for="m-nom">Nom *</label>
+                <input type="text" id="m-nom" name="nom" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="m-tel">Téléphone *</label>
+                <input type="tel" id="m-tel" name="telephone" autocomplete="tel" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="m-type">Nature de la demande</label>
+              <select id="m-type" name="type">
+                <option>Conception de jardin (particulier)</option>
+                <option>Création d'aménagement paysager</option>
+                <option>Entretien de jardin / espaces verts</option>
+                <option>Étude professionnelle / copropriété</option>
+                <option>Débroussaillement &amp; mise en forme de terrain</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="m-msg">Décrivez votre espace *</label>
+              <textarea id="m-msg" name="message" required placeholder="Commune (Monaco, Côte d'Azur), surface approximative, attentes..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-cypress" style="width:100%;">Préparer ma demande par e-mail</button>
+            <p class="form-status" id="m-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo-pill">
+            <img src="https://www.paysage-environnement.fr/templates/captain/img/interface/logo.png" alt="Logo Monaco Paysage Environnement" width="66" height="32">
+          </div>
+          <p style="margin:0; max-width:34ch; font-size:0.92rem;">
+            Monaco Paysage Environnement — création, conception et entretien de jardins et aménagements paysagers à Monaco et sur la Côte d'Azur.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#maison">La maison</a></li>
+            <li><a href="#prestations">Particuliers &amp; Professionnels</a></li>
+            <li><a href="#technique">Nos savoir-faire</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Coordonnées Monaco</h4>
+          <ul>
+            <li>27/29 Avenue des Papalins</li>
+            <li>98000 Monaco</li>
+            <li><a href="tel:+37799920951">+377 99 92 09 51</a></li>
+            <li><a href="mailto:contact@mpe.mc">contact@mpe.mc</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Monaco Paysage Environnement — Fontvieille, Monaco</span>
+        <span>Conception &middot; Création &middot; Entretien &middot; Côte d'Azur</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById("nav-toggle");
+      var nav = document.getElementById("main-nav");
+      if (toggle && nav) {
+        toggle.addEventListener("click", function () {
+          var open = nav.classList.toggle("is-open");
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+        nav.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            nav.classList.remove("is-open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      var form = document.getElementById("mpe-form");
+      var status = document.getElementById("m-status");
+      if (form && status) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var nom = document.getElementById("m-nom").value.trim();
+          var tel = document.getElementById("m-tel").value.trim();
+          var type = document.getElementById("m-type").value;
+          var msg = document.getElementById("m-msg").value.trim();
+          var subject = encodeURIComponent("Demande paysagère — " + type);
+          var body = encodeURIComponent(
+            "Nom : " + nom + "\nTéléphone : " + tel + "\nDemande : " + type + "\n\nProjet :\n" + msg
+          );
+          status.textContent = "Ouverture de votre messagerie vers contact@mpe.mc…";
+          window.location.href = "mailto:contact@mpe.mc?subject=" + subject + "&body=" + body;
+        });
+      }
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="monaco-paysage-environnement-monaco" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=monaco-paysage-environnement-monaco" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Monaco Paysage Environnement", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=monaco-paysage-environnement-monaco", "slug": "monaco-paysage-environnement-monaco"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

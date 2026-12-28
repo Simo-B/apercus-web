@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Groupe SMIR — Conseil immobilier, ventes &amp; locations à Monaco</title>
+  <meta name="description" content="Groupe SMIR (Agence Lorenzi · Monte Carlo Immobilier), Le Winter Palace, 4 boulevard des Moulins à Monaco. Ventes, locations, gestion locative et conseil en investissement immobilier en français, anglais, italien et russe.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400%3B700&family=DM+Sans:wght@400%3B500%3B600&display=swap">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Groupe SMIR",
+    "alternateName": "Agence Lorenzi - Monte Carlo Immobilier",
+    "description": "Conseil en investissement immobilier, ventes et locations à Monaco et sur la Côte d'Azur.",
+    "telephone": "+377 92 16 58 00",
+    "email": "info@groupesmir.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Le Winter Palace, 4 boulevard des Moulins",
+      "postalCode": "MC 98000",
+      "addressLocality": "Monaco",
+      "addressCountry": "MC"
+    },
+    "knowsLanguage": ["fr", "en", "it", "ru"],
+    "areaServed": ["Monaco", "Côte d'Azur", "International"]
+  }
+  </script>
+  <style>
+    :root {
+      --limestone: #F5F3EE;
+      --stone: #EBE7DF;
+      --ivory: #FCFBF8;
+      --slate: #1E242B;
+      --slate-soft: #28303A;
+      --burgundy: #6E2C36;
+      --burgundy-dark: #541F27;
+      --bronze: #8E734A;
+      --bronze-ink: #66502E;
+      --bronze-light: #CCB388;
+      --ink: #1E242B;
+      --muted: #505862;
+      --rule: rgba(30, 36, 43, 0.14);
+      --rule-dark: rgba(252, 251, 248, 0.15);
+      --font-display: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+      --font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      --container: min(1240px, 100% - 2.5rem);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--ink);
+      background: var(--limestone);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--burgundy);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: var(--container);
+      margin-inline: auto;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--burgundy);
+      margin: 0 0 0.9rem;
+    }
+
+    .eyebrow--light {
+      color: var(--bronze-light);
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      line-height: 1.2;
+      margin: 0;
+      letter-spacing: -0.015em;
+    }
+
+    h2 {
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+    }
+
+    h3 {
+      font-size: clamp(1.15rem, 1.6vw, 1.38rem);
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.88rem 1.75rem;
+      font-family: var(--font-body);
+      font-size: 0.84rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn--burgundy {
+      background: var(--burgundy);
+      color: var(--ivory);
+    }
+
+    .btn--burgundy:hover {
+      background: var(--burgundy-dark);
+    }
+
+    .btn--outline {
+      background: transparent;
+      color: var(--slate);
+      border-color: var(--slate);
+    }
+
+    .btn--outline:hover {
+      background: var(--slate);
+      color: var(--ivory);
+    }
+
+    .btn--outline-light {
+      background: transparent;
+      color: var(--ivory);
+      border-color: rgba(252, 251, 248, 0.5);
+    }
+
+    .btn--outline-light:hover {
+      background: var(--ivory);
+      color: var(--slate);
+    }
+
+    /* Header (light surface for dark_logo transparency) */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(252, 251, 248, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .header-inner {
+      width: var(--container);
+      margin-inline: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 78px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      height: 44px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.5rem 0.9rem;
+      background: transparent;
+      color: var(--slate);
+      border: 1px solid var(--rule);
+      font-family: var(--font-body);
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: none;
+    }
+
+    .nav-list.is-open {
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      inset: 78px 0 auto 0;
+      background: var(--ivory);
+      border-bottom: 1px solid var(--rule);
+      padding: 1.25rem 1.5rem 1.75rem;
+      gap: 0.25rem;
+      box-shadow: 0 18px 36px rgba(30, 36, 43, 0.12);
+    }
+
+    .nav-list a {
+      display: block;
+      padding: 0.7rem 0.2rem;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--slate);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .nav-list a:hover {
+      color: var(--burgundy);
+    }
+
+    .nav-cta {
+      color: var(--burgundy) !important;
+      font-weight: 600 !important;
+      border-bottom: 0 !important;
+    }
+
+    @media (min-width: 960px) {
+      .menu-toggle {
+        display: none;
+      }
+
+      .nav-list,
+      .nav-list.is-open {
+        display: flex;
+        flex-direction: row;
+        position: static;
+        background: transparent;
+        border: 0;
+        padding: 0;
+        box-shadow: none;
+        align-items: center;
+        gap: 1.75rem;
+      }
+
+      .nav-list a {
+        padding: 0.35rem 0;
+        font-size: 0.78rem;
+        border-bottom: 0;
+      }
+
+      .nav-cta {
+        padding: 0.65rem 1.25rem !important;
+        background: var(--burgundy);
+        color: var(--ivory) !important;
+      }
+
+      .nav-cta:hover {
+        background: var(--burgundy-dark);
+        color: var(--ivory) !important;
+      }
+    }
+
+    /* Architectural split hero */
+    .hero {
+      padding: clamp(3rem, 6vw, 5.25rem) 0;
+      background: var(--limestone);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2rem, 4.5vw, 4rem);
+      align-items: center;
+    }
+
+    @media (min-width: 920px) {
+      .hero-grid {
+        grid-template-columns: 1.08fr 0.92fr;
+      }
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 4.2vw, 3.35rem);
+      color: var(--slate);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-brand {
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--bronze-ink);
+      margin: 0 0 0.75rem;
+      letter-spacing: 0.04em;
+    }
+
+    .hero-lead {
+      font-size: clamp(1rem, 1.3vw, 1.1rem);
+      color: var(--muted);
+      max-width: 54ch;
+      margin: 0 0 2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .lang-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem 1rem;
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--rule);
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .lang-strip strong {
+      color: var(--slate);
+      font-weight: 600;
+    }
+
+    .hero-photo-wrap {
+      margin: 0;
+      position: relative;
+      background: var(--ivory);
+      padding: 0.75rem;
+      border: 1px solid var(--rule);
+    }
+
+    .hero-photo-wrap img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .hero-photo-wrap figcaption {
+      padding-top: 0.7rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    /* Institutional credential band */
+    .credential-band {
+      background: var(--ivory);
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      padding: 2rem 0;
+    }
+
+    .credential-inner {
+      width: var(--container);
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      align-items: flex-start;
+    }
+
+    @media (min-width: 820px) {
+      .credential-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 3rem;
+      }
+    }
+
+    .cim-badge {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .cim-badge img {
+      height: 86px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .credential-copy {
+      max-width: 64ch;
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .credential-copy strong {
+      color: var(--slate);
+    }
+
+    /* Sections */
+    .section {
+      padding: clamp(3.75rem, 7vw, 6rem) 0;
+    }
+
+    .section--slate {
+      background: var(--slate);
+      color: var(--ivory);
+    }
+
+    .section--limestone {
+      background: var(--limestone);
+    }
+
+    .section--stone {
+      background: var(--stone);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: clamp(2.25rem, 4vw, 3.25rem);
+    }
+
+    .section-head p {
+      margin: 0.9rem 0 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .section--slate .section-head p {
+      color: rgba(252, 251, 248, 0.8);
+    }
+
+    /* 4 Pillars (Deep Slate) */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1px;
+      background: rgba(252, 251, 248, 0.14);
+      border: 1px solid rgba(252, 251, 248, 0.14);
+    }
+
+    @media (min-width: 760px) {
+      .pillars-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .pillar-card {
+      background: var(--slate);
+      padding: clamp(1.75rem, 3.5vw, 2.5rem);
+    }
+
+    .pillar-num {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      color: var(--bronze-light);
+      margin-bottom: 1rem;
+    }
+
+    .pillar-card h3 {
+      color: var(--ivory);
+      margin-bottom: 0.8rem;
+    }
+
+    .pillar-card p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: rgba(252, 251, 248, 0.82);
+    }
+
+    /* Portfolio editorial categories + 3 featured photos */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin-bottom: 3.5rem;
+    }
+
+    @media (min-width: 640px) {
+      .cat-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .cat-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .cat-tile {
+      background: var(--ivory);
+      border: 1px solid var(--rule);
+      border-top: 2px solid var(--burgundy);
+      padding: 1.35rem 1.4rem;
+    }
+
+    .cat-tile strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      color: var(--slate);
+      margin-bottom: 0.35rem;
+    }
+
+    .cat-tile span {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+    }
+
+    @media (min-width: 780px) {
+      .showcase-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .showcase-card {
+      margin: 0;
+      background: var(--ivory);
+      border: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .showcase-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .showcase-body {
+      padding: 1.4rem 1.5rem 1.65rem;
+    }
+
+    .showcase-status {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--burgundy);
+      margin-bottom: 0.45rem;
+    }
+
+    .showcase-body h3 {
+      color: var(--slate);
+      margin-bottom: 0.45rem;
+    }
+
+    .showcase-body p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Living in Monaco */
+    .monaco-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 820px) {
+      .monaco-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+      }
+    }
+
+    .monaco-col {
+      background: var(--ivory);
+      border: 1px solid var(--rule);
+      padding: 1.85rem 1.75rem;
+    }
+
+    .monaco-col h3 {
+      color: var(--slate);
+      margin-bottom: 0.7rem;
+      padding-bottom: 0.7rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .monaco-col p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    /* Multilingual bar */
+    .lang-bar {
+      background: var(--ivory);
+      border-top: 1px solid var(--rule);
+      padding: 2.5rem 0;
+    }
+
+    .lang-bar-inner {
+      width: var(--container);
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 820px) {
+      .lang-bar-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .lang-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .lang-badge {
+      padding: 0.5rem 1rem;
+      border: 1px solid var(--rule);
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--slate);
+      background: var(--limestone);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2.25rem, 5vw, 4rem);
+      align-items: start;
+    }
+
+    @media (min-width: 900px) {
+      .contact-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+      }
+    }
+
+    .contact-list {
+      margin-top: 2rem;
+      border-top: 1px solid var(--rule-dark);
+    }
+
+    .contact-item {
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--rule-dark);
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--bronze-light);
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-val {
+      font-size: 1rem;
+      color: var(--ivory);
+    }
+
+    .contact-val a:hover {
+      color: var(--bronze-light);
+      text-decoration: underline;
+    }
+
+    .contact-form {
+      background: var(--slate-soft);
+      border: 1px solid var(--rule-dark);
+      padding: clamp(1.75rem, 3.5vw, 2.5rem);
+    }
+
+    .contact-form h3 {
+      color: var(--ivory);
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-form > p {
+      margin: 0 0 1.4rem;
+      font-size: 0.9rem;
+      color: rgba(252, 251, 248, 0.78);
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      margin-bottom: 1rem;
+    }
+
+    .field label {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(252, 251, 248, 0.88);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 0.75rem 0.85rem;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--ivory);
+      background: var(--slate);
+      border: 1px solid rgba(252, 251, 248, 0.24);
+    }
+
+    .form-feedback {
+      margin: 0.75rem 0 0;
+      font-size: 0.86rem;
+      color: var(--bronze-light);
+      min-height: 1.25em;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #14191E;
+      color: rgba(252, 251, 248, 0.76);
+      border-top: 1px solid var(--rule-dark);
+      padding: 2.75rem 0;
+    }
+
+    .footer-inner {
+      width: var(--container);
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.4rem;
+    }
+
+    @media (min-width: 820px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    .footer-brand strong {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      color: var(--ivory);
+      font-weight: 400;
+    }
+
+    .footer-brand span {
+      font-size: 0.78rem;
+      color: rgba(252, 251, 248, 0.68);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .footer-links a:hover {
+      color: var(--bronze-light);
+    }
+
+    .footer-copy {
+      margin: 0;
+      font-size: 0.8rem;
+      color: rgba(252, 251, 248, 0.64);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Groupe SMIR — Retour en haut">
+        <img
+          src="https://www.groupesmir.com/statics/images/logo-groupe-smir-grand.png"
+          alt="Logo Groupe SMIR"
+          class="brand-logo"
+          width="271"
+          height="85"
+        >
+        <span class="sr-only">Groupe SMIR</span>
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-menu">Menu</button>
+        <ul class="nav-list" id="primary-menu">
+          <li><a href="#expertises">Expertises</a></li>
+          <li><a href="#portefeuille">Biens &amp; catégories</a></li>
+          <li><a href="#monaco">Vivre à Monaco</a></li>
+          <li><a href="#contact" class="nav-cta">Nous contacter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Présentation du Groupe SMIR">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">Le Winter Palace · 4 boulevard des Moulins · Monaco</p>
+            <h1>Conseil en investissement immobilier à Monaco &amp; Côte d'Azur</h1>
+            <p class="hero-brand">Groupe SMIR — Agence Lorenzi · Monte Carlo Immobilier</p>
+            <p class="hero-lead">Maison familiale indépendante en Principauté dédiée aux ventes, locations, à la gestion immobilière et au conseil patrimonial, avec un accompagnement multilingue sur mesure.</p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn--burgundy">Échanger avec un conseiller</a>
+              <a href="#expertises" class="btn btn--outline">Découvrir nos métiers</a>
+            </div>
+            <div class="lang-strip" aria-label="Langues parlées">
+              <strong>Langues :</strong>
+              <span>Français</span>
+              <span>English</span>
+              <span>Italiano</span>
+              <span>Русский</span>
+            </div>
+          </div>
+
+          <figure class="hero-photo-wrap">
+            <img
+              src="https://www.groupesmir.com/extranet/docs/tg_COM121f7c9ed6b07d491c76b1a89dd0a3aec.jpg"
+              alt="Propriété méditerranéenne avec terrasse à balustrade et vue mer à Cap d'Ail"
+              width="640"
+              height="480"
+              fetchpriority="high"
+            >
+            <figcaption>
+              <span>Cap d'Ail — Villa Mala</span>
+              <span>Sélection internationale</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="credential-band" aria-label="Affiliation institutionnelle">
+      <div class="credential-inner">
+        <div class="cim-badge">
+          <img
+            src="https://www.groupesmir.com/statics/images/IMG_1450.png"
+            alt="Membre de la Chambre Immobilière Monégasque"
+            width="1833"
+            height="1258"
+            decoding="async"
+          >
+        </div>
+        <p class="credential-copy"><strong>Groupe SMIR</strong> (Agence Lorenzi · Monte Carlo Immobilier) est un groupe d'essence familiale fort d'une longue tradition entrepreneuriale en Principauté. Son indépendance et sa connaissance approfondie du marché immobilier monégasque accompagnent durablement vendeurs, acquéreurs et investisseurs.</p>
+      </div>
+    </div>
+
+    <section class="section section--slate" id="expertises">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow--light">Savoir-faire patrimonial</p>
+          <h2>Quatre pôles au service de vos projets immobiliers</h2>
+          <p>De la recherche d'un pied-à-terre à la gestion complète d'un actif en Principauté, notre équipe coordonne chaque étape juridique, technique et commerciale.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-num">01 · TRANSACTIONS</span>
+            <h3>Ventes à Monaco</h3>
+            <p>Accompagnement complet à l'acquisition de studios, appartements, commerces, bureaux, parkings et caves : rédaction de l'offre d'achat écrite, suivi du compromis de vente et préparation de l'acte authentique de propriété.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">02 · LOCATION</span>
+            <h3>Locations résidentielles &amp; professionnelles</h3>
+            <p>Sélection ciblée selon vos critères, constitution de l'ensemble des documents associés, rédaction du bail à loyer et accompagnement dans les démarches liées à votre installation à Monaco.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">03 · ADMINISTRATION</span>
+            <h3>Gestion immobilière</h3>
+            <p>Mise à disposition de compétences pointues en matière juridique, technique et comptable pour la gestion de vos biens : rédaction des contrats de bail, avenants et suivi patrimonial.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">04 · STRATÉGIE</span>
+            <h3>Évaluations &amp; conseil</h3>
+            <p>Élaboration d'expertises immobilières, de rapports d'évaluation et d'études de marché pour éclairer vos décisions d'investissement à Monaco et sur la Côte d'Azur.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--limestone" id="portefeuille">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Portefeuille &amp; typologies</p>
+          <h2>Catégories de biens accompagnées</h2>
+          <p>Nos mandats couvrent l'ensemble des segments résidentiels, professionnels et patrimoniaux en Principauté ainsi qu'une sélection à l'international.</p>
+        </div>
+
+        <div class="cat-grid">
+          <div class="cat-tile">
+            <strong>Studios &amp; 2 pièces</strong>
+            <span>Résidences centrales et pied-à-terre à usage d'habitation ou mixte.</span>
+          </div>
+          <div class="cat-tile">
+            <strong>Appartements 3 à 5+ pièces</strong>
+            <span>Biens familiaux, duplex, penthouses et programmes neufs en Principauté.</span>
+          </div>
+          <div class="cat-tile">
+            <strong>Commerces &amp; bureaux</strong>
+            <span>Locaux commerciaux, cessions de droit au bail, fonds de commerce et bureaux.</span>
+          </div>
+          <div class="cat-tile">
+            <strong>Parkings, caves &amp; international</strong>
+            <span>Emplacements sécurisés à Monaco et propriétés de prestige hors Principauté.</span>
+          </div>
+        </div>
+
+        <div class="showcase-grid">
+          <figure class="showcase-card">
+            <img
+              src="https://www.groupesmir.com/extranet/docs/tg_COM121f7c9ed6b07d491c76b1a89dd0a3aec.jpg"
+              alt="Villa Mala à Cap d'Ail avec jardin illuminé et vue mer au crépuscule"
+              width="640"
+              height="480"
+              decoding="async"
+            >
+            <div class="showcase-body">
+              <span class="showcase-status">À vendre · Prix sur demande</span>
+              <h3>Villa — Cap d'Ail</h3>
+              <p>Villa Mala sur la Côte d'Azur, à proximité immédiate de la Principauté de Monaco.</p>
+            </div>
+          </figure>
+
+          <figure class="showcase-card">
+            <img
+              src="https://www.groupesmir.com/extranet/docs/tg_COM1fe9e08e1e52b147a6384d20123870fa9.jpg"
+              alt="Arche architecturale ouvrant sur l'océan pour un programme haut standing à Miami"
+              width="640"
+              height="480"
+              decoding="async"
+            >
+            <div class="showcase-body">
+              <span class="showcase-status">À vendre · Prix sur demande</span>
+              <h3>Appartement — Miami</h3>
+              <p>Complexe immobilier de très haut standing à Sunny Isles Beach.</p>
+            </div>
+          </figure>
+
+          <figure class="showcase-card">
+            <img
+              src="https://www.groupesmir.com/extranet/docs/tg_COM1af30a598bb74e1a7738163ae4aa7e163.jpg"
+              alt="Piscine à débordement surplombant la baie et les toits de Saint-Barthélemy"
+              width="640"
+              height="480"
+              decoding="async"
+            >
+            <div class="showcase-body">
+              <span class="showcase-status">À louer · Prix sur demande</span>
+              <h3>Villa — Saint-Barthélemy</h3>
+              <p>Propriété vue mer disponible à la location dans notre sélection internationale.</p>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--stone" id="monaco">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Repères Principauté</p>
+          <h2>Vivre et investir à Monaco</h2>
+          <p>Un territoire de 2 km² au rayonnement international, bâti sur plus de sept siècles de stabilité entretenue par la Famille princière depuis 1297.</p>
+        </div>
+
+        <div class="monaco-grid">
+          <article class="monaco-col">
+            <h3>Devenir résident</h3>
+            <p>Orientation sur les démarches d'installation en Principauté, la recherche du logement conforme aux exigences administratives et la constitution du dossier de résidence.</p>
+          </article>
+          <article class="monaco-col">
+            <h3>Le régime fiscal</h3>
+            <p>Présentation informative du cadre fiscal monégasque pour les particuliers et investisseurs envisageant une installation ou une acquisition patrimoniale.</p>
+          </article>
+          <article class="monaco-col">
+            <h3>Marché &amp; quartiers</h3>
+            <p>Connaissance fine des secteurs clés de Monaco — Carré d'Or, boulevard des Moulins, Fontvieille, Port Hercule, Moneghetti — pour cibler le bien adapté à votre projet.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="lang-bar" aria-label="Accompagnement international">
+      <div class="lang-bar-inner">
+        <div>
+          <p class="eyebrow" style="margin-bottom:0.25rem;">Clientèle internationale</p>
+          <p style="margin:0;font-size:0.95rem;color:var(--muted);">Notre équipe au Winter Palace vous reçoit et vous conseille en quatre langues.</p>
+        </div>
+        <div class="lang-badges">
+          <span class="lang-badge">Français</span>
+          <span class="lang-badge">English</span>
+          <span class="lang-badge">Italiano</span>
+          <span class="lang-badge">Русский</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section section--slate" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <p class="eyebrow eyebrow--light">Contact direct</p>
+            <h2>Rencontrer le Groupe SMIR à Monaco</h2>
+            <p style="margin:1rem 0 0;color:rgba(252,251,248,0.8);">Confiez-nous votre projet d'achat, de location, de gestion ou d'évaluation immobilière en Principauté et sur la Côte d'Azur.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-label">Adresse</span>
+                <span class="contact-val">Le Winter Palace, 4 boulevard des Moulins<br>MC 98000 Monaco</span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Téléphone</span>
+                <span class="contact-val"><a href="tel:+37792165800">+377 92 16 58 00</a></span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Télécopie</span>
+                <span class="contact-val">+377 92 16 11 22 &middot; +377 92 16 57 86</span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Courriel</span>
+                <span class="contact-val"><a href="mailto:info@groupesmir.com">info@groupesmir.com</a></span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="smir-form">
+            <h3>Demande de rappel ou d'information</h3>
+            <p>Préparez votre message pour ouvrir votre messagerie vers info@groupesmir.com.</p>
+
+            <div class="field">
+              <label for="g-name">Nom complet</label>
+              <input id="g-name" type="text" placeholder="Votre nom" required>
+            </div>
+            <div class="field">
+              <label for="g-email">Email</label>
+              <input id="g-email" type="email" placeholder="vous@domaine.com" required>
+            </div>
+            <div class="field">
+              <label for="g-topic">Votre projet</label>
+              <select id="g-topic">
+                <option value="Achat immobilier à Monaco">Achat immobilier à Monaco</option>
+                <option value="Location résidentielle ou professionnelle">Location résidentielle ou professionnelle</option>
+                <option value="Gestion immobilière">Gestion immobilière</option>
+                <option value="Évaluation & conseil patrimonial">Évaluation &amp; conseil patrimonial</option>
+                <option value="Sélection internationale / Côte d'Azur">Sélection internationale / Côte d'Azur</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="g-msg">Précisions</label>
+              <textarea id="g-msg" rows="4" placeholder="Typologie recherchée, quartier, langue de contact souhaitée..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--burgundy" style="width:100%;">Préparer ma demande</button>
+            <p class="form-feedback" id="g-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>Groupe SMIR</strong>
+        <span>Agence Lorenzi · Monte Carlo Immobilier — Le Winter Palace, 4 bd des Moulins, MC 98000 Monaco</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Liens de pied de page">
+        <a href="#expertises">Expertises</a>
+        <a href="#portefeuille">Biens</a>
+        <a href="#monaco">Vivre à Monaco</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <p class="footer-copy">&copy; 2026 Groupe SMIR · info@groupesmir.com</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('menu-toggle');
+      var menu = document.getElementById('primary-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var open = menu.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        menu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            menu.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      var form = document.getElementById('smir-form');
+      var feedback = document.getElementById('g-feedback');
+      if (form && feedback) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = document.getElementById('g-name').value.trim();
+          var email = document.getElementById('g-email').value.trim();
+          var topic = document.getElementById('g-topic').value;
+          var msg = document.getElementById('g-msg').value.trim();
+          var subject = encodeURIComponent('Demande Groupe SMIR — ' + topic);
+          var body = encodeURIComponent('Nom : ' + name + '\nEmail : ' + email + '\nProjet : ' + topic + '\n\n' + msg);
+          feedback.textContent = 'Ouverture de votre messagerie vers info@groupesmir.com…';
+          window.location.href = 'mailto:info@groupesmir.com?subject=' + subject + '&body=' + body;
+        });
+      }
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="groupe-smir-monaco" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=groupe-smir-monaco" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Groupe SMIR", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=groupe-smir-monaco", "slug": "groupe-smir-monaco"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

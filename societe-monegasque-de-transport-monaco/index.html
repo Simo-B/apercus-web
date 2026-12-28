@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Société Monégasque de Transport — Fine Art, Déménagement &amp; Garde-meubles à Monaco</title>
+  <meta name="description" content="Société Monégasque de Transport (SMT), depuis 1974 à Monaco : transport d'œuvres d'art SMT Fine Art, déménagement local et international, garde-meubles sécurisé, emballage, archivage et douane (agrément n° 4089).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400%3B500%3B600&family=Space+Grotesk:wght@500%3B700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Société Monégasque de Transport",
+    "url": "https://www.smt-transport.com/",
+    "telephone": "+377 93 30 64 42",
+    "email": "office@smt.mc",
+    "foundingDate": "1974",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Boulevard Charles III",
+      "postalCode": "98000",
+      "addressLocality": "Monaco",
+      "addressCountry": "MC"
+    },
+    "openingHours": [
+      "Mo-Fr 08:30-18:30"
+    ],
+    "image": "https://le-de.cdn-website.com/91c6a939c5c245a483e0cafb4b79ab0a/dms3rep/multi/opt/f7b9eea7e50e49479bce60d56d78430b-201w.png"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #F8F7F4;
+      --surface: #FFFFFF;
+      --graphite: #1B1E23;
+      --graphite-2: #242931;
+      --carmine: #B8292F;
+      --carmine-dark: #971F24;
+      --ink: #1B1E23;
+      --ink-muted: #4D535E;
+      --line: #E2DFD7;
+      --line-dark: rgba(255, 255, 255, 0.14);
+      --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --container: 1220px;
+      --radius: 4px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.62;
+      color: var(--ink);
+      background-color: var(--bg);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--carmine);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 1000;
+      background: var(--carmine);
+      color: #FFFFFF;
+      padding: 12px 18px;
+      font-weight: 600;
+    }
+    .skip-link:focus { left: 0; }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: clamp(16px, 4vw, 34px);
+    }
+
+    /* Header — pure #FFFFFF so red smt logo on solid white blends seamlessly */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: #FFFFFF;
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 76px;
+      padding-block: 10px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+      background: #FFFFFF;
+    }
+    .brand-logo {
+      height: 36px;
+      width: auto;
+      flex-shrink: 0;
+    }
+    .brand-divider {
+      width: 1px;
+      height: 28px;
+      background: var(--line);
+      flex-shrink: 0;
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.18;
+      min-width: 0;
+    }
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.94rem;
+      letter-spacing: -0.01em;
+      color: var(--graphite);
+    }
+    .brand-sub {
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+    .nav-list {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-list a {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--ink);
+      position: relative;
+      padding-block: 4px;
+      transition: color 0.18s ease;
+    }
+    .nav-list a:hover {
+      color: var(--carmine);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: var(--radius);
+      font-family: var(--font-display);
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+      white-space: nowrap;
+    }
+    .btn-carmine {
+      background: var(--carmine);
+      color: #FFFFFF;
+    }
+    .btn-carmine:hover {
+      background: var(--carmine-dark);
+    }
+    .btn-dark {
+      background: var(--graphite);
+      color: #FFFFFF;
+    }
+    .btn-dark:hover {
+      background: #2C313A;
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--graphite);
+      border-color: var(--graphite);
+    }
+    .btn-outline:hover {
+      background: var(--graphite);
+      color: #FFFFFF;
+    }
+    .btn-outline-light {
+      background: transparent;
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+    .btn-outline-light:hover {
+      border-color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .btn-sm {
+      padding: 9px 16px;
+      font-size: 0.8rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--line);
+      background: #FFFFFF;
+      color: var(--graphite);
+      cursor: pointer;
+      border-radius: var(--radius);
+      flex-shrink: 0;
+    }
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--line);
+      background: #FFFFFF;
+      padding: 14px clamp(16px, 4vw, 34px) 22px;
+    }
+    .mobile-drawer.is-open { display: block; }
+    .mobile-drawer ul {
+      list-style: none;
+      margin: 0 0 16px;
+      padding: 0;
+    }
+    .mobile-drawer li a {
+      display: block;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--line);
+      font-weight: 500;
+    }
+    .mobile-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Section chrome */
+    .section {
+      padding-block: clamp(60px, 7.5vw, 96px);
+    }
+    .section-dark {
+      background-color: var(--graphite);
+      color: #F2F0EC;
+    }
+    .section-white {
+      background-color: var(--surface);
+      border-block: 1px solid var(--line);
+    }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--carmine);
+      margin-bottom: 14px;
+    }
+    .kicker::before {
+      content: "";
+      width: 24px;
+      height: 2px;
+      background: var(--carmine);
+    }
+    .section-dark .kicker {
+      color: #F08589;
+    }
+    .section-dark .kicker::before {
+      background: #F08589;
+    }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 18px 36px;
+      margin-bottom: clamp(32px, 4vw, 52px);
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--line);
+    }
+    .section-dark .section-head {
+      border-bottom-color: var(--line-dark);
+    }
+    .section-head h2 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(1.85rem, 1.35rem + 2vw, 2.75rem);
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      margin: 0;
+      max-width: 18ch;
+    }
+    .section-head p {
+      margin: 0;
+      max-width: 44ch;
+      color: var(--ink-muted);
+      font-size: 0.98rem;
+    }
+    .section-dark .section-head p {
+      color: #C7CBD2;
+    }
+
+    /* Hero */
+    .hero {
+      padding-block: clamp(38px, 5vw, 68px) clamp(44px, 6vw, 72px);
+    }
+    .hero-top {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+      gap: clamp(24px, 4vw, 48px);
+      align-items: end;
+      margin-bottom: clamp(28px, 4vw, 44px);
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(2.15rem, 1.45rem + 3vw, 3.6rem);
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      color: var(--graphite);
+      margin: 0;
+    }
+    .hero-aside p {
+      margin: 0 0 22px;
+      font-size: 1rem;
+      color: var(--ink-muted);
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-visual-wrap {
+      position: relative;
+      background: var(--graphite);
+      border-radius: var(--radius);
+      overflow: hidden;
+      aspect-ratio: 1300 / 597;
+      border: 1px solid var(--line);
+    }
+    .hero-visual-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    .hero-visual-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, rgba(27, 30, 35, 0.82) 0%, rgba(27, 30, 35, 0.34) 36%, rgba(27, 30, 35, 0.04) 72%);
+      display: flex;
+      align-items: flex-end;
+      padding: clamp(18px, 3.5vw, 36px);
+    }
+    .hero-badge-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+      color: #FFFFFF;
+      font-family: var(--font-display);
+      font-size: clamp(0.82rem, 0.78rem + 0.2vw, 0.96rem);
+      font-weight: 500;
+      letter-spacing: 0.03em;
+    }
+    .hero-badge-bar span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .hero-badge-bar span::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      background: var(--carmine);
+      flex-shrink: 0;
+    }
+
+    /* Key figures ribbon — strictly verbatim facts from site */
+    .facts-ribbon {
+      background: #FFFFFF;
+      border-block: 1px solid var(--line);
+    }
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .fact-cell {
+      padding: 24px 22px;
+      border-right: 1px solid var(--line);
+    }
+    .fact-cell:last-child { border-right: 0; }
+    .fact-val {
+      display: block;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(1.35rem, 1.15rem + 0.7vw, 1.85rem);
+      color: var(--graphite);
+      line-height: 1.15;
+      margin-bottom: 4px;
+    }
+    .fact-val em {
+      font-style: normal;
+      color: var(--carmine);
+    }
+    .fact-label {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    /* Fine Art dark monograph */
+    .fine-art-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: clamp(28px, 4.5vw, 60px);
+      align-items: start;
+    }
+    .fine-art-copy h3 {
+      font-family: var(--font-display);
+      font-size: clamp(1.3rem, 1.1rem + 0.6vw, 1.6rem);
+      color: #FFFFFF;
+      margin: 0 0 14px;
+      line-height: 1.25;
+    }
+    .fine-art-copy p {
+      margin: 0 0 18px;
+      color: #D2D5DC;
+    }
+    .fine-art-specs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line-dark);
+      border: 1px solid var(--line-dark);
+    }
+    .spec-box {
+      background: var(--graphite-2);
+      padding: 22px;
+    }
+    .spec-box strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1rem;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+    .spec-box span {
+      display: block;
+      font-size: 0.87rem;
+      color: #C7CBD2;
+      line-height: 1.5;
+    }
+
+    /* Services 4-card gallery */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+    }
+    .service-card {
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .service-media {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #ECEAE4;
+      position: relative;
+    }
+    /* Slight scale cleanly trims baked-in blurry sidebars on SMT 566x291 archive photos */
+    .service-media.crop-archive img {
+      transform: scale(1.06);
+    }
+    .service-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.4s ease;
+    }
+    .service-card:hover .service-media img {
+      transform: scale(1.09);
+    }
+    .service-body {
+      padding: 26px 28px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+    .service-index {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--carmine);
+      text-transform: uppercase;
+    }
+    .service-body h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--graphite);
+      line-height: 1.22;
+    }
+    .service-body p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+    .service-tags {
+      margin-top: auto;
+      padding-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tag {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--graphite);
+      background: var(--bg);
+      border: 1px solid var(--line);
+      padding: 4px 10px;
+      border-radius: 2px;
+    }
+
+    /* International Moving Split */
+    .split-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(28px, 4.5vw, 58px);
+      align-items: center;
+    }
+    .split-media {
+      aspect-ratio: 3 / 2;
+      overflow: hidden;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+    }
+    .split-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .split-copy h3 {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 1.2rem + 1.1vw, 2.15rem);
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+      margin: 0 0 14px;
+      color: var(--graphite);
+    }
+    .split-copy p {
+      margin: 0 0 16px;
+      color: var(--ink-muted);
+    }
+    .check-list {
+      list-style: none;
+      margin: 20px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+    }
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.94rem;
+      color: var(--graphite);
+      font-weight: 500;
+    }
+    .check-mark {
+      width: 18px;
+      height: 18px;
+      border-radius: 2px;
+      background: var(--carmine);
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    /* Storage & Packaging band */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 36px;
+    }
+    .pillar {
+      padding: 26px;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--graphite);
+    }
+    .pillar:first-child {
+      border-top-color: var(--carmine);
+    }
+    .pillar h3 {
+      margin: 0 0 10px;
+      font-family: var(--font-display);
+      font-size: 1.12rem;
+      color: var(--graphite);
+    }
+    .pillar p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: clamp(28px, 4vw, 56px);
+      align-items: start;
+    }
+    .contact-block h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: #FFFFFF;
+      margin: 0 0 18px;
+    }
+    .contact-dl {
+      margin: 0;
+      display: grid;
+      gap: 16px;
+    }
+    .contact-dl div {
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line-dark);
+    }
+    .contact-dl dt {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #F08589;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .contact-dl dd {
+      margin: 0;
+      font-size: 1rem;
+      color: #FFFFFF;
+      font-weight: 500;
+    }
+    .contact-dl a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-card {
+      background: var(--graphite-2);
+      border: 1px solid var(--line-dark);
+      padding: clamp(24px, 3.5vw, 36px);
+    }
+    .contact-card p {
+      margin: 0 0 22px;
+      color: #D2D5DC;
+      font-size: 0.95rem;
+    }
+    .contact-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .lang-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line-dark);
+      font-size: 0.82rem;
+      color: #C7CBD2;
+    }
+    .lang-pill {
+      padding: 4px 10px;
+      border: 1px solid var(--line-dark);
+      color: #F2F0EC;
+      font-weight: 500;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #131519;
+      color: #B8BDC6;
+      padding-block: 34px 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.84rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px 28px;
+    }
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .footer-logo-pill {
+      background: #FFFFFF;
+      padding: 5px 10px;
+      border-radius: 2px;
+      display: inline-flex;
+    }
+    .footer-logo-pill img {
+      height: 24px;
+      width: auto;
+    }
+    .footer-name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: #FFFFFF;
+      font-size: 0.94rem;
+    }
+    .footer-legal {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+      color: #A9AFBA;
+      font-size: 0.8rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero-top,
+      .fine-art-grid,
+      .split-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .facts-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .fact-cell:nth-child(2) { border-right: 0; }
+      .fact-cell:nth-child(1),
+      .fact-cell:nth-child(2) {
+        border-bottom: 1px solid var(--line);
+      }
+      .pillars-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 820px) {
+      .nav-desktop { display: none; }
+      .menu-toggle { display: inline-flex; }
+      .services-grid { grid-template-columns: 1fr; }
+      .brand-divider, .brand-sub { display: none; }
+    }
+    @media (max-width: 600px) {
+      .facts-grid,
+      .fine-art-specs {
+        grid-template-columns: 1fr;
+      }
+      .fact-cell {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .fact-cell:last-child { border-bottom: 0; }
+      .hero-actions {
+        flex-direction: column;
+      }
+      .hero-actions .btn { width: 100%; }
+      .hero-visual-wrap {
+        aspect-ratio: 4 / 3;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu" class="skip-link">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#accueil" class="brand" aria-label="Société Monégasque de Transport — Accueil">
+        <img
+          src="https://le-de.cdn-website.com/91c6a939c5c245a483e0cafb4b79ab0a/dms3rep/multi/opt/f7b9eea7e50e49479bce60d56d78430b-201w.png"
+          alt="Logo SMT — Société Monégasque de Transport"
+          class="brand-logo"
+          width="143"
+          height="78"
+        >
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">Société Monégasque de Transport</span>
+          <span class="brand-sub">Monaco · Depuis 1974</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#fine-art">SMT Fine Art</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#demenagement">International</a></li>
+          <li><a href="#garde-meubles">Garde-meubles</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-carmine btn-sm">Demander un devis</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+        aria-label="Ouvrir le menu de navigation"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-label="Menu mobile">
+      <ul>
+        <li><a href="#fine-art">SMT Fine Art</a></li>
+        <li><a href="#services">Nos services</a></li>
+        <li><a href="#demenagement">Déménagement international</a></li>
+        <li><a href="#garde-meubles">Garde-meubles &amp; archivage</a></li>
+        <li><a href="#contact">Contact &amp; accès</a></li>
+      </ul>
+      <div class="mobile-actions">
+        <a href="tel:+37793306442" class="btn btn-carmine">Appeler : +377 93 30 64 42</a>
+        <a href="mailto:office@smt.mc" class="btn btn-outline">office@smt.mc</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- Hero -->
+    <section id="accueil" class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <div>
+            <span class="kicker">Logistique de haute sécurité · Monaco</span>
+            <h1>Société Monégasque de Transport</h1>
+          </div>
+          <div class="hero-aside">
+            <p>
+              Référence monégasque depuis 1974 pour le transport d'œuvres d'art SMT Fine Art, le déménagement local et international, le garde-meubles sécurisé, l'emballage sur mesure et les formalités douanières.
+            </p>
+            <div class="hero-actions">
+              <a href="tel:+37793306442" class="btn btn-carmine">+377 93 30 64 42</a>
+              <a href="#fine-art" class="btn btn-outline">Découvrir SMT Fine Art</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-wrap">
+          <img
+            src="https://le-de.cdn-website.com/91c6a939c5c245a483e0cafb4b79ab0a/dms3rep/multi/opt/2d7c1e9f537a4e34b2f7b8c3680028d8-1920w.jpg"
+            alt="Carton de déménagement professionnel de la Société Monégasque de Transport"
+            width="1300"
+            height="597"
+            fetchpriority="high"
+          >
+          <div class="hero-visual-scrim">
+            <div class="hero-badge-bar">
+              <span>2 Boulevard Charles III, Monaco</span>
+              <span>Agrément Douane n° 4089</span>
+              <span>Monde entier : route, air &amp; mer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key verbatim facts ribbon -->
+    <div class="facts-ribbon" aria-label="Repères clés SMT">
+      <div class="container">
+        <div class="facts-grid">
+          <div class="fact-cell">
+            <span class="fact-val"><em>1974</em></span>
+            <span class="fact-label">Implantée en Principauté de Monaco</span>
+          </div>
+          <div class="fact-cell">
+            <span class="fact-val">+4 500 m²</span>
+            <span class="fact-label">Locaux sécurisés &amp; garde-meubles</span>
+          </div>
+          <div class="fact-cell">
+            <span class="fact-val">5 à 200 m²</span>
+            <span class="fact-label">Box individuels &amp; entrepôts sous douane</span>
+          </div>
+          <div class="fact-cell">
+            <span class="fact-val">N° <em>4089</em></span>
+            <span class="fact-label">Transitaire agréé en douane (Min. des Finances)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SMT Fine Art Monograph -->
+    <section id="fine-art" class="section section-dark">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Département dédié</span>
+            <h2>SMT Fine Art &amp; Monaco Free-Port</h2>
+          </div>
+          <p>
+            Transport international, conservation et stockage anonyme d'œuvres d'art, antiquités et objets précieux, en toute discrétion.
+          </p>
+        </div>
+
+        <div class="fine-art-grid">
+          <div class="fine-art-copy">
+            <h3>Un entrepôt sous douane conçu pour la préservation des œuvres</h3>
+            <p>
+              Le personnel qualifié de notre filiale SMT Fine Art accompagne collectionneurs, galeries et institutions dans le transport et la conservation de biens précieux, y compris le stockage anonyme au sein du Monaco Free-Port selon le Code des Douanes et des Impôts.
+            </p>
+            <p>
+              En tant que société transitaire agréée en douane par le Ministère des Finances, nous prenons en charge vos licences d'exportation, dossiers CITES et certificats de biens culturels auprès des instances compétentes.
+            </p>
+            <div style="margin-top: 24px;">
+              <a href="mailto:office@smt.mc" class="btn btn-outline-light">Consulter SMT Fine Art</a>
+            </div>
+          </div>
+
+          <div class="fine-art-specs">
+            <div class="spec-box">
+              <strong>Flotte capitonnée 3 à 40 m³</strong>
+              <span>GPS, suspension pneumatique, caisse climatisée, hayon élévateur et traçage par satellite.</span>
+            </div>
+            <div class="spec-box">
+              <strong>Sécurité 24h/24 · 7j/7</strong>
+              <span>Vidéosurveillance permanente, alarmes incendie et anti-effraction, accès contrôlé par biométrie.</span>
+            </div>
+            <div class="spec-box">
+              <strong>Climat &amp; conservation</strong>
+              <span>Sol anti-poussière, hygrométrie contrôlée et température dirigée pour la stabilité des œuvres.</span>
+            </div>
+            <div class="spec-box">
+              <strong>Emballages muséaux</strong>
+              <span>Conditionnement sur mesure : papier de soie, bull-pack, Flex Foam et cornière à tableaux.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Services Gallery -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Savoir-faire</span>
+            <h2>Nos métiers du transport et de la conservation</h2>
+          </div>
+          <p>
+            Une prise en charge coordonnée depuis Monaco vers la France et l'international, appuyée par notre propre flotte et un réseau mondial de correspondants.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-media crop-archive">
+              <img
+                src="https://le-de.cdn-website.com/91c6a939c5c245a483e0cafb4b79ab0a/dms3rep/multi/opt/171d352f0fe24b4ca11011f401263d2e-1920w.jpg"
+                alt="Flotte de véhicules de la Société Monégasque de Transport à Monaco"
+                width="566"
+                height="291"
+                loading="lazy"
+              >
+            </div>
+            <div class="service-body">
+              <span class="service-index">01 · Logistique dédiée</span>
+              <h3>SMT Fine Art &amp; Flotte capitonnée</h3>
+              <p>Acheminement discret et sécurisé d'œuvres d'art, d'antiquités et d'objets de valeur par véhicules climatisés à suspension pneumatique, avec suivi par satellite.</p>
+              <div class="service-tags">
+                <span class="tag">Monaco Free-Port</span>
+                <span class="tag">CITES &amp; licences</span>
+                <span class="tag">Traçage satellite</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-media crop-archive">
+              <img
+                src="https://le-de.cdn-website.com/91c6a939c5c245a483e0cafb4b79ab0a/dms3rep/multi/opt/114a86d9adb048e0be1c372d03ad6ca8-1920w.jpg"
+                alt="Manutention et levage par grue d'un mobilier lors d'un déménagement à Monaco"
+                width="566"
+                height="291"
+                loading="lazy"
+              >
+            </div>
+            <div class="service-body">
+              <span class="service-index">02 · Manutention lourde</span>
+              <h3>Déménagement local &amp; international</h3>
+              <p>Inventaire complet, autorisations de stationnement, emballage sur mesure et équipements spécifiques : grues pour objets lourds, monte-meubles et échelles télescopiques.</p>
+              <div class="service-tags">
+                <span class="tag">Devis sur site</span>
+                <span class="tag">Grues &amp; monte-meubles</span>
+                <span class="tag">Confidentialité</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-media crop-archive">
+              <img
+                src="https://le-de.cdn-website.com/91c6a939c5c245a483e0cafb4b79ab0a/dms3rep/multi/opt/82bb0a41cb3d4f48b3f45d38658ea747-1920w.jpg"
+                alt="Caisses en bois de stockage sécurisé au garde-meubles SMT à Monaco"
+                width="566"
+                height="291"
+                loading="lazy"
+              >
+            </div>
+            <div class="service-body">
+              <span class="service-index">03 · Conservation</span>
+              <h3>Garde-meubles &amp; archivage</h3>
+              <p>Plus de 4 500 m² sous contrôle biométrique, alarmes incendie et vidéosurveillance 24h/24. Box de 5 à 200 m², conteneurs et archivage de documents avec gestion des habilitations.</p>
+              <div class="service-tags">
+                <span class="tag">5 à 200 m²</span>
+                <span class="tag">Biométrie</span>
+                <span class="tag">Archives juridiques</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-media">
+              <img
+                src="https://le-de.cdn-website.com/91c6a939c5c245a483e0cafb4b79ab0a/dms3rep/multi/opt/b5d037c8111f4e2fae9eac010dfe7af0-1920w.png"
+                alt="Conteneurs maritimes internationaux pour le transport et le dédouanement"
+                width="624"
+                height="384"
+                loading="lazy"
+              >
+            </div>
+            <div class="service-body">
+              <span class="service-index">04 · Transit international</span>
+              <h3>Transport &amp; formalités de douane</h3>
+              <p>Assistance portuaire et aéroportuaire, transport terrestre, maritime et aérien. Déclaration d'échange de biens, licence d'exportation, immatriculation de véhicule et contrôle technique.</p>
+              <div class="service-tags">
+                <span class="tag">Route · Mer · Air</span>
+                <span class="tag">Agrément n° 4089</span>
+                <span class="tag">Assistance portuaire</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Déménagement International Split -->
+    <section id="demenagement" class="section section-white">
+      <div class="container split-grid">
+        <div class="split-media">
+          <img
+            src="https://le-de.cdn-website.com/91c6a939c5c245a483e0cafb4b79ab0a/dms3rep/multi/opt/e7666276d36a4a25b9751b1d8d5567cf-1920w.jpg"
+            alt="Remise des clés lors d'un déménagement accompagné par la Société Monégasque de Transport"
+            width="1920"
+            height="1282"
+            loading="lazy"
+          >
+        </div>
+        <div class="split-copy">
+          <span class="kicker">De Monaco vers le monde entier</span>
+          <h3>Un interlocuteur unique de l'inventaire à la livraison finale</h3>
+          <p>
+            Que vous emménagiez en Principauté, en France ou à l'autre bout du monde, notre équipe coordonne chaque étape : rendez-vous technique sur site, conditionnement des meubles et objets fragiles, transit routier, aérien ou maritime, et formalités administratives.
+          </p>
+          <ul class="check-list">
+            <li>
+              <span class="check-mark" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5L20 7"/></svg>
+              </span>
+              <span>Entreprise adhérente à la Chambre Syndicale du Déménagement</span>
+            </li>
+            <li>
+              <span class="check-mark" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5L20 7"/></svg>
+              </span>
+              <span>Adhérente à la Fédération Patronale Monégasque</span>
+            </li>
+            <li>
+              <span class="check-mark" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5L20 7"/></svg>
+              </span>
+              <span>Statut de transitaire de douane (Agrément n° 4089)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Garde-meubles & Emballage -->
+    <section id="garde-meubles" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Atelier &amp; stockage</span>
+            <h2>Emballage sur mesure, garde-meubles et archivage</h2>
+          </div>
+          <p>
+            Nos ateliers conçoivent des protections adaptées au poids et aux dimensions de chaque bien, pour une conservation courte ou longue durée.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar">
+            <h3>Atelier d'emballage export</h3>
+            <p>Fabrication et conditionnement en caisses bois traité NIMP 15, caisses export triplex et film bulle écolokraft pour préserver l'intégrité des effets personnels, meubles et œuvres d'art.</p>
+          </div>
+          <div class="pillar">
+            <h3>Garde-meubles flexible</h3>
+            <p>Location de box individuels de 5 à 200 m², conteneurs et entrepôts sous douane pour particuliers et entreprises, quelle que soit la durée souhaitée.</p>
+          </div>
+          <div class="pillar">
+            <h3>Archivage documentaire</h3>
+            <p>Conservation sécurisée de documents personnels, commerciaux, d'entreprise ou juridiques. Contrôle strict des habilitations, logiciel dédié et livraison sur demande.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-dark">
+      <div class="container contact-grid">
+        <div class="contact-block">
+          <span class="kicker">Contactez-nous</span>
+          <h3>Société Monégasque de Transport</h3>
+          <dl class="contact-dl">
+            <div>
+              <dt>Adresse</dt>
+              <dd>2 Boulevard Charles III, 98000 Monaco</dd>
+            </div>
+            <div>
+              <dt>Téléphone &amp; Fax</dt>
+              <dd><a href="tel:+37793306442">+377 93 30 64 42</a> · Fax : +377 93 15 99 58</dd>
+            </div>
+            <div>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:office@smt.mc">office@smt.mc</a></dd>
+            </div>
+            <div>
+              <dt>Horaires</dt>
+              <dd>Lun–Ven 08:30–18:30 (Sam–Dim fermé)</dd>
+            </div>
+            <div>
+              <dt>Accès &amp; règlement</dt>
+              <dd>Parking privatif · Espèces, chèques bancaires et virements bancaires</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="contact-card">
+          <h3 style="margin-top:0;">Demande de devis gratuit</h3>
+          <p>
+            Décrivez votre projet de déménagement, de transport d'œuvres d'art, de garde-meubles ou de formalités douanières : notre équipe à Monaco vous répond du lundi au vendredi de 08h30 à 18h30.
+          </p>
+          <div class="contact-actions">
+            <a href="tel:+37793306442" class="btn btn-carmine">Appeler le +377 93 30 64 42</a>
+            <a href="mailto:office@smt.mc?subject=Demande%20de%20devis%20SMT" class="btn btn-outline-light">Écrire à office@smt.mc</a>
+          </div>
+          <div class="lang-strip" aria-label="Langues parlées">
+            <span style="width:100%; font-weight:600; color:#F2F0EC; margin-bottom:2px;">Langues parlées</span>
+            <span class="lang-pill">Français</span>
+            <span class="lang-pill">Anglais</span>
+            <span class="lang-pill">Italien</span>
+            <span class="lang-pill">Castillan</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo-pill">
+          <img
+            src="https://le-de.cdn-website.com/91c6a939c5c245a483e0cafb4b79ab0a/dms3rep/multi/opt/f7b9eea7e50e49479bce60d56d78430b-201w.png"
+            alt="Logo SMT"
+            width="143"
+            height="78"
+          >
+        </span>
+        <span class="footer-name">Société Monégasque de Transport</span>
+      </div>
+      <div class="footer-legal">
+        <span>SAM au capital de 150 000,00 €</span>
+        <span>TVA FR85000006006</span>
+        <span>© 2026 Société Monégasque de Transport — Monaco</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.menu-toggle');
+      var drawer = document.getElementById('mobile-drawer');
+      if (!btn || !drawer) return;
+      function closeMenu() {
+        drawer.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+        btn.setAttribute('aria-label', 'Ouvrir le menu de navigation');
+      }
+      btn.addEventListener('click', function () {
+        var open = drawer.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Fermer le menu de navigation' : 'Ouvrir le menu de navigation');
+      });
+      drawer.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeMenu();
+      });
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="societe-monegasque-de-transport-monaco" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=societe-monegasque-de-transport-monaco" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Société Monégasque de Transport", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=societe-monegasque-de-transport-monaco", "slug": "societe-monegasque-de-transport-monaco"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

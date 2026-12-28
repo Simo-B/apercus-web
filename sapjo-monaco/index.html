@@ -1,0 +1,1376 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sapjo — Antiquaire &amp; joaillier à Monte-Carlo depuis 1949</title>
+  <meta name="description" content="Sapjo, antiquaire et joaillier à Monte-Carlo depuis 1949 : expertise, achat, vente et réparation de bijoux anciens, tableaux, meubles du XVIIIe siècle, orfèvrerie et porcelaines. 3 Avenue Saint-Michel, Monaco.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500%3B600%3B700&family=Inter:wght@400%3B500%3B600&display=swap">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Sapjo",
+    "description": "Boutique d'antiquaire et de joaillier à Monte-Carlo : expertise, bijoux anciens, tableaux, orfèvrerie et objets d'art.",
+    "foundingDate": "1949",
+    "telephone": "+377 93 50 54 34",
+    "email": "sapjomc@sapjo.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3 Avenue Saint-Michel, Monte-Carlo",
+      "postalCode": "98000",
+      "addressLocality": "Monaco",
+      "addressCountry": "MC"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "10:00",
+        "closes": "12:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "15:00",
+        "closes": "18:30"
+      }
+    ],
+    "areaServed": ["Monaco", "Menton", "Nice", "Cannes", "Alpes-Maritimes"]
+  }
+  </script>
+  <style>
+    :root {
+      --parchment: #F6F2EA;
+      --cream: #FCFBF8;
+      --ink: #141414;
+      --charcoal: #2D2A26;
+      --muted: #524B42;
+      --gold: #9A7B3E;
+      --gold-ink: #725723;
+      --gold-light: #D5BA7F;
+      --salon-green: #1A2B26;
+      --salon-green-soft: #223832;
+      --rule: rgba(20, 20, 20, 0.14);
+      --rule-light: rgba(246, 242, 234, 0.16);
+      --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      --container: min(1240px, 100% - 2.5rem);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--ink);
+      background: var(--parchment);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: var(--container);
+      margin-inline: auto;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-ink);
+      margin: 0 0 1rem;
+    }
+
+    .kicker::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+
+    .kicker--light {
+      color: var(--gold-light);
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 500;
+      line-height: 1.16;
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+
+    h2 {
+      font-size: clamp(1.9rem, 3.6vw, 2.85rem);
+    }
+
+    h3 {
+      font-size: clamp(1.25rem, 1.8vw, 1.55rem);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.88rem 1.7rem;
+      font-family: var(--font-body);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn--dark {
+      background: var(--ink);
+      color: var(--cream);
+    }
+
+    .btn--dark:hover {
+      background: var(--charcoal);
+    }
+
+    .btn--outline {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .btn--outline:hover {
+      background: var(--ink);
+      color: var(--cream);
+    }
+
+    .btn--gold {
+      background: var(--gold-light);
+      color: var(--ink);
+    }
+
+    .btn--gold:hover {
+      background: #E4CFA0;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(252, 251, 248, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .header-inner {
+      width: var(--container);
+      margin-inline: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 76px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      flex-shrink: 0;
+    }
+
+    .brand-svg {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+    }
+
+    .brand-meta {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .brand-sub {
+      font-size: 0.65rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-ink);
+      margin-top: 0.25rem;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.5rem 0.9rem;
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--rule);
+      font-family: var(--font-body);
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: none;
+    }
+
+    .nav-list.is-open {
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      inset: 76px 0 auto 0;
+      background: var(--cream);
+      border-bottom: 1px solid var(--rule);
+      padding: 1.25rem 1.5rem 1.75rem;
+      gap: 0.2rem;
+      box-shadow: 0 18px 36px rgba(20, 20, 20, 0.12);
+    }
+
+    .nav-list a {
+      display: block;
+      padding: 0.7rem 0.2rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--charcoal);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .nav-list a:hover {
+      color: var(--gold-ink);
+    }
+
+    .nav-cta {
+      color: var(--gold-ink) !important;
+      font-weight: 600 !important;
+      border-bottom: 0 !important;
+    }
+
+    @media (min-width: 920px) {
+      .menu-toggle {
+        display: none;
+      }
+
+      .nav-list,
+      .nav-list.is-open {
+        display: flex;
+        flex-direction: row;
+        position: static;
+        background: transparent;
+        border: 0;
+        padding: 0;
+        box-shadow: none;
+        align-items: center;
+        gap: 1.75rem;
+      }
+
+      .nav-list a {
+        padding: 0.35rem 0;
+        font-size: 0.76rem;
+        border-bottom: 0;
+      }
+
+      .nav-cta {
+        padding: 0.65rem 1.2rem !important;
+        border: 1px solid var(--ink) !important;
+        color: var(--ink) !important;
+      }
+
+      .nav-cta:hover {
+        background: var(--ink);
+        color: var(--cream) !important;
+      }
+    }
+
+    /* Editorial split hero */
+    .hero {
+      padding: clamp(2.75rem, 5.5vw, 4.75rem) 0 clamp(3rem, 6vw, 5rem);
+      background: var(--parchment);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2rem, 4.5vw, 4rem);
+      align-items: center;
+    }
+
+    @media (min-width: 920px) {
+      .hero-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+      }
+    }
+
+    .hero h1 {
+      font-size: clamp(2.25rem, 4.3vw, 3.65rem);
+      color: var(--ink);
+      margin-bottom: 1.25rem;
+      text-wrap: balance;
+    }
+
+    .story-copy h2 {
+      text-wrap: balance;
+    }
+
+    .hero-lead {
+      font-size: clamp(1rem, 1.35vw, 1.12rem);
+      color: var(--charcoal);
+      max-width: 48ch;
+      margin: 0 0 1.75rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .hero-address {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--rule);
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.5rem;
+    }
+
+    .hero-frame {
+      margin: 0;
+      padding: 0.85rem;
+      background: var(--cream);
+      border: 1px solid var(--rule);
+    }
+
+    .hero-frame img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .hero-frame figcaption {
+      margin-top: 0.75rem;
+      font-size: 0.76rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    /* Heritage bar */
+    .heritage-bar {
+      background: var(--ink);
+      color: var(--cream);
+      padding: 1.65rem 0;
+    }
+
+    .heritage-grid {
+      width: var(--container);
+      margin-inline: auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.1rem;
+    }
+
+    @media (min-width: 640px) {
+      .heritage-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .heritage-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .heritage-item {
+      border-left: 1px solid rgba(213, 186, 127, 0.45);
+      padding-left: 1rem;
+    }
+
+    .heritage-item strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--gold-light);
+    }
+
+    .heritage-item span {
+      display: block;
+      font-size: 0.78rem;
+      color: rgba(252, 251, 248, 0.82);
+      margin-top: 0.2rem;
+    }
+
+    /* Sections */
+    .section {
+      padding: clamp(3.75rem, 7vw, 6.25rem) 0;
+    }
+
+    .section--cream {
+      background: var(--cream);
+    }
+
+    .section--parchment {
+      background: var(--parchment);
+    }
+
+    .section--salon {
+      background: var(--salon-green);
+      color: var(--cream);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: clamp(2.25rem, 4vw, 3.25rem);
+    }
+
+    .section-head p {
+      margin: 0.9rem 0 0;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    .section--salon .section-head p {
+      color: rgba(252, 251, 248, 0.84);
+    }
+
+    /* Story + full watercolor */
+    .story-copy {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      margin-bottom: 2.5rem;
+      align-items: end;
+    }
+
+    @media (min-width: 900px) {
+      .story-copy {
+        grid-template-columns: 1fr 1fr;
+        gap: 3.5rem;
+      }
+    }
+
+    .story-copy p {
+      margin: 0;
+      color: var(--charcoal);
+    }
+
+    .panorama-frame {
+      margin: 0;
+      padding: 0.75rem;
+      background: var(--parchment);
+      border: 1px solid var(--rule);
+    }
+
+    .panorama-frame img {
+      width: 100%;
+      aspect-ratio: 1300 / 597;
+      object-fit: cover;
+    }
+
+    .panorama-frame figcaption {
+      margin-top: 0.65rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    /* Expertise rows */
+    .expertise-list {
+      border-top: 1px solid var(--rule);
+    }
+
+    .expertise-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+      padding: 2rem 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    @media (min-width: 820px) {
+      .expertise-row {
+        grid-template-columns: 80px 1fr 1.3fr;
+        gap: 2rem;
+        align-items: baseline;
+      }
+    }
+
+    .exp-num {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      color: var(--gold-ink);
+    }
+
+    .expertise-row h3 {
+      color: var(--ink);
+    }
+
+    .expertise-row p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    /* Curated Gallery (Empire Green Salon) */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+    }
+
+    @media (min-width: 640px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .art-card {
+      margin: 0;
+      background: var(--salon-green-soft);
+      border: 1px solid var(--rule-light);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .art-img-wrap {
+      background: #FFFFFF;
+      overflow: hidden;
+    }
+
+    .art-img-wrap img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .art-img-wrap--cameo img {
+      object-fit: contain;
+      object-position: center;
+      padding: 0.75rem;
+      background: #FFFFFF;
+    }
+
+    .art-card figcaption {
+      padding: 1.15rem 1.3rem 1.35rem;
+      border-top: 1px solid rgba(213, 186, 127, 0.25);
+    }
+
+    .art-cat {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 0.35rem;
+    }
+
+    .art-title {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      color: var(--cream);
+    }
+
+    /* Visit / Expertise domicile */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    @media (min-width: 880px) {
+      .visit-grid {
+        grid-template-columns: 1.1fr 0.9fr;
+      }
+    }
+
+    .zone-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1.5rem;
+    }
+
+    .zone-pill {
+      padding: 0.45rem 0.95rem;
+      border: 1px solid var(--rule);
+      background: var(--cream);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--charcoal);
+    }
+
+    .criteria-card {
+      background: var(--cream);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--gold);
+      padding: 2rem;
+    }
+
+    .criteria-card h3 {
+      margin-bottom: 0.9rem;
+      color: var(--ink);
+    }
+
+    .criteria-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Contact & Hours */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: start;
+    }
+
+    @media (min-width: 900px) {
+      .contact-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .info-block {
+      border-top: 1px solid var(--rule);
+      margin-top: 1.75rem;
+    }
+
+    .info-row {
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 1rem;
+      padding: 0.95rem 0;
+      border-bottom: 1px solid var(--rule);
+      font-size: 0.95rem;
+    }
+
+    .info-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-ink);
+      padding-top: 0.2rem;
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+
+    .hours-table tr {
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .hours-table th,
+    .hours-table td {
+      padding: 0.65rem 0;
+      font-size: 0.92rem;
+      text-align: left;
+    }
+
+    .hours-table th {
+      font-weight: 500;
+      color: var(--charcoal);
+    }
+
+    .hours-table td {
+      text-align: right;
+      color: var(--muted);
+    }
+
+    .appointment-form {
+      background: var(--cream);
+      border: 1px solid var(--rule);
+      padding: clamp(1.75rem, 3.5vw, 2.5rem);
+    }
+
+    .appointment-form h3 {
+      margin-bottom: 0.4rem;
+    }
+
+    .appointment-form > p {
+      margin: 0 0 1.4rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      margin-bottom: 1rem;
+    }
+
+    .field label {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--charcoal);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 0.75rem 0.85rem;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--ink);
+      background: var(--parchment);
+      border: 1px solid rgba(20, 20, 20, 0.22);
+    }
+
+    .form-feedback {
+      margin: 0.75rem 0 0;
+      font-size: 0.86rem;
+      color: var(--gold-ink);
+      min-height: 1.25em;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--ink);
+      color: rgba(252, 251, 248, 0.8);
+      padding: 2.75rem 0;
+    }
+
+    .footer-inner {
+      width: var(--container);
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 780px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.76rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-light);
+    }
+
+    .footer-meta {
+      margin: 0;
+      font-size: 0.82rem;
+      color: rgba(252, 251, 248, 0.72);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Sapjo — Retour en haut">
+        <svg class="brand-svg" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <polygon points="13,2 31,2 42,13 42,31 31,42 13,42 2,31 2,13" stroke="#9A7B3E" stroke-width="1.2"/>
+          <polygon points="15,5 29,5 39,15 39,29 29,39 15,39 5,29 5,15" stroke="#141414" stroke-width="0.6" stroke-opacity="0.35"/>
+          <text x="22" y="28.5" text-anchor="middle" fill="#141414" font-family="Playfair Display, Georgia, serif" font-size="20" font-weight="600">S</text>
+        </svg>
+        <span class="brand-meta">
+          <span class="brand-name">Sapjo</span>
+          <span class="brand-sub">Monte-Carlo · Depuis 1949</span>
+        </span>
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-menu">Menu</button>
+        <ul class="nav-list" id="primary-menu">
+          <li><a href="#maison">La maison</a></li>
+          <li><a href="#savoir-faire">Expertises</a></li>
+          <li><a href="#collection">Galerie</a></li>
+          <li><a href="#visite">À domicile</a></li>
+          <li><a href="#contact" class="nav-cta">Rendez-vous</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Présentation de Sapjo">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="kicker">Antiquaire &amp; Joaillier · Monte-Carlo</p>
+            <h1>Sapjo, maison d'antiquités et de joaillerie depuis 1949</h1>
+            <p class="hero-lead">Installée au 3 Avenue Saint-Michel à Monte-Carlo, la maison Sapjo réunit expertise, achat, vente et réparation de bijoux anciens, tableaux, meubles du XVIII<sup>e</sup> siècle, orfèvrerie et porcelaines.</p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn--dark">Prendre rendez-vous</a>
+              <a href="#collection" class="btn btn--outline">Voir la galerie</a>
+            </div>
+            <div class="hero-address">
+              <span>3 Avenue Saint-Michel, 98000 Monaco</span>
+              <span><a href="tel:+37793505434">+377 93 50 54 34</a></span>
+            </div>
+          </div>
+
+          <figure class="hero-frame">
+            <img
+              src="https://le-de.cdn-website.com/671a0d2bcb0541e2b3ca90db21b4468f/dms3rep/multi/opt/9142d052ee934093affc31acaff7756e-1920w.jpg"
+              alt="Intérieur de la boutique Sapjo à Monte-Carlo avec vitrines dorées, orfèvrerie et mobilier ancien"
+              width="1024"
+              height="757"
+              fetchpriority="high"
+            >
+            <figcaption>
+              <span>Le salon Sapjo</span>
+              <span>Monte-Carlo</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="heritage-bar" aria-label="Repères de la maison">
+      <div class="heritage-grid">
+        <div class="heritage-item">
+          <strong>Depuis 1949</strong>
+          <span>Présence historique en Principauté de Monaco</span>
+        </div>
+        <div class="heritage-item">
+          <strong>Syndicat National des Antiquaires</strong>
+          <span>Membre engagé en discrétion et rigueur</span>
+        </div>
+        <div class="heritage-item">
+          <strong>Double héritage</strong>
+          <span>Joaillerie ancienne &amp; objets d'art français du XVIII<sup>e</sup></span>
+        </div>
+        <div class="heritage-item">
+          <strong>Expertise sur rendez-vous</strong>
+          <span>En boutique à Monte-Carlo ou à domicile</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section section--cream" id="maison">
+      <div class="container">
+        <div class="story-copy">
+          <div>
+            <p class="kicker">Histoire &amp; lignée</p>
+            <h2>L'esprit des marchands-merciers parisiens à Monte-Carlo</h2>
+          </div>
+          <p>Née de la rencontre de deux maisons — l'une consacrée à la joaillerie ancienne, l'autre aux meubles et objets d'art français du XVIII<sup>e</sup> siècle — Sapjo perpétue depuis 1949 une sélection éclectique réunissant meubles, sièges, porcelaines, orfèvrerie, bijoux et objets précieux sous un même toit, à deux pas de la place du Casino.</p>
+        </div>
+
+        <figure class="panorama-frame">
+          <img
+            src="https://le-de.cdn-website.com/671a0d2bcb0541e2b3ca90db21b4468f/dms3rep/multi/opt/ddce371420734979b7a57ae80ac08eb8-1920w.jpg"
+            alt="Aquarelle illustrant la boutique Sapjo Antiquités sur l'Avenue Saint-Michel face au Casino de Monte-Carlo"
+            width="1300"
+            height="597"
+            decoding="sync"
+          >
+          <figcaption>Avenue Saint-Michel, Monte-Carlo — Illustration de la maison Sapjo.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--parchment" id="savoir-faire">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Métiers &amp; conseils</p>
+          <h2>Quatre domaines d'expertise et de restauration</h2>
+          <p>Chaque estimation repose sur une étude attentive de la provenance, de la technique, de l'époque et de l'état de conservation.</p>
+        </div>
+
+        <div class="expertise-list">
+          <article class="expertise-row">
+            <span class="exp-num">01</span>
+            <h3>Expertise en antiquités &amp; objets d'art</h3>
+            <p>Étude documentée avant vente ou transmission (auteur, style, matériau, époque, état de conservation) pour votre ancienne porcelaine, horlogerie et orfèvrerie du XVIII<sup>e</sup> siècle à nos jours.</p>
+          </article>
+
+          <article class="expertise-row">
+            <span class="exp-num">02</span>
+            <h3>Bijoux anciens &amp; d'occasion</h3>
+            <p>Achat, vente, expertise et réparation de vos bijoux : colliers, bracelets, bagues, broches, boucles d'oreilles, montres et pièces de joaillerie ancienne, afin de leur rendre leur aspect d'origine.</p>
+          </article>
+
+          <article class="expertise-row">
+            <span class="exp-num">03</span>
+            <h3>Tableaux &amp; œuvres graphiques</h3>
+            <p>Conseil et estimation de tableaux anciens, sculptures, dessins, gravures et photographies par recoupement rigoureux des catalogues et de la provenance.</p>
+          </article>
+
+          <article class="expertise-row">
+            <span class="exp-num">04</span>
+            <h3>Meubles, orfèvrerie &amp; porcelaines</h3>
+            <p>Exposition, vente et restauration de mobilier français d'époque, candélabres, argenterie, vases et porcelaines anciennes présentés dans notre magasin de Monte-Carlo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--salon" id="collection">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker kicker--light">Galerie choisie</p>
+          <h2>Bijoux, tableaux, orfèvrerie et objets précieux</h2>
+          <p>Un aperçu des pièces et mises en scène présentées par Sapjo en boutique et en exposition.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="art-card">
+            <div class="art-img-wrap">
+              <img
+                src="https://le-de.cdn-website.com/671a0d2bcb0541e2b3ca90db21b4468f/dms3rep/multi/opt/3642560f315246a984f663e5fa2024cf-1920w.jpg"
+                alt="Stand d'exposition Sapjo associant mobilier du XVIIIe siècle, tapisserie et vitrines de bijoux"
+                width="1024"
+                height="757"
+                decoding="sync"
+              >
+            </div>
+            <figcaption>
+              <span class="art-cat">Exposition</span>
+              <span class="art-title">Sapjo en exposition</span>
+            </figcaption>
+          </figure>
+
+          <figure class="art-card">
+            <div class="art-img-wrap">
+              <img
+                src="https://le-de.cdn-website.com/671a0d2bcb0541e2b3ca90db21b4468f/dms3rep/multi/opt/8b8fd11664bf4bb7aa9d17fd778f1b2f-1920w.jpg"
+                alt="Broche trembleuse Napoléon III à motif floral sertie de diamants"
+                width="1024"
+                height="745"
+                decoding="sync"
+              >
+            </div>
+            <figcaption>
+              <span class="art-cat">Bijoux anciens</span>
+              <span class="art-title">Broche trembleuse Napoléon III</span>
+            </figcaption>
+          </figure>
+
+          <figure class="art-card">
+            <div class="art-img-wrap">
+              <img
+                src="https://le-de.cdn-website.com/671a0d2bcb0541e2b3ca90db21b4468f/dms3rep/multi/opt/fd38fe3ae76b440abf7419d38dd2ac04-1920w.jpg"
+                alt="Tableau de fleurs dans un vase sur entablement de marbre"
+                width="1024"
+                height="745"
+                decoding="sync"
+              >
+            </div>
+            <figcaption>
+              <span class="art-cat">Tableaux anciens</span>
+              <span class="art-title">Tableau de fleurs</span>
+            </figcaption>
+          </figure>
+
+          <figure class="art-card">
+            <div class="art-img-wrap">
+              <img
+                src="https://le-de.cdn-website.com/671a0d2bcb0541e2b3ca90db21b4468f/dms3rep/multi/opt/47bb2b59166c446a885ad011af317ab7-1920w.jpg"
+                alt="Paire de seaux à rafraîchir en orfèvrerie d'argent ciselé"
+                width="1024"
+                height="745"
+                decoding="sync"
+              >
+            </div>
+            <figcaption>
+              <span class="art-cat">Orfèvrerie</span>
+              <span class="art-title">Seaux à rafraîchir</span>
+            </figcaption>
+          </figure>
+
+          <figure class="art-card">
+            <div class="art-img-wrap">
+              <img
+                src="https://le-de.cdn-website.com/671a0d2bcb0541e2b3ca90db21b4468f/dms3rep/multi/opt/719569466b854da5b4007972ae765fe9-1920w.jpg"
+                alt="Bague anneau large pavée de diamants taillés"
+                width="1024"
+                height="745"
+                decoding="sync"
+              >
+            </div>
+            <figcaption>
+              <span class="art-cat">Joaillerie d'occasion</span>
+              <span class="art-title">Anneau pavé de diamants</span>
+            </figcaption>
+          </figure>
+
+          <figure class="art-card">
+            <div class="art-img-wrap art-img-wrap--cameo">
+              <img
+                src="assets/tabatiere.jpg"
+                alt="Tabatière en or ciselé ornée de deux camées, début XIXe siècle"
+                width="1200"
+                height="552"
+                decoding="sync"
+              >
+            </div>
+            <figcaption>
+              <span class="art-cat">Objets précieux</span>
+              <span class="art-title">Tabatière en or et camées, déb. XIX<sup>e</sup></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--parchment" id="visite">
+      <div class="container">
+        <div class="visit-grid">
+          <div>
+            <p class="kicker">Service privé &amp; déplacements</p>
+            <h2>Expertise à domicile et livraison sur rendez-vous</h2>
+            <p style="margin:1rem 0 0;color:var(--charcoal);">Vous souhaitez connaître la valeur d'un bien hérité ou vous séparer d'une pièce ancienne en toute discrétion ? Les antiquaires de Sapjo se déplacent à votre domicile dans les Alpes-Maritimes et en Principauté pour procéder à l'examen, à l'estimation et à la livraison.</p>
+            <div class="zone-pills" aria-label="Zones d'intervention">
+              <span class="zone-pill">Monaco &amp; Monte-Carlo</span>
+              <span class="zone-pill">Menton</span>
+              <span class="zone-pill">Nice</span>
+              <span class="zone-pill">Cannes</span>
+              <span class="zone-pill">Alpes-Maritimes</span>
+            </div>
+          </div>
+
+          <div class="criteria-card">
+            <h3>Une démarche documentée</h3>
+            <p>Chaque expertise comprend une description complète de l'objet (origine, auteur, style, matériau, date de réalisation, état de conservation) et une estimation de valeur établie en toute confidentialité, conformément aux usages du Syndicat National des Antiquaires.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cream" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <p class="kicker">Nous trouver</p>
+            <h2>La boutique à Monte-Carlo</h2>
+
+            <div class="info-block">
+              <div class="info-row">
+                <span class="info-label">Adresse</span>
+                <span>3 Avenue Saint-Michel<br>Monte-Carlo, 98000 Monaco</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">Téléphone</span>
+                <span><a href="tel:+37793505434">+377 93 50 54 34</a></span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">Courriel</span>
+                <span><a href="mailto:sapjomc@sapjo.com">sapjomc@sapjo.com</a></span>
+              </div>
+            </div>
+
+            <h3 style="margin-top:2rem;">Horaires d'ouverture</h3>
+            <table class="hours-table" aria-label="Horaires d'ouverture de Sapjo">
+              <tbody>
+                <tr>
+                  <th>Lundi</th>
+                  <td>Fermé</td>
+                </tr>
+                <tr>
+                  <th>Mardi – Vendredi</th>
+                  <td>10h00 – 12h30 &middot; 15h00 – 18h30</td>
+                </tr>
+                <tr>
+                  <th>Samedi</th>
+                  <td>Uniquement sur rendez-vous</td>
+                </tr>
+                <tr>
+                  <th>Dimanche</th>
+                  <td>Fermé</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <form class="appointment-form" id="sapjo-form">
+            <h3>Demander une estimation ou une visite</h3>
+            <p>Préparez votre message pour ouvrir votre messagerie vers sapjomc@sapjo.com.</p>
+
+            <div class="field">
+              <label for="s-name">Nom complet</label>
+              <input id="s-name" type="text" placeholder="Votre nom" required>
+            </div>
+            <div class="field">
+              <label for="s-email">Email</label>
+              <input id="s-email" type="email" placeholder="vous@exemple.com" required>
+            </div>
+            <div class="field">
+              <label for="s-subject">Objet de votre demande</label>
+              <select id="s-subject">
+                <option value="Estimation / expertise d'antiquités">Estimation / expertise d'antiquités</option>
+                <option value="Achat, vente ou réparation de bijoux">Achat, vente ou réparation de bijoux</option>
+                <option value="Expertise de tableaux ou objets d'art">Expertise de tableaux ou objets d'art</option>
+                <option value="Rendez-vous en boutique / à domicile">Rendez-vous en boutique / à domicile</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="s-msg">Description sommaire</label>
+              <textarea id="s-msg" rows="4" placeholder="Nature de l'objet, époque supposée, souhait de rendez-vous en boutique ou à domicile..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--dark" style="width:100%;">Préparer mon message</button>
+            <p class="form-feedback" id="s-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="brand">
+        <svg class="brand-svg" viewBox="0 0 44 44" fill="none" aria-hidden="true" style="width:34px;height:34px;">
+          <polygon points="13,2 31,2 42,13 42,31 31,42 13,42 2,31 2,13" stroke="#D5BA7F" stroke-width="1.2"/>
+          <text x="22" y="28.5" text-anchor="middle" fill="#FCFBF8" font-family="Playfair Display, Georgia, serif" font-size="19" font-weight="600">S</text>
+        </svg>
+        <div class="brand-meta">
+          <span class="brand-name" style="color:var(--cream);font-size:1.15rem;">Sapjo</span>
+          <span class="brand-sub" style="color:var(--gold-light);">3 Avenue Saint-Michel · Monte-Carlo</span>
+        </div>
+      </div>
+
+      <nav class="footer-links" aria-label="Liens de pied de page">
+        <a href="#maison">La maison</a>
+        <a href="#savoir-faire">Expertises</a>
+        <a href="#collection">Galerie</a>
+        <a href="#visite">À domicile</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <p class="footer-meta">+377 93 50 54 34 · sapjomc@sapjo.com</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('menu-toggle');
+      var menu = document.getElementById('primary-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var open = menu.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        menu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            menu.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      var form = document.getElementById('sapjo-form');
+      var feedback = document.getElementById('s-feedback');
+      if (form && feedback) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = document.getElementById('s-name').value.trim();
+          var email = document.getElementById('s-email').value.trim();
+          var subjectVal = document.getElementById('s-subject').value;
+          var msg = document.getElementById('s-msg').value.trim();
+          var subject = encodeURIComponent('Demande Sapjo — ' + subjectVal);
+          var body = encodeURIComponent('Nom : ' + name + '\nEmail : ' + email + '\nObjet : ' + subjectVal + '\n\n' + msg);
+          feedback.textContent = 'Ouverture de votre messagerie vers sapjomc@sapjo.com…';
+          window.location.href = 'mailto:sapjomc@sapjo.com?subject=' + subject + '&body=' + body;
+        });
+      }
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="sapjo-monaco" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=sapjo-monaco" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Sapjo", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=sapjo-monaco", "slug": "sapjo-monaco"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

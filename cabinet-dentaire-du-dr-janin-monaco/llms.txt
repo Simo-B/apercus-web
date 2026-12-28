@@ -1,0 +1,23 @@
+# Cabinet dentaire du Dr Janin
+
+> Cabinet dentaire du Dr Janin à Monaco (98000) : soins dentaires, implants, prothèses et dentisterie esthétique.
+
+## Informations principales
+- Activité : chirurgie_dentaire
+- Type Schema.org : Dentist
+- Ville : Monaco
+- Site officiel : https://www.dentistesmonaco.com/
+
+## Prestations
+- Soins dentaires, hygiène et prévention
+- Traitement des gencives
+- Prothèses dentaires
+- Implants dentaires
+- Dentisterie esthétique
+- Accueil des urgences dentaires
+
+## Contact
+- Adresse : 26 bis Boulevard Princesse Charlotte, 98000 Monaco
+- Téléphone : +377 93 30 46 08
+- Email : r.janin@gmail.com
+- Horaires : Lun-Ven 09:00-13:00, 14:00-19:00

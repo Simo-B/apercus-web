@@ -1,0 +1,21 @@
+# DIMCO
+
+> DIMCO offre des solutions personnalisées pour la restauration commerciale et collective à Monaco : conception, installation et maintenance de cuisines professionnelles.
+
+## Informations principales
+- Activité : cuisines_professionnelles
+- Type Schema.org : LocalBusiness
+- Ville : Monaco
+- Site officiel : https://www.dimco.mc/
+
+## Prestations
+- Cuisines professionnelles pour la restauration commerciale
+- Équipements pour la restauration collective
+- Conception et agencement sur mesure
+- Installation technique à Monaco et dans les Alpes-Maritimes
+- Maintenance et dépannage (SAV dédié)
+
+## Contact
+- Adresse : 9 Rue Baron de Sainte-Suzanne, 98000 Monaco
+- Téléphone : +377 97 97 27 00
+- Email : contact@dimco.mc

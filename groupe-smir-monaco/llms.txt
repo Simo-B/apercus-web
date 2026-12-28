@@ -1,0 +1,20 @@
+# Groupe SMIR
+
+> Conseil en investissement immobilier, ventes et locations à Monaco et sur la Côte d'Azur.
+
+## Informations principales
+- Activité : conseil_immobilier
+- Type Schema.org : LocalBusiness
+- Ville : Monaco
+- Site officiel : https://www.groupesmir.com/fr
+
+## Prestations
+- Ventes immobilières à Monaco (studios, appartements, commerces et bureaux)
+- Locations résidentielles et professionnelles à Monaco
+- Conseil en investissement immobilier sur la Côte d'Azur
+- Accompagnement multilingue (français, anglais, italien, russe)
+
+## Contact
+- Adresse : Le Winter Palace, 4 boulevard des Moulins, MC 98000 Monaco
+- Téléphone : +377 92 16 58 00
+- Email : info@groupesmir.com

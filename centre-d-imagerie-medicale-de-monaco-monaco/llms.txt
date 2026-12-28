@@ -1,0 +1,23 @@
+# Centre d'Imagerie Médicale de Monaco
+
+> Centre d'imagerie médicale à Monaco : IRM 3 Tesla, scanner, radiologie numérique, échographie, ostéodensitométrie et sénologie.
+
+## Informations principales
+- Activité : imagerie_medicale
+- Type Schema.org : LocalBusiness
+- Ville : Monaco
+- Site officiel : https://www.cimm-monaco.com/
+
+## Prestations
+- IRM et IRM 3 Tesla
+- Scanner
+- Radiologie numérique
+- Échographie
+- Ostéodensitométrie et imagerie dentaire
+- Sénologie et radiologie interventionnelle
+
+## Contact
+- Adresse : 11 rue du Gabian, 98000 Monaco
+- Téléphone : +377 92 05 74 00
+- Email : admin@cim-monaco.com
+- Horaires : Lun-Ven 07:00-19:00; Sam 08:00-12:00

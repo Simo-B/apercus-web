@@ -1,0 +1,1716 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MC Concept Fermetures — Menuiseries minimalistes &amp; pergolas à Monaco</title>
+  <meta name="description" content="Atelier familial fort de plus de 30 ans d'expérience à Monaco : menuiseries minimalistes aluminium et bois, pergolas bioclimatiques, stores motorisés, garde-corps vitrés et dépannage 24h/24.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500%3B600%3B700&family=Source+Sans+3:wght@400%3B500%3B600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "MC Concept Fermetures",
+    "description": "Atelier de menuiseries intérieures et extérieures sur mesure à Monaco et sur la Côte d'Azur, fort de plus de 30 ans d'expérience.",
+    "url": "https://www.mcconceptfermetures.com/",
+    "telephone": "+377 37 70 64 34",
+    "email": "contact@mcconceptfermetures.com",
+    "image": "https://www.mcconceptfermetures.com/public/img/big/PromenadeWithPergolaandtheSeainMonacojpg_5cb8444fa0b18.jpg",
+    "logo": "https://www.mcconceptfermetures.com/templates/mcconceptfermetures/img/interface/logo.png",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Le Patio Palace, 41 avenue Hector Otto, 1er étage Bureau N°5",
+      "postalCode": "98000",
+      "addressLocality": "Monaco",
+      "addressCountry": "MC"
+    },
+    "areaServed": [
+      "Monaco",
+      "Roquebrune-Cap-Martin",
+      "Cap-d'Ail",
+      "Èze-sur-Mer",
+      "Beaulieu-sur-Mer",
+      "Saint-Jean-Cap-Ferrat",
+      "Villefranche-sur-Mer",
+      "Menton",
+      "La Turbie",
+      "Nice"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --stone: #F4F2EE;
+      --stone-deep: #E8E3DA;
+      --chalk: #FFFFFF;
+      --graphite: #1C1E21;
+      --graphite-soft: #26292E;
+      --ink: #22252A;
+      --muted: #52575F;
+      --bronze: #9A7448;
+      --bronze-text: #73532D;
+      --bronze-light: #C9A679;
+      --hairline: rgba(28, 30, 33, 0.13);
+      --hairline-light: rgba(255, 255, 255, 0.18);
+      --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+      --font-sans: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --radius: 4px;
+      --container: min(1240px, 100% - 2.5rem);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      color: var(--ink);
+      background-color: var(--stone);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--bronze-text);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: var(--container);
+      margin-inline: auto;
+    }
+
+    /* Skip link */
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100%;
+      inset-inline-start: 1rem;
+      background: var(--graphite);
+      color: var(--chalk);
+      padding: 0.65rem 1.1rem;
+      z-index: 1000;
+      border-radius: var(--radius);
+    }
+    .skip-link:focus {
+      inset-block-start: 1rem;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(244, 242, 238, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      min-height: 4.85rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.85rem;
+      min-width: 0;
+      flex-shrink: 0;
+    }
+
+    .brand img {
+      width: 48px;
+      height: 44px;
+      object-fit: contain;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      color: var(--graphite);
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--bronze-text);
+    }
+
+    .nav-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.5rem 0.8rem;
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius);
+      background: var(--chalk);
+      color: var(--graphite);
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 1.85rem;
+    }
+
+    .site-nav a.nav-link {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--ink);
+      position: relative;
+      padding-block: 0.25rem;
+      white-space: nowrap;
+      transition: color 0.2s var(--ease);
+    }
+
+    .site-nav a.nav-link::after {
+      content: "";
+      position: absolute;
+      inset-inline: 0;
+      inset-block-end: 0;
+      height: 1px;
+      background: var(--bronze);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.25s var(--ease);
+    }
+
+    .site-nav a.nav-link:hover {
+      color: var(--bronze-text);
+    }
+
+    .site-nav a.nav-link:hover::after {
+      transform: scaleX(1);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      padding: 0.8rem 1.5rem;
+      border-radius: var(--radius);
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease), transform 0.2s var(--ease);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--graphite);
+      color: var(--chalk);
+    }
+
+    .btn-primary:hover {
+      background: var(--bronze-text);
+    }
+
+    .btn-bronze {
+      background: var(--bronze-text);
+      color: var(--chalk);
+    }
+
+    .btn-bronze:hover {
+      background: #5E4222;
+    }
+
+    .btn-ghost-light {
+      background: rgba(28, 30, 33, 0.45);
+      color: var(--chalk);
+      border-color: rgba(255, 255, 255, 0.65);
+      backdrop-filter: blur(6px);
+    }
+
+    .btn-ghost-light:hover {
+      background: var(--chalk);
+      color: var(--graphite);
+      border-color: var(--chalk);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--graphite);
+      border-color: var(--graphite);
+    }
+
+    .btn-outline:hover {
+      background: var(--graphite);
+      color: var(--chalk);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: min(86vh, 780px);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      background: var(--graphite);
+      color: var(--chalk);
+      overflow: hidden;
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(20, 22, 25, 0.88) 0%, rgba(20, 22, 25, 0.62) 48%, rgba(20, 22, 25, 0.25) 100%),
+        linear-gradient(180deg, rgba(20, 22, 25, 0.25) 0%, rgba(20, 22, 25, 0.82) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding-block: 5rem 3.5rem;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--bronze-light);
+      margin-bottom: 1.15rem;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: var(--bronze-light);
+    }
+
+    .eyebrow-dark {
+      color: var(--bronze-text);
+    }
+    .eyebrow-dark::before {
+      background: var(--bronze);
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.25rem, 4.8vw, 4rem);
+      font-weight: 600;
+      line-height: 1.1;
+      letter-spacing: -0.015em;
+      max-width: 18ch;
+      margin: 0 0 1.25rem;
+      color: var(--chalk);
+    }
+
+    .hero-lead {
+      font-size: clamp(1.05rem, 1.5vw, 1.22rem);
+      line-height: 1.6;
+      max-width: 54ch;
+      color: rgba(255, 255, 255, 0.92);
+      margin: 0 0 2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      align-items: center;
+    }
+
+    .hero-datum {
+      position: relative;
+      z-index: 2;
+      border-top: 1px solid var(--hairline-light);
+      background: rgba(24, 26, 29, 0.72);
+      backdrop-filter: blur(8px);
+    }
+
+    .datum-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+      padding-block: 1.15rem;
+    }
+
+    .datum-item {
+      border-left: 1px solid rgba(201, 166, 121, 0.45);
+      padding-left: 0.9rem;
+    }
+
+    .datum-item:first-child {
+      border-left: 0;
+      padding-left: 0;
+    }
+
+    .datum-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--bronze-light);
+    }
+
+    .datum-val {
+      display: block;
+      font-size: 0.98rem;
+      font-weight: 500;
+      color: var(--chalk);
+      margin-top: 0.15rem;
+    }
+
+    /* Section base */
+    .section {
+      padding-block: clamp(4rem, 7vw, 6.5rem);
+    }
+
+    .section-chalk {
+      background: var(--chalk);
+      border-block: 1px solid var(--hairline);
+    }
+
+    .section-dark {
+      background: var(--graphite);
+      color: var(--chalk);
+    }
+
+    .section-head {
+      max-width: 62ch;
+      margin-bottom: 3rem;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 3.2vw, 2.8rem);
+      font-weight: 600;
+      line-height: 1.16;
+      letter-spacing: -0.01em;
+      margin: 0 0 0.85rem;
+      color: var(--graphite);
+    }
+
+    .section-dark .section-title {
+      color: var(--chalk);
+    }
+
+    .section-desc {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .section-dark .section-desc {
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    /* Savoir-faire split */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: clamp(2.5rem, 5vw, 4.5rem);
+      align-items: center;
+    }
+
+    .editorial-photo {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--stone-deep);
+      aspect-ratio: 3 / 2;
+      box-shadow: 0 24px 60px rgba(28, 30, 33, 0.08);
+    }
+
+    .editorial-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .editorial-caption {
+      margin-top: 0.85rem;
+      font-size: 0.86rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      border-top: 1px solid var(--hairline);
+      padding-top: 0.6rem;
+    }
+
+    .services-ledger {
+      margin: 2rem 0 0;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .services-ledger li {
+      display: grid;
+      grid-template-columns: 2.5rem 1fr;
+      gap: 0.75rem;
+      align-items: start;
+      padding-block: 1rem;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .ledger-num {
+      font-family: var(--font-serif);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--bronze-text);
+      padding-top: 0.1rem;
+    }
+
+    .ledger-title {
+      display: block;
+      font-weight: 600;
+      color: var(--graphite);
+      font-size: 1.02rem;
+    }
+
+    .ledger-detail {
+      display: block;
+      font-size: 0.93rem;
+      color: var(--muted);
+      margin-top: 0.15rem;
+    }
+
+    /* Monograph Realisations */
+    .mono-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 1.75rem;
+    }
+
+    .mono-card {
+      grid-column: span 6;
+      background: var(--stone);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+    }
+
+    .mono-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 20px 44px rgba(28, 30, 33, 0.08);
+    }
+
+    .mono-card.wide {
+      grid-column: span 7;
+    }
+
+    .mono-card.narrow {
+      grid-column: span 5;
+    }
+
+    .mono-media {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: var(--stone-deep);
+    }
+
+    .mono-card.narrow .mono-media {
+      aspect-ratio: 4 / 3;
+    }
+
+    .mono-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s var(--ease);
+    }
+
+    .mono-card:hover .mono-media img {
+      transform: scale(1.03);
+    }
+
+    .mono-body {
+      padding: 1.5rem 1.65rem 1.75rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .mono-tag {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--bronze-text);
+      margin-bottom: 0.45rem;
+    }
+
+    .mono-body h3 {
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      font-weight: 600;
+      margin: 0 0 0.6rem;
+      color: var(--graphite);
+      line-height: 1.25;
+    }
+
+    .mono-body p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .brand-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: auto;
+      padding-top: 1.15rem;
+    }
+
+    .brand-chip {
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      color: var(--graphite);
+      border: 1px solid var(--hairline);
+      background: var(--chalk);
+      padding: 0.28rem 0.65rem;
+      border-radius: 2px;
+    }
+
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--chalk);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius);
+    }
+
+    .tech-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+      text-align: left;
+    }
+
+    .tech-table th,
+    .tech-table td {
+      padding: 1.1rem 1.4rem;
+      border-bottom: 1px solid var(--hairline);
+      vertical-align: top;
+    }
+
+    .tech-table thead th {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      font-weight: 600;
+      background: var(--graphite);
+      color: var(--chalk);
+      border-bottom: 0;
+    }
+
+    .tech-table thead th.highlight-col {
+      background: var(--bronze-text);
+    }
+
+    .tech-table tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .tech-table tbody th {
+      font-weight: 600;
+      color: var(--graphite);
+      width: 28%;
+      background: rgba(244, 242, 238, 0.55);
+    }
+
+    .tech-table td.highlight-cell {
+      font-weight: 500;
+      color: var(--graphite);
+      background: rgba(154, 116, 72, 0.06);
+    }
+
+    .tech-points {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem 2rem;
+      margin-top: 2rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .tech-points li {
+      display: flex;
+      gap: 0.7rem;
+      align-items: flex-start;
+      font-size: 0.96rem;
+      color: var(--ink);
+    }
+
+    .tech-points svg {
+      flex-shrink: 0;
+      margin-top: 0.25rem;
+      color: var(--bronze-text);
+    }
+
+    /* Dark Depannage & Systems Band */
+    .dark-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: clamp(2.5rem, 5vw, 4rem);
+      align-items: center;
+    }
+
+    .systems-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-top: 1.65rem;
+    }
+
+    .system-badge {
+      padding: 0.45rem 0.9rem;
+      border: 1px solid rgba(201, 166, 121, 0.45);
+      border-radius: 2px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--chalk);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .service-callout {
+      margin-top: 2rem;
+      padding: 1.35rem 1.5rem;
+      background: var(--graphite-soft);
+      border-left: 3px solid var(--bronze-light);
+      border-radius: 0 var(--radius) var(--radius) 0;
+    }
+
+    .service-callout strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      color: var(--chalk);
+      margin-bottom: 0.35rem;
+    }
+
+    .service-callout p {
+      margin: 0 0 0.85rem;
+      color: rgba(255, 255, 255, 0.84);
+      font-size: 0.95rem;
+    }
+
+    .dark-photo {
+      border-radius: var(--radius);
+      overflow: hidden;
+      aspect-ratio: 3 / 2;
+      border: 1px solid var(--hairline-light);
+    }
+
+    .dark-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Contact Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: clamp(2.5rem, 5vw, 4.5rem);
+      align-items: start;
+    }
+
+    .contact-list {
+      list-style: none;
+      margin: 1.75rem 0 0;
+      padding: 0;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .contact-list li {
+      padding-block: 1.05rem;
+      border-bottom: 1px solid var(--hairline);
+      display: grid;
+      grid-template-columns: 6.5rem 1fr;
+      gap: 1rem;
+      align-items: baseline;
+    }
+
+    .contact-key {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--bronze-text);
+    }
+
+    .contact-val {
+      font-size: 1rem;
+      color: var(--graphite);
+      font-weight: 500;
+    }
+
+    .contact-val a:hover {
+      color: var(--bronze-text);
+      text-decoration: underline;
+    }
+
+    .zone-wrap {
+      margin-top: 1.85rem;
+    }
+
+    .zone-title {
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 0.75rem;
+    }
+
+    .zone-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .zone-chip {
+      font-size: 0.84rem;
+      padding: 0.28rem 0.7rem;
+      background: var(--chalk);
+      border: 1px solid var(--hairline);
+      border-radius: 2px;
+      color: var(--ink);
+    }
+
+    /* Form card */
+    .form-card {
+      background: var(--chalk);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius);
+      padding: clamp(1.75rem, 3vw, 2.5rem);
+      box-shadow: 0 20px 50px rgba(28, 30, 33, 0.05);
+    }
+
+    .form-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 600;
+      margin: 0 0 0.4rem;
+      color: var(--graphite);
+    }
+
+    .form-card > p {
+      margin: 0 0 1.5rem;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .field {
+      margin-bottom: 1.05rem;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--graphite);
+      margin-bottom: 0.35rem;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 0.72rem 0.85rem;
+      font-family: var(--font-sans);
+      font-size: 0.98rem;
+      color: var(--ink);
+      background: var(--stone);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius);
+      transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease);
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--bronze-text);
+      background: var(--chalk);
+    }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 110px;
+    }
+
+    .form-note {
+      margin-top: 0.85rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .form-status {
+      margin-top: 0.85rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--bronze-text);
+      min-height: 1.25rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--graphite);
+      color: rgba(255, 255, 255, 0.86);
+      padding-block: 3.5rem 2.25rem;
+      border-top: 3px solid var(--bronze);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 2.5rem;
+      padding-bottom: 2.25rem;
+      border-bottom: 1px solid var(--hairline-light);
+    }
+
+    .footer-logo-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: var(--chalk);
+      color: var(--graphite);
+      padding: 0.5rem 0.95rem;
+      border-radius: var(--radius);
+      margin-bottom: 1rem;
+    }
+
+    .footer-logo-chip img {
+      width: 38px;
+      height: 35px;
+      object-fit: contain;
+    }
+
+    .footer-logo-chip span {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .footer-col h4 {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--chalk);
+      margin: 0 0 0.85rem;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .footer-col li {
+      margin-bottom: 0.45rem;
+      font-size: 0.93rem;
+    }
+
+    .footer-col a:hover {
+      color: var(--bronze-light);
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .site-nav {
+        display: none;
+        position: absolute;
+        inset-inline: 0;
+        inset-block-start: 100%;
+        background: var(--chalk);
+        border-bottom: 1px solid var(--hairline);
+        padding: 1.25rem 1.25rem 1.5rem;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.85rem;
+        box-shadow: 0 18px 36px rgba(28, 30, 33, 0.12);
+      }
+
+      .site-nav.is-open {
+        display: flex;
+      }
+
+      .site-nav a.nav-link {
+        padding-block: 0.45rem;
+        border-bottom: 1px solid var(--hairline);
+      }
+
+      .datum-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .datum-item:nth-child(3) {
+        border-left: 0;
+        padding-left: 0;
+      }
+
+      .split-grid,
+      .dark-grid,
+      .contact-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .mono-card,
+      .mono-card.wide,
+      .mono-card.narrow {
+        grid-column: span 12;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        width: min(100% - 1.5rem, 1240px);
+      }
+
+      .brand-name {
+        font-size: 0.98rem;
+      }
+
+      .brand-sub {
+        font-size: 0.65rem;
+      }
+
+      .hero-content {
+        padding-block: 3.75rem 2.5rem;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .datum-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+
+      .field-row,
+      .tech-points {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-list li {
+        grid-template-columns: 1fr;
+        gap: 0.2rem;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="MC Concept Fermetures — Accueil">
+        <img src="https://www.mcconceptfermetures.com/templates/mcconceptfermetures/img/interface/logo.png" alt="Logo MC Concept Fermetures" width="48" height="44">
+        <span class="brand-text">
+          <span class="brand-name">MC Concept Fermetures</span>
+          <span class="brand-sub">Monaco &middot; Sur mesure</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" id="nav-toggle">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+        <span>Menu</span>
+      </button>
+
+      <nav class="site-nav" id="main-nav" aria-label="Navigation principale">
+        <a class="nav-link" href="#savoir-faire">Savoir-faire</a>
+        <a class="nav-link" href="#realisations">Réalisations</a>
+        <a class="nav-link" href="#technique">Solutions</a>
+        <a class="nav-link" href="#depannage">Dépannage</a>
+        <a class="btn btn-primary" href="#contact">Demander un devis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" id="accueil" aria-label="Présentation">
+      <img
+        class="hero-media"
+        src="https://www.mcconceptfermetures.com/public/img/big/PromenadeWithPergolaandtheSeainMonacojpg_5cb8444fa0b18.jpg"
+        alt="Pergola architecturale face à la mer Méditerranée à Monaco"
+        width="1600"
+        height="1067"
+        fetchpriority="high"
+      >
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <span class="eyebrow">Le Patio Palace &middot; Principauté de Monaco</span>
+        <h1>Menuiseries minimalistes &amp; pergolas sur mesure à Monaco</h1>
+        <p class="hero-lead">
+          Atelier familial fort de plus de 30 ans d'expérience, MC Concept Fermetures conçoit et pose vos menuiseries aluminium et bois, pergolas bioclimatiques, stores motorisés et fermetures architecturales sur la Riviera.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-bronze" href="#contact">Étudier votre projet</a>
+          <a class="btn btn-ghost-light" href="tel:+37737706434">+377 37 70 64 34</a>
+        </div>
+      </div>
+
+      <div class="hero-datum">
+        <div class="container datum-grid">
+          <div class="datum-item">
+            <span class="datum-label">Expérience</span>
+            <span class="datum-val">Plus de 30 ans en création</span>
+          </div>
+          <div class="datum-item">
+            <span class="datum-label">Entreprise</span>
+            <span class="datum-val">Maison familiale monégasque</span>
+          </div>
+          <div class="datum-item">
+            <span class="datum-label">Matières</span>
+            <span class="datum-val">Aluminium, bois &amp; vitrages</span>
+          </div>
+          <div class="datum-item">
+            <span class="datum-label">Maintenance</span>
+            <span class="datum-val">Dépannage &amp; entretien 24h/24</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="savoir-faire">
+      <div class="container split-grid">
+        <div>
+          <span class="eyebrow eyebrow-dark">L'atelier</span>
+          <h2 class="section-title">La rigueur architecturale au service de la lumière</h2>
+          <p class="section-desc">
+            Basée en plein cœur de la Principauté de Monaco, notre entreprise familiale accompagne propriétaires, architectes et résidences de standing du conseil amont jusqu'à la pose de fermetures sur mesure, conçues pour résister à l'exposition saline et au vent méditerranéens.
+          </p>
+
+          <ol class="services-ledger">
+            <li>
+              <span class="ledger-num">01</span>
+              <div>
+                <span class="ledger-title">Menuiseries minimalistes aluminium et bois</span>
+                <span class="ledger-detail">Baies vitrées XL, murs-rideaux à rupture de pont thermique, ouvrants sur mesure et isolation phonique et thermique.</span>
+              </div>
+            </li>
+            <li>
+              <span class="ledger-num">02</span>
+              <div>
+                <span class="ledger-title">Pergolas bioclimatiques sur mesure</span>
+                <span class="ledger-detail">Lames orientables motorisées pour moduler ombre, ventilation et lumière en toute saison sur terrasses et villas.</span>
+              </div>
+            </li>
+            <li>
+              <span class="ledger-num">03</span>
+              <div>
+                <span class="ledger-title">Stores toile extérieurs motorisés</span>
+                <span class="ledger-detail">Stores coffres, stores bannes et protections solaires intérieures vénitiennes et occultantes.</span>
+              </div>
+            </li>
+            <li>
+              <span class="ledger-num">04</span>
+              <div>
+                <span class="ledger-title">Fermetures intérieures et extérieures pour résidences</span>
+                <span class="ledger-detail">Garde-corps vitrés, fenêtres, portes blindées, portes de garage sectionnelles motorisées et vitrages sablés sur mesure.</span>
+              </div>
+            </li>
+            <li>
+              <span class="ledger-num">05</span>
+              <div>
+                <span class="ledger-title">Dépannage et entretien</span>
+                <span class="ledger-detail">Maintenance préventive et intervention d'urgence 24h/24 à Monaco sur vos menuiseries et fermetures.</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div>
+          <figure style="margin:0;">
+            <div class="editorial-photo">
+              <img
+                src="https://www.mcconceptfermetures.com/public/img/big/Menuiserieminimaliste2jpg_5ccaa86bb3b84.jpg"
+                alt="Villa contemporaine équipée de grandes menuiseries minimalistes vitrées donnant sur la piscine"
+                width="1600"
+                height="1067"
+                loading="lazy"
+              >
+            </div>
+            <figcaption class="editorial-caption">
+              <span>Menuiseries minimalistes &amp; surfaces vitrées toute hauteur</span>
+              <span>Côte d'Azur</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-chalk" id="realisations">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow eyebrow-dark">Catalogue &amp; savoir-faire</span>
+          <h2 class="section-title">Des ouvrages pensés pour chaque façade</h2>
+          <p class="section-desc">
+            Du projet résidentiel le plus simple à la réalisation architecturale complexe, chaque ouverture est étudiée selon les contraintes de votre bâti et de son exposition maritime.
+          </p>
+        </div>
+
+        <div class="mono-grid">
+          <article class="mono-card wide">
+            <div class="mono-media">
+              <img
+                src="https://www.mcconceptfermetures.com/public/img/big/menuiserieminimalistejpg_5ccaa78389147.jpg"
+                alt="Intégration épurée de menuiseries aluminium minimalistes sur mesure"
+                width="1600"
+                height="1200"
+                loading="lazy"
+              >
+            </div>
+            <div class="mono-body">
+              <span class="mono-tag">Menuiseries minimalistes</span>
+              <h3>Finesse des profilés &amp; isolation renforcée</h3>
+              <p>
+                Pose de murs-rideaux aluminium à rupture de pont thermique, coulissants grande largeur et ouvrants à la française avec dépose complète et finitions bicolores sur mesure.
+              </p>
+              <div class="brand-chips">
+                <span class="brand-chip">SCHÜCO FW50</span>
+                <span class="brand-chip">SCHÜCO Corona 70</span>
+                <span class="brand-chip">Technal Soleal</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="mono-card narrow">
+            <div class="mono-media">
+              <img
+                src="https://www.mcconceptfermetures.com/public/img/big/PergolaseenfromthePooljpg_5cb89af07e54a.jpg"
+                alt="Pergola bioclimatique installée en bord de piscine sur la Riviera"
+                width="1177"
+                height="785"
+                loading="lazy"
+              >
+            </div>
+            <div class="mono-body">
+              <span class="mono-tag">Extérieurs</span>
+              <h3>Pergolas bioclimatiques</h3>
+              <p>
+                Structures adossées ou autoportantes à lames orientables motorisées, fermetures latérales vitrées et finitions thermolaquées adaptées aux terrasses monégasques.
+              </p>
+              <div class="brand-chips">
+                <span class="brand-chip">Corradi Maestro</span>
+                <span class="brand-chip">Alba Butterfly</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="mono-card narrow">
+            <div class="mono-media">
+              <img
+                src="https://www.mcconceptfermetures.com/public/img/big/gardecorpspose1jpg_5ccab3c0b31b7.jpg"
+                alt="Garde-corps vitré architectural posé sur terrasse et balcon de villa contemporaine"
+                width="1600"
+                height="1048"
+                loading="lazy"
+              >
+            </div>
+            <div class="mono-body">
+              <span class="mono-tag">Sécurité &amp; transparence</span>
+              <h3>Garde-corps vitrés</h3>
+              <p>
+                Lignes transparentes préservant la vue mer sur les balcons, terrasses et escaliers de villas et d'appartements contemporains.
+              </p>
+              <div class="brand-chips">
+                <span class="brand-chip">Sur mesure</span>
+                <span class="brand-chip">Extérieur &amp; intérieur</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="mono-card wide">
+            <div class="mono-media">
+              <img
+                src="https://www.mcconceptfermetures.com/public/img/big/Kitchenwithwhitewindowblindsjpg_5cb849995bb34.jpg"
+                alt="Stores vénitiens intérieurs blancs pour une maîtrise fine de la luminosité"
+                width="1600"
+                height="1066"
+                loading="lazy"
+              >
+            </div>
+            <div class="mono-body">
+              <span class="mono-tag">Protection solaire</span>
+              <h3>Stores intérieurs &amp; toile extérieure motorisée</h3>
+              <p>
+                Stores intérieurs vénitiens à lamelles orientables, stores occultants et stores bannes coffres motorisés pour maîtriser chaleur, éblouissement et intimité face à la mer.
+              </p>
+              <div class="brand-chips">
+                <span class="brand-chip">Matest Dynasta</span>
+                <span class="brand-chip">Motorisation domotique</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="technique">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow eyebrow-dark">Approche technique</span>
+          <h2 class="section-title">Intégration discrète : volet classique ou bloc-baie</h2>
+          <p class="section-desc">
+            Dans les rénovations d'appartements de standing entre Monaco et Menton, le choix d'un coulissant avec protection solaire intégrée préserve la pureté des façades et le confort acoustique.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="tech-table">
+            <thead>
+              <tr>
+                <th scope="col">Caractéristique</th>
+                <th scope="col">Volet classique</th>
+                <th scope="col" class="highlight-col">Volet roulant intégré (bloc-baie)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Impact visuel</th>
+                <td>Coffre apparent extérieur</td>
+                <td class="highlight-cell">Intégration totale au bâti, coffre quasi invisible</td>
+              </tr>
+              <tr>
+                <th scope="row">Étanchéité air / eau</th>
+                <td>Standard</td>
+                <td class="highlight-cell">Performance certifiée bloc-baie</td>
+              </tr>
+              <tr>
+                <th scope="row">Automatisation</th>
+                <td>Optionnelle</td>
+                <td class="highlight-cell">Nativement compatible domotique</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <ul class="tech-points">
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Centralisation des commandes via smartphone ou tablette.</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Isolation acoustique renforcée contre les nuisances sonores urbaines.</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Sécurité accrue avec lames de volets anti-crochetage.</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Structure aluminium à rupture de pont thermique adaptée au bord de mer.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="depannage">
+      <div class="container dark-grid">
+        <div>
+          <span class="eyebrow">Réactivité &amp; pérennité</span>
+          <h2 class="section-title">Partenaires sélectionnés &amp; dépannage à Monaco</h2>
+          <p class="section-desc">
+            Certains établissements des plus prestigieux de la Principauté nous font confiance pour leurs réalisations sur mesure et leur suivi technique durable.
+          </p>
+
+          <div class="systems-row" aria-label="Gammes et marques installées">
+            <span class="system-badge">SCHÜCO</span>
+            <span class="system-badge">Technal</span>
+            <span class="system-badge">Corradi</span>
+            <span class="system-badge">Matest</span>
+            <span class="system-badge">Alba Butterfly</span>
+          </div>
+
+          <div class="service-callout">
+            <strong>Entretien et dépannage urgence à Monaco 24h/24</strong>
+            <p>
+              Une motorisation bloquée, une menuiserie à régler ou un entretien périodique à planifier ? Notre équipe intervient directement en Principauté.
+            </p>
+            <a class="btn btn-bronze" href="tel:+37737706434">Appeler le +377 37 70 64 34</a>
+          </div>
+        </div>
+
+        <div class="dark-photo">
+          <img
+            src="https://www.mcconceptfermetures.com/public/img/big/monaco30039961280jpg_5cc86f459a794.jpg"
+            alt="Vue panoramique sur la Principauté de Monaco et le port"
+            width="1600"
+            height="1056"
+            loading="lazy"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow eyebrow-dark">Contact &amp; rendez-vous</span>
+          <h2 class="section-title">Parlons de votre projet à Monaco</h2>
+          <p class="section-desc">
+            Nos techniciens vous conseillent en amont et préparent une étude précise et personnalisée pour vos menuiseries, pergolas ou fermetures.
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-key">Entreprise</span>
+              <span class="contact-val">MC Concept Fermetures</span>
+            </li>
+            <li>
+              <span class="contact-key">Adresse</span>
+              <span class="contact-val">Le Patio Palace, 41 avenue Hector Otto, 1er étage Bureau N°5, 98000 Monaco</span>
+            </li>
+            <li>
+              <span class="contact-key">Téléphone</span>
+              <span class="contact-val"><a href="tel:+37737706434">+377 37 70 64 34</a></span>
+            </li>
+            <li>
+              <span class="contact-key">E-mail</span>
+              <span class="contact-val"><a href="mailto:contact@mcconceptfermetures.com">contact@mcconceptfermetures.com</a></span>
+            </li>
+          </ul>
+
+          <div class="zone-wrap">
+            <p class="zone-title">Zone d'intervention</p>
+            <div class="zone-chips">
+              <span class="zone-chip">Monaco</span>
+              <span class="zone-chip">Roquebrune-Cap-Martin</span>
+              <span class="zone-chip">Cap-d'Ail</span>
+              <span class="zone-chip">Èze-sur-Mer</span>
+              <span class="zone-chip">Beaulieu-sur-Mer</span>
+              <span class="zone-chip">Saint-Jean-Cap-Ferrat</span>
+              <span class="zone-chip">Villefranche-sur-Mer</span>
+              <span class="zone-chip">Menton</span>
+              <span class="zone-chip">La Turbie</span>
+              <span class="zone-chip">Nice</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3>Demande d'étude sur mesure</h3>
+          <p>Préparez votre message — votre messagerie s'ouvrira pré-remplie vers contact@mcconceptfermetures.com.</p>
+          <form id="contact-form">
+            <div class="field-row">
+              <div class="field">
+                <label for="f-nom">Nom *</label>
+                <input type="text" id="f-nom" name="nom" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="f-tel">Téléphone *</label>
+                <input type="tel" id="f-tel" name="telephone" autocomplete="tel" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-sujet">Type de projet</label>
+              <select id="f-sujet" name="sujet">
+                <option>Menuiseries minimalistes aluminium / bois</option>
+                <option>Pergola bioclimatique sur mesure</option>
+                <option>Stores toile motorisés / stores intérieurs</option>
+                <option>Garde-corps vitrés / fermetures</option>
+                <option>Dépannage &amp; entretien</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-msg">Votre projet *</label>
+              <textarea id="f-msg" name="message" required placeholder="Localisation (Monaco, villa ou appartement), nature des menuiseries souhaitées..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Préparer ma demande par e-mail</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="form-note">Bureau à votre écoute du lundi au vendredi de 8h à 12h et de 14h à 18h.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo-chip">
+            <img src="https://www.mcconceptfermetures.com/templates/mcconceptfermetures/img/interface/logo.png" alt="Logo MC Concept Fermetures" width="38" height="35">
+            <span>MC Concept Fermetures</span>
+          </div>
+          <p style="margin:0; max-width:34ch; font-size:0.93rem;">
+            Atelier de menuiseries intérieures et extérieures sur mesure à Monaco et sur la Côte d'Azur, fort de plus de 30 ans d'expérience.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#savoir-faire">Savoir-faire</a></li>
+            <li><a href="#realisations">Réalisations</a></li>
+            <li><a href="#technique">Solutions techniques</a></li>
+            <li><a href="#depannage">Dépannage &amp; entretien</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Coordonnées</h4>
+          <ul>
+            <li>Le Patio Palace, 41 avenue Hector Otto</li>
+            <li>1er étage Bureau N°5, 98000 Monaco</li>
+            <li><a href="tel:+37737706434">+377 37 70 64 34</a></li>
+            <li><a href="mailto:contact@mcconceptfermetures.com">contact@mcconceptfermetures.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 MC Concept Fermetures — Principauté de Monaco</span>
+        <span>Menuiseries minimalistes &middot; Pergolas &middot; Stores &middot; Fermetures</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById("nav-toggle");
+      var nav = document.getElementById("main-nav");
+      if (toggle && nav) {
+        toggle.addEventListener("click", function () {
+          var open = nav.classList.toggle("is-open");
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+        nav.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            nav.classList.remove("is-open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      var form = document.getElementById("contact-form");
+      var status = document.getElementById("form-status");
+      if (form && status) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var nom = document.getElementById("f-nom").value.trim();
+          var tel = document.getElementById("f-tel").value.trim();
+          var sujet = document.getElementById("f-sujet").value;
+          var msg = document.getElementById("f-msg").value.trim();
+          var subject = encodeURIComponent("Demande d'étude — " + sujet);
+          var body = encodeURIComponent(
+            "Nom : " + nom + "\nTéléphone : " + tel + "\nProjet : " + sujet + "\n\nMessage :\n" + msg
+          );
+          status.textContent = "Ouverture de votre messagerie vers contact@mcconceptfermetures.com…";
+          window.location.href = "mailto:contact@mcconceptfermetures.com?subject=" + subject + "&body=" + body;
+        });
+      }
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="mc-concept-fermetures-monaco" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=mc-concept-fermetures-monaco" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "MC Concept Fermetures", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=mc-concept-fermetures-monaco", "slug": "mc-concept-fermetures-monaco"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

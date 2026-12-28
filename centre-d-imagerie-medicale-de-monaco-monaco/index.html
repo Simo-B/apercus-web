@@ -1,0 +1,1710 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centre d'Imagerie Médicale de Monaco — IRM 3 Tesla, Scanner &amp; Radiologie</title>
+  <meta name="description" content="Centre d'Imagerie Médicale de Monaco (C.I.M.M) à Fontvieille : IRM 3 Tesla, IRM, scanner, radiologie numérique, échographie, ostéodensitométrie, imagerie dentaire, sénologie et radiologie interventionnelle.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500%3B600&family=Plus+Jakarta+Sans:wght@400%3B500%3B600%3B700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Centre d'Imagerie Médicale de Monaco",
+    "url": "https://www.cimm-monaco.com/",
+    "telephone": "+377 92 05 74 00",
+    "email": "admin@cim-monaco.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "11 rue du Gabian",
+      "postalCode": "98000",
+      "addressLocality": "Monaco",
+      "addressCountry": "MC"
+    },
+    "openingHours": [
+      "Mo-Fr 07:00-19:00",
+      "Sa 08:00-12:00"
+    ],
+    "image": "https://le-de.cdn-website.com/a8ab8c1e03034e5289f2eb436d0bb8e3/dms3rep/multi/opt/LOGO-CIMM-198h.png",
+    "sameAs": [
+      "https://www.doctolib.fr/centre-d-imagerie-medicale/monaco/cimm-cism-monaco"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg-white: #FFFFFF;
+      --bg-ice: #F3F7FA;
+      --bg-ice-deep: #E8EFF5;
+      --navy: #0F2D4A;
+      --navy-soft: #1B4166;
+      --teal: #1D7A85;
+      --teal-dark: #145F68;
+      --ink: #132536;
+      --ink-muted: #45596B;
+      --border: #D9E4EC;
+      --border-strong: #C1D2DF;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-sm: 0 2px 10px rgba(15, 45, 74, 0.05);
+      --shadow-md: 0 12px 32px rgba(15, 45, 74, 0.08);
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+      --container: 1200px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--ink);
+      background-color: var(--bg-white);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--teal);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 1000;
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 12px 18px;
+      font-weight: 600;
+      border-radius: 0 0 8px 0;
+    }
+    .skip-link:focus {
+      left: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: clamp(16px, 4vw, 32px);
+    }
+
+    /* Top utility strip */
+    .topbar {
+      background-color: var(--navy);
+      color: #E7F0F7;
+      font-size: 0.8125rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 20px;
+      padding-block: 8px;
+    }
+    .topbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 18px;
+    }
+    .topbar-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+    .topbar-item svg {
+      flex-shrink: 0;
+      opacity: 0.85;
+    }
+    .topbar a:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 76px;
+      padding-block: 10px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .brand-logo {
+      height: 46px;
+      width: auto;
+      flex-shrink: 0;
+      object-fit: contain;
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+      min-width: 0;
+    }
+    .brand-name {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+    .brand-sub {
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .nav-list {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-list a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink);
+      padding-block: 6px;
+      position: relative;
+      transition: color 0.18s ease;
+    }
+    .nav-list a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      background: var(--teal);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.2s ease;
+    }
+    .nav-list a:hover {
+      color: var(--teal-dark);
+    }
+    .nav-list a:hover::after {
+      transform: scaleX(1);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-sans);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      line-height: 1.2;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background-color: var(--teal);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover {
+      background-color: var(--teal-dark);
+      transform: translateY(-1px);
+    }
+    .btn-navy {
+      background-color: var(--navy);
+      color: #FFFFFF;
+    }
+    .btn-navy:hover {
+      background-color: var(--navy-soft);
+      transform: translateY(-1px);
+    }
+    .btn-outline {
+      background-color: #FFFFFF;
+      color: var(--navy);
+      border-color: var(--border-strong);
+    }
+    .btn-outline:hover {
+      border-color: var(--navy);
+      background-color: var(--bg-ice);
+    }
+    .btn-sm {
+      padding: 9px 16px;
+      font-size: 0.875rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: #FFFFFF;
+      color: var(--navy);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--border);
+      background: #FFFFFF;
+      padding: 16px clamp(16px, 4vw, 32px) 22px;
+    }
+    .mobile-drawer.is-open {
+      display: block;
+    }
+    .mobile-drawer ul {
+      list-style: none;
+      margin: 0 0 16px;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .mobile-drawer li a {
+      display: block;
+      padding: 10px 4px;
+      font-weight: 500;
+      color: var(--navy);
+      border-bottom: 1px solid var(--bg-ice-deep);
+    }
+    .mobile-drawer .mobile-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Typography helpers */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--teal-dark);
+      margin-bottom: 14px;
+    }
+    .eyebrow::before {
+      content: "";
+      display: inline-block;
+      width: 22px;
+      height: 2px;
+      background-color: var(--teal);
+      border-radius: 2px;
+    }
+
+    .section {
+      padding-block: clamp(56px, 7vw, 92px);
+    }
+    .section-ice {
+      background-color: var(--bg-ice);
+      border-block: 1px solid var(--border);
+    }
+    .section-head {
+      max-width: 720px;
+      margin-bottom: clamp(28px, 4vw, 48px);
+    }
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.5rem);
+      line-height: 1.2;
+      color: var(--navy);
+      margin: 0 0 12px;
+      letter-spacing: -0.015em;
+    }
+    .section-head p {
+      margin: 0;
+      font-size: 1.05rem;
+      color: var(--ink-muted);
+    }
+
+    /* Hero */
+    .hero {
+      padding-block: clamp(36px, 5vw, 68px) clamp(44px, 6vw, 76px);
+      background:
+        radial-gradient(circle at 88% 18%, rgba(29, 122, 133, 0.08), transparent 46%),
+        linear-gradient(180deg, #FFFFFF 0%, #F8FBFD 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: clamp(28px, 4vw, 56px);
+      align-items: center;
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: clamp(2rem, 1.35rem + 2.6vw, 3.25rem);
+      line-height: 1.14;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      margin: 0 0 18px;
+    }
+    .hero-lead {
+      font-size: clamp(1rem, 0.95rem + 0.35vw, 1.15rem);
+      color: var(--ink-muted);
+      margin: 0 0 28px;
+      max-width: 58ch;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+    .hero-meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .hero-meta-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--teal-dark);
+    }
+    .hero-meta-value {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .hero-media {
+      position: relative;
+    }
+    .hero-frame {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: var(--navy);
+      box-shadow: var(--shadow-md);
+      aspect-ratio: 4 / 3;
+    }
+    .hero-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    .hero-caption-card {
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 14px 18px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+    }
+    .hero-caption-card strong {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--navy);
+    }
+    .hero-caption-card span {
+      display: block;
+      font-size: 0.8125rem;
+      color: var(--ink-muted);
+    }
+    .pill-teal {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: #E4F2F4;
+      color: var(--teal-dark);
+      font-size: 0.75rem;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Two sites band */
+    .sites-strip {
+      padding-block: 26px;
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+    }
+    .sites-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .site-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 18px 20px;
+      background: var(--bg-ice);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+    .site-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--navy);
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .site-card h2 {
+      margin: 0 0 3px;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .site-card p {
+      margin: 0;
+      font-size: 0.875rem;
+      color: var(--ink-muted);
+    }
+
+    /* Spotlight IRM 3 Tesla */
+    .spotlight-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(28px, 4vw, 52px);
+      align-items: center;
+      background: var(--navy);
+      color: #F4F8FB;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+    .spotlight-media {
+      aspect-ratio: 4 / 3;
+      height: 100%;
+      width: 100%;
+      background: #0A2036;
+    }
+    .spotlight-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .spotlight-body {
+      padding: clamp(26px, 4vw, 46px);
+    }
+    .spotlight-eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #8FD5DD;
+      margin-bottom: 10px;
+    }
+    .spotlight-body h3 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 1.2rem + 1.1vw, 2.1rem);
+      line-height: 1.22;
+      color: #FFFFFF;
+      margin: 0 0 14px;
+    }
+    .spotlight-body p {
+      margin: 0 0 20px;
+      color: #DCE7F0;
+      font-size: 0.98rem;
+    }
+    .spec-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px 18px;
+      list-style: none;
+      margin: 0 0 26px;
+      padding: 0;
+    }
+    .spec-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 0.9rem;
+      color: #EEF5FA;
+    }
+    .spec-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #5CC4D0;
+      margin-top: 8px;
+      flex-shrink: 0;
+    }
+    .btn-light {
+      background: #FFFFFF;
+      color: var(--navy);
+    }
+    .btn-light:hover {
+      background: var(--bg-ice);
+    }
+
+    /* Exam cards grid */
+    .exams-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 34px;
+    }
+    .exam-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .exam-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+    .exam-media {
+      aspect-ratio: 4 / 3;
+      background: var(--bg-ice-deep);
+      overflow: hidden;
+    }
+    .exam-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .exam-card:hover .exam-media img {
+      transform: scale(1.03);
+    }
+    .exam-body {
+      padding: 20px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+    .exam-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--teal-dark);
+    }
+    .exam-body h3 {
+      margin: 0;
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+    .exam-body p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    /* Timeline / Preparation */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .step-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+    }
+    .step-num {
+      display: inline-grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: #E4F2F4;
+      color: var(--teal-dark);
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+    .step-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .step-card p {
+      margin: 0;
+      font-size: 0.93rem;
+      color: var(--ink-muted);
+    }
+
+    .cta-banner {
+      margin-top: 34px;
+      padding: 24px 28px;
+      border-radius: var(--radius-md);
+      background: #FFFFFF;
+      border: 1px solid var(--border-strong);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .cta-banner h3 {
+      margin: 0 0 4px;
+      font-size: 1.15rem;
+      color: var(--navy);
+    }
+    .cta-banner p {
+      margin: 0;
+      font-size: 0.93rem;
+      color: var(--ink-muted);
+    }
+
+    /* Access & Practical info */
+    .access-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: 28px;
+      align-items: start;
+    }
+    .info-panel {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .info-panel h3 {
+      margin: 0 0 18px;
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .access-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 16px;
+    }
+    .access-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--bg-ice-deep);
+    }
+    .access-list li:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+    .access-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      background: var(--bg-ice);
+      color: var(--teal-dark);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .access-list strong {
+      display: block;
+      font-size: 0.94rem;
+      color: var(--navy);
+      margin-bottom: 2px;
+    }
+    .access-list span {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 22px;
+    }
+    .hours-table th,
+    .hours-table td {
+      text-align: left;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--bg-ice-deep);
+      font-size: 0.94rem;
+    }
+    .hours-table th {
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .hours-table td {
+      text-align: right;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .contact-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .contact-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-ice);
+      font-size: 0.92rem;
+    }
+    .contact-row strong {
+      color: var(--navy);
+    }
+    .contact-row a {
+      color: var(--teal-dark);
+      font-weight: 600;
+    }
+    .contact-row a:hover {
+      text-decoration: underline;
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 820px;
+      display: grid;
+      gap: 12px;
+    }
+    .faq-item {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-weight: 600;
+      color: var(--navy);
+      font-size: 1rem;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      font-size: 1.35rem;
+      line-height: 1;
+      color: var(--teal-dark);
+      font-weight: 500;
+      flex-shrink: 0;
+    }
+    .faq-item[open] summary::after {
+      content: "−";
+    }
+    .faq-item[open] summary {
+      border-bottom: 1px solid var(--bg-ice-deep);
+    }
+    .faq-answer {
+      padding: 16px 22px 20px;
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--navy);
+      color: #DCE7F0;
+      padding-block: 54px 28px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1fr);
+      gap: 32px;
+      padding-bottom: 34px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .footer-logo-wrap {
+      background: #FFFFFF;
+      padding: 6px 8px;
+      border-radius: 10px;
+      display: inline-flex;
+      flex-shrink: 0;
+    }
+    .footer-logo-wrap img {
+      height: 44px;
+      width: auto;
+    }
+    .footer-brand-name {
+      font-weight: 700;
+      color: #FFFFFF;
+      font-size: 1rem;
+      line-height: 1.25;
+    }
+    .site-footer h3 {
+      margin: 0 0 12px;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #8FD5DD;
+    }
+    .site-footer p,
+    .site-footer li {
+      font-size: 0.9rem;
+      color: #DCE7F0;
+    }
+    .site-footer ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 8px;
+    }
+    .site-footer a:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-top: 22px;
+      font-size: 0.8125rem;
+      color: #B8CBDC;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .spotlight-grid,
+      .access-grid {
+        grid-template-columns: 1fr;
+      }
+      .exams-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .nav-list {
+        gap: 16px;
+      }
+    }
+    @media (max-width: 820px) {
+      .nav-desktop {
+        display: none;
+      }
+      .menu-toggle {
+        display: inline-flex;
+      }
+      .sites-grid,
+      .steps-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 600px) {
+      .topbar-hide-sm {
+        display: none;
+      }
+      .exams-grid,
+      .hero-meta,
+      .spec-list {
+        grid-template-columns: 1fr;
+      }
+      .hero-actions {
+        flex-direction: column;
+      }
+      .hero-actions .btn {
+        width: 100%;
+      }
+      .brand-name {
+        font-size: 0.86rem;
+      }
+      .contact-row {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .hero-caption-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a href="#contenu" class="skip-link">Aller au contenu principal</a>
+
+  <!-- Top utility strip -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-group">
+        <span class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          11 rue du Gabian, 98000 Monaco
+        </span>
+        <span class="topbar-item topbar-hide-sm">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          Lun–Ven 07:00–19:00 · Sam 08:00–12:00
+        </span>
+      </div>
+      <div class="topbar-group">
+        <a class="topbar-item" href="tel:+37792057400">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +377 92 05 74 00
+        </a>
+        <a class="topbar-item topbar-hide-sm" href="mailto:admin@cim-monaco.com">admin@cim-monaco.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#accueil" class="brand" aria-label="Centre d'Imagerie Médicale de Monaco — Retour à l'accueil">
+        <img
+          src="https://le-de.cdn-website.com/a8ab8c1e03034e5289f2eb436d0bb8e3/dms3rep/multi/opt/LOGO-CIMM-198h.png"
+          alt="Logo du Centre d'Imagerie Médicale de Monaco (C.I.M.M)"
+          class="brand-logo"
+          width="121"
+          height="200"
+        >
+        <span class="brand-text">
+          <span class="brand-name">Centre d'Imagerie Médicale de Monaco</span>
+          <span class="brand-sub">C.I.M.M · Fontvieille</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#examens">Examens</a></li>
+          <li><a href="#irm-3t">IRM 3 Tesla</a></li>
+          <li><a href="#parcours">Préparer sa visite</a></li>
+          <li><a href="#acces">Accès &amp; Horaires</a></li>
+          <li><a href="#faq">Questions</a></li>
+        </ul>
+        <a
+          href="https://www.doctolib.fr/centre-d-imagerie-medicale/monaco/cimm-cism-monaco"
+          class="btn btn-primary btn-sm"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Prendre RDV
+        </a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+        aria-label="Ouvrir le menu de navigation"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-label="Menu mobile">
+      <ul>
+        <li><a href="#examens">Examens</a></li>
+        <li><a href="#irm-3t">IRM 3 Tesla</a></li>
+        <li><a href="#parcours">Préparer sa visite</a></li>
+        <li><a href="#acces">Accès &amp; Horaires</a></li>
+        <li><a href="#faq">Questions fréquentes</a></li>
+      </ul>
+      <div class="mobile-actions">
+        <a
+          href="https://www.doctolib.fr/centre-d-imagerie-medicale/monaco/cimm-cism-monaco"
+          class="btn btn-primary"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Prendre rendez-vous sur Doctolib
+        </a>
+        <a href="tel:+37792057400" class="btn btn-outline">Appeler le +377 92 05 74 00</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- Hero -->
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Principauté de Monaco · Depuis plus de 40 ans</span>
+          <h1>Centre d'Imagerie Médicale de Monaco</h1>
+          <p class="hero-lead">
+            Centre privé de radiologie et d'imagerie médicale à Fontvieille. Notre équipe vous accueille du lundi au samedi midi pour vos examens d'IRM 3 Tesla, scanner, radiologie numérique, échographie, ostéodensitométrie, imagerie dentaire, sénologie et radiologie interventionnelle.
+          </p>
+          <div class="hero-actions">
+            <a
+              href="https://www.doctolib.fr/centre-d-imagerie-medicale/monaco/cimm-cism-monaco"
+              class="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Prendre RDV sur Doctolib
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a href="tel:+37792057400" class="btn btn-outline">
+              +377 92 05 74 00
+            </a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Prise de rendez-vous</span>
+              <span class="hero-meta-value">En ligne 24h/24 · 7j/7</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Horaires d'ouverture</span>
+              <span class="hero-meta-value">Lun–Ven 07h–19h · Sam 08h–12h</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-frame">
+            <img
+              src="https://le-de.cdn-website.com/a8ab8c1e03034e5289f2eb436d0bb8e3/dms3rep/multi/opt/MR_2409_NGWB_5B_In_Bore_Experience_46_def-x800-1920w.jpg"
+              alt="Appareil d'IRM à large tunnel équipé d'un éclairage d'ambiance apaisant au Centre d'Imagerie Médicale de Monaco"
+              width="800"
+              height="600"
+              fetchpriority="high"
+            >
+          </div>
+          <div class="hero-caption-card">
+            <div>
+              <strong>IRM à très haut champ 3 Tesla</strong>
+              <span>Tunnel très large (70 cm) pour un examen serein</span>
+            </div>
+            <span class="pill-teal">Fontvieille</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Two Monaco addresses -->
+    <div class="sites-strip" aria-label="Nos deux adresses à Monaco">
+      <div class="container sites-grid">
+        <div class="site-card">
+          <div class="site-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <h2>C.I.M.M — Site principal</h2>
+            <p>11 rue du Gabian, 98000 Monaco · Tél. +377 92 05 74 00</p>
+          </div>
+        </div>
+        <div class="site-card">
+          <div class="site-icon" style="background: var(--teal);" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <div>
+            <h2>Centre d'Imagerie Médicale de Monaco 3T</h2>
+            <p>8 Avenue de Fontvieille, 98000 Monaco · Imagerie IRM 3 Tesla</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Examens -->
+    <section id="examens" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Plateau technique</span>
+          <h2>L'ensemble de vos examens d'imagerie médicale</h2>
+          <p>
+            Réalisés par nos médecins radiologues et manipulatrices diplômées dans le respect de votre intimité, avec un matériel numérique de dernière génération.
+          </p>
+        </div>
+
+        <!-- IRM 3 Tesla Spotlight -->
+        <article id="irm-3t" class="spotlight-grid">
+          <div class="spotlight-media">
+            <img
+              src="https://le-de.cdn-website.com/a8ab8c1e03034e5289f2eb436d0bb8e3/dms3rep/multi/opt/MR_2809_AE_8092_def-x1024-1920w.jpg"
+              alt="Manipulatrice accompagnant un patient lors de l'installation sur l'IRM 3 Tesla"
+              width="1024"
+              height="768"
+              loading="lazy"
+            >
+          </div>
+          <div class="spotlight-body">
+            <span class="spotlight-eyebrow">Technologie très haut champ</span>
+            <h3>IRM 3 Tesla : finesse diagnostique et confort d'examen</h3>
+            <p>
+              Le C.I.M.M figure parmi les premiers centres privés d'imagerie médicale de la région à s'être équipé d'une IRM à très haut champ 3 Tesla. La rapidité d'acquisition et le large tunnel (70 cm) améliorent nettement votre confort.
+            </p>
+            <ul class="spec-list">
+              <li><span class="spec-dot" aria-hidden="true"></span><span>Pathologies cérébrales &amp; vasculaires</span></li>
+              <li><span class="spec-dot" aria-hidden="true"></span><span>Système musculo-squelettique</span></li>
+              <li><span class="spec-dot" aria-hidden="true"></span><span>Imagerie de la prostate</span></li>
+              <li><span class="spec-dot" aria-hidden="true"></span><span>Tractographie &amp; spectroscopie</span></li>
+            </ul>
+            <a
+              href="https://www.doctolib.fr/centre-d-imagerie-medicale/monaco/cimm-cism-monaco"
+              class="btn btn-light"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Réserver une IRM sur Doctolib
+            </a>
+          </div>
+        </article>
+
+        <!-- 8 other exam modalities -->
+        <div class="exams-grid">
+          <article class="exam-card">
+            <div class="exam-media">
+              <img
+                src="https://le-de.cdn-website.com/a8ab8c1e03034e5289f2eb436d0bb8e3/dms3rep/multi/opt/IMG_1540-x960-1920w.jpg"
+                alt="Scanner tomodensitométrique moderne au Centre d'Imagerie Médicale de Monaco"
+                width="960"
+                height="960"
+                loading="lazy"
+              >
+            </div>
+            <div class="exam-body">
+              <span class="exam-tag">Tomodensitométrie (TDM)</span>
+              <h3>Scanner</h3>
+              <p>Images en coupe par rayons X à dose modérée pour l'étude du cerveau, de la cage thoracique, de l'abdomen, du rachis ou des os.</p>
+            </div>
+          </article>
+
+          <article class="exam-card">
+            <div class="exam-media">
+              <img
+                src="https://le-de.cdn-website.com/a8ab8c1e03034e5289f2eb436d0bb8e3/dms3rep/multi/opt/as_34616175-x1024-1920w.jpg"
+                alt="Réalisation d'une échographie abdominale par sonde ultrasons"
+                width="1024"
+                height="768"
+                loading="lazy"
+              >
+            </div>
+            <div class="exam-body">
+              <span class="exam-tag">Ultrasons non irradiants</span>
+              <h3>Échographie &amp; Doppler</h3>
+              <p>Examen indolore en 2D/3D et doppler couleur : abdomen, petit bassin, cou, thyroïde, foie, reins, vaisseaux et ligaments.</p>
+            </div>
+          </article>
+
+          <article class="exam-card">
+            <div class="exam-media">
+              <img
+                src="https://le-de.cdn-website.com/a8ab8c1e03034e5289f2eb436d0bb8e3/dms3rep/multi/opt/as_116743629-x480-1920w.jpg"
+                alt="Médecin radiologue interprétant une radiographie numérique thoracique"
+                width="480"
+                height="360"
+                loading="lazy"
+              >
+            </div>
+            <div class="exam-body">
+              <span class="exam-tag">Rayons X numériques</span>
+              <h3>Radiologie numérique</h3>
+              <p>Clichés radiographiques haute précision des os et des organes, avec ou sans produit de contraste selon la prescription.</p>
+            </div>
+          </article>
+
+          <article class="exam-card">
+            <div class="exam-media">
+              <img
+                src="https://le-de.cdn-website.com/a8ab8c1e03034e5289f2eb436d0bb8e3/dms3rep/multi/opt/as_377419176-x1024-1920w.jpg"
+                alt="Patiente effectuant un panoramique dentaire numérique"
+                width="1024"
+                height="768"
+                loading="lazy"
+              >
+            </div>
+            <div class="exam-body">
+              <span class="exam-tag">Bilan bucco-dentaire</span>
+              <h3>Imagerie dentaire</h3>
+              <p>Panoramique dentaire numérique pour visualiser les dents, les gencives, la mâchoire et l'environnement osseux périphérique.</p>
+            </div>
+          </article>
+
+          <article class="exam-card">
+            <div class="exam-media">
+              <img
+                src="https://le-de.cdn-website.com/a8ab8c1e03034e5289f2eb436d0bb8e3/dms3rep/multi/opt/as_360784433-x480-1920w.jpg"
+                alt="Analyse radiologique osseuse sur écran haute définition"
+                width="480"
+                height="360"
+                loading="lazy"
+              >
+            </div>
+            <div class="exam-body">
+              <span class="exam-tag">Bilan osseux</span>
+              <h3>Ostéodensitométrie &amp; IRM</h3>
+              <p>Évaluation osseuse et examens IRM sans rayons X (ondes de radiofréquence en 2D/3D) avec casque insonorisant et sonnette d'appel.</p>
+            </div>
+          </article>
+
+          <article class="exam-card">
+            <div class="exam-media">
+              <img
+                src="https://le-de.cdn-website.com/a8ab8c1e03034e5289f2eb436d0bb8e3/dms3rep/multi/opt/as_422714239-x480-1920w.jpg"
+                alt="Poste de lecture médicale pour examen de sénologie et mammographie"
+                width="480"
+                height="360"
+                loading="lazy"
+              >
+            </div>
+            <div class="exam-body">
+              <span class="exam-tag">Imagerie de la femme</span>
+              <h3>Sénologie (mammographie 3D)</h3>
+              <p>Dépistage et suivi sénologique avec mammographie 3D, interprétation attentive et accompagnement bienveillant à Monaco.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="cta-banner" style="margin-top: 26px;">
+          <div style="display:flex; align-items:center; gap:18px; flex-wrap:wrap; max-width: 720px;">
+            <img
+              src="https://le-de.cdn-website.com/a8ab8c1e03034e5289f2eb436d0bb8e3/dms3rep/multi/opt/as_236237463-x480-1920w.jpg"
+              alt="Deux médecins radiologues analysant des coupes d'imagerie médicale"
+              width="480"
+              height="330"
+              loading="lazy"
+              style="width:128px; height:88px; object-fit:cover; border-radius:10px; flex-shrink:0;"
+            >
+            <div>
+              <h3>Radiologie interventionnelle &amp; imagerie ostéo-articulaire</h3>
+              <p>Notre équipe assure également les actes de radiologie interventionnelle prescrits par votre médecin. Les cas en imagerie ostéo-articulaire sont consultables sur <a href="https://www.radiosteo.com" target="_blank" rel="noopener noreferrer" style="color:var(--teal-dark); font-weight:600; text-decoration:underline;">radiosteo.com</a>.</p>
+            </div>
+          </div>
+          <a href="#acces" class="btn btn-navy btn-sm">Contacter le secrétariat</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parcours patient -->
+    <section id="parcours" class="section section-ice">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Déroulement</span>
+          <h2>Préparer votre examen en toute sérénité</h2>
+          <p>Un accueil organisé du secrétariat à la remise des clichés afin que votre visite à Fontvieille se déroule simplement.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Prise de rendez-vous</h3>
+            <p>Réservez votre créneau en ligne 24h/24 et 7j/7 sur Doctolib, ou appelez directement notre secrétariat au +377 92 05 74 00.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Accueil &amp; questionnaire</h3>
+            <p>Présentez l'ordonnance de votre médecin ainsi que vos examens antérieurs. Pour l'IRM, le radiologue vérifie le questionnaire de compatibilité avant la séance.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Réalisation &amp; résultats</h3>
+            <p>Vous êtes accompagné(e) dans une salle dédiée. Pour l'IRM, un casque insonorisant et une sonnette d'alarme sont mis à votre disposition pendant l'acquisition.</p>
+          </div>
+        </div>
+
+        <div class="cta-banner">
+          <div>
+            <h3>Vous disposez d'une prescription médicale ?</h3>
+            <p>Consultez les disponibilités de nos deux sites monégasques directement en ligne sur Doctolib.</p>
+          </div>
+          <a
+            href="https://www.doctolib.fr/centre-d-imagerie-medicale/monaco/cimm-cism-monaco"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Accéder à Doctolib
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Accès & Horaires -->
+    <section id="acces" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Informations pratiques</span>
+          <h2>Accès, horaires et contact à Fontvieille</h2>
+          <p>Installé au cœur du quartier de Fontvieille, le centre est facilement accessible en voiture, en bus et depuis la gare TER.</p>
+        </div>
+
+        <div class="access-grid">
+          <div class="info-panel">
+            <h3>Comment venir au C.I.M.M ?</h3>
+            <ul class="access-list">
+              <li>
+                <span class="access-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 16V8h4a2.5 2.5 0 0 1 0 5H9"/></svg>
+                </span>
+                <div>
+                  <strong>Parking gratuit — 1 heure</strong>
+                  <span>Parking Stade Louis II, Parking Carrefour et Parking des Papalins à proximité immédiate.</span>
+                </div>
+              </li>
+              <li>
+                <span class="access-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="14" rx="2"/><path d="M4 11h16"/><circle cx="8" cy="14" r="1"/><circle cx="16" cy="14" r="1"/><path d="M6 17l-1 4M18 17l1 4"/></svg>
+                </span>
+                <div>
+                  <strong>Bus de Monaco</strong>
+                  <span>Desservi par les lignes 3, 4 et 6 dans le quartier de Fontvieille.</span>
+                </div>
+              </li>
+              <li>
+                <span class="access-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15V7a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v8"/><path d="M4 11h16"/><path d="m7 21 3-6M17 21l-3-6"/></svg>
+                </span>
+                <div>
+                  <strong>Accès ferroviaire (TER)</strong>
+                  <span>Ligne Provence-Alpes-Côte-d'Azur jusqu'à la gare de Monaco.</span>
+                </div>
+              </li>
+              <li>
+                <span class="access-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <strong>Nos deux adresses à Monaco</strong>
+                  <span>11 rue du Gabian, 98000 Monaco (site principal) et 8 Avenue de Fontvieille, 98000 Monaco (IRM 3T).</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="info-panel">
+            <h3>Horaires d'ouverture</h3>
+            <table class="hours-table">
+              <caption class="skip-link">Horaires d'ouverture du Centre d'Imagerie Médicale de Monaco</caption>
+              <tbody>
+                <tr>
+                  <th scope="row">Lundi – Vendredi</th>
+                  <td>07:00 – 19:00</td>
+                </tr>
+                <tr>
+                  <th scope="row">Samedi</th>
+                  <td>08:00 – 12:00</td>
+                </tr>
+                <tr>
+                  <th scope="row">Dimanche</th>
+                  <td>Fermé</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="contact-stack">
+              <div class="contact-row">
+                <strong>Téléphone &amp; Fax</strong>
+                <a href="tel:+37792057400">+377 92 05 74 00</a>
+              </div>
+              <div class="contact-row">
+                <strong>E-mail</strong>
+                <a href="mailto:admin@cim-monaco.com">admin@cim-monaco.com</a>
+              </div>
+              <div class="contact-row">
+                <strong>Rendez-vous en ligne</strong>
+                <a href="https://www.doctolib.fr/centre-d-imagerie-medicale/monaco/cimm-cism-monaco" target="_blank" rel="noopener noreferrer">Doctolib C.I.M.M</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-ice">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Questions fréquentes</span>
+          <h2>Avant votre examen au C.I.M.M</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Comment prendre rendez-vous au Centre d'Imagerie Médicale de Monaco ?</summary>
+            <p class="faq-answer">La prise de rendez-vous s'effectue 24h/24 et 7j/7 sur Doctolib (centre CIMM / CISM Monaco) ou par téléphone au +377 92 05 74 00 du lundi au vendredi de 07:00 à 19:00 et le samedi de 08:00 à 12:00.</p>
+          </details>
+          <details class="faq-item">
+            <summary>L'IRM utilise-t-elle des rayons X ?</summary>
+            <p class="faq-answer">Non. L'IRM (Imagerie par Résonance Magnétique) fonctionne sans rayons X grâce à un champ magnétique et des ondes de radiofréquence. Il est nécessaire de retirer tout objet métallique (montre, bijoux, accessoires) avant l'entrée en salle d'examen.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Quelle précaution prendre avant une radiographie ou un scanner ?</summary>
+            <p class="faq-answer">Les examens de radiologie numérique, de scanner et d'imagerie dentaire utilisent les rayons X. Il est essentiel de signaler toute grossesse ou retard de règles à l'équipe médicale avant le début de l'examen.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Où se situe l'équipement IRM 3 Tesla ?</summary>
+            <p class="faq-answer">Le Centre d'Imagerie Médicale de Monaco dispose de deux adresses dans le quartier de Fontvieille : le site principal au 11 rue du Gabian et le Centre d'Imagerie Médicale de Monaco 3T au 8 Avenue de Fontvieille, 98000 Monaco.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="footer-logo-wrap">
+              <img
+                src="https://le-de.cdn-website.com/a8ab8c1e03034e5289f2eb436d0bb8e3/dms3rep/multi/opt/LOGO-CIMM-198h.png"
+                alt="Logo C.I.M.M"
+                width="121"
+                height="200"
+              >
+            </span>
+            <span class="footer-brand-name">Centre d'Imagerie Médicale de Monaco</span>
+          </div>
+          <p>Centre privé d'imagerie médicale présent depuis plus de 40 ans en Principauté de Monaco, quartier Fontvieille.</p>
+        </div>
+
+        <div>
+          <h3>Examens</h3>
+          <ul>
+            <li><a href="#irm-3t">IRM &amp; IRM 3 Tesla</a></li>
+            <li><a href="#examens">Scanner (TDM) &amp; Radiologie numérique</a></li>
+            <li><a href="#examens">Échographie &amp; Doppler</a></li>
+            <li><a href="#examens">Ostéodensitométrie &amp; Imagerie dentaire</a></li>
+            <li><a href="#examens">Sénologie &amp; Radiologie interventionnelle</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Coordonnées</h3>
+          <ul>
+            <li>11 rue du Gabian, 98000 Monaco</li>
+            <li>Site 3T : 8 Avenue de Fontvieille, 98000 Monaco</li>
+            <li><a href="tel:+37792057400">+377 92 05 74 00</a></li>
+            <li><a href="mailto:admin@cim-monaco.com">admin@cim-monaco.com</a></li>
+            <li>Lun–Ven 07:00–19:00 · Sam 08:00–12:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Centre d'Imagerie Médicale de Monaco</span>
+        <span>Principauté de Monaco</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.menu-toggle');
+      var drawer = document.getElementById('mobile-drawer');
+      if (!btn || !drawer) return;
+      function closeMenu() {
+        drawer.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+        btn.setAttribute('aria-label', 'Ouvrir le menu de navigation');
+      }
+      btn.addEventListener('click', function () {
+        var open = drawer.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Fermer le menu de navigation' : 'Ouvrir le menu de navigation');
+      });
+      drawer.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeMenu();
+      });
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="centre-d-imagerie-medicale-de-monaco-monaco" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=centre-d-imagerie-medicale-de-monaco-monaco" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Centre d'Imagerie Médicale de Monaco", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=centre-d-imagerie-medicale-de-monaco-monaco", "slug": "centre-d-imagerie-medicale-de-monaco-monaco"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

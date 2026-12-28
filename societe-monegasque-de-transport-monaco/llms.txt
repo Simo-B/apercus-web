@@ -1,0 +1,22 @@
+# Société Monégasque de Transport
+
+> Société Monégasque de Transport — depuis 1974 à Monaco : déménagement international, garde-meubles, transport Fine Art, emballage et douane.
+
+## Informations principales
+- Activité : transport_demenagement
+- Type Schema.org : LocalBusiness
+- Ville : Monaco
+- Site officiel : https://www.smt-transport.com/
+
+## Prestations
+- SMT Fine Art : transport d'objets et œuvres d'art
+- Déménagement local et international
+- Garde-meubles sécurisé
+- Emballage et archivage
+- Transport et formalités de douane
+
+## Contact
+- Adresse : 2 Boulevard Charles III, 98000 Monaco
+- Téléphone : +377 93 30 64 42
+- Email : office@smt.mc
+- Horaires : Lun-Ven 08:30-18:30

@@ -1,0 +1,1585 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AVA Luxury Yacht Charters — Location de yacht &amp; événements à Monaco</title>
+  <meta name="description" content="AVA Luxury Yacht Charters propose des charters privés en Méditerranée (Monaco, Nice, Cannes, Saint-Tropez) et des réceptions à quai depuis le Port de Fontvieille. Capitaine Jeffrey Pearlman.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500%3B600%3B700&family=Plus+Jakarta+Sans:wght@400%3B500%3B600&display=swap">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "AVA Luxury Yacht Charters",
+    "description": "Location de yacht privé de luxe et événements sur mesure au départ du Port de Fontvieille à Monaco.",
+    "telephone": "+377 97 77 81 51",
+    "email": "jpearlman@pearl-yachting.mc",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Quai Jean Charles Rey, Jetée Sud, Port de Fontvieille",
+      "postalCode": "MC 98000",
+      "addressLocality": "Monaco",
+      "addressCountry": "MC"
+    },
+    "areaServed": ["Monaco", "Nice", "Cannes", "Saint-Tropez"],
+    "founder": {
+      "@type": "Person",
+      "name": "Captain Jeffrey Pearlman"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --navy: #0B1E33;
+      --navy-deep: #071525;
+      --navy-soft: #132C47;
+      --ivory: #FAF8F4;
+      --linen: #F0ECE3;
+      --brass: #B8965A;
+      --brass-light: #D4B982;
+      --brass-ink: #7B5F2E;
+      --ink: #1C2B3A;
+      --ink-muted: #46586A;
+      --border-light: rgba(11, 30, 51, 0.14);
+      --border-dark: rgba(250, 248, 244, 0.16);
+      --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      --container: min(1240px, 100% - 2.5rem);
+      --radius: 2px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--ink);
+      background: var(--ivory);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--brass);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: var(--container);
+      margin-inline: auto;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--brass-ink);
+      margin: 0 0 1rem;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+
+    .eyebrow--light {
+      color: var(--brass-light);
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      line-height: 1.12;
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4vw, 3.1rem);
+    }
+
+    h3 {
+      font-size: clamp(1.35rem, 2vw, 1.7rem);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      padding: 0.9rem 1.85rem;
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn--brass {
+      background: var(--brass);
+      color: var(--navy-deep);
+    }
+
+    .btn--brass:hover {
+      background: var(--brass-light);
+    }
+
+    .btn--ghost-light {
+      border-color: rgba(250, 248, 244, 0.55);
+      color: var(--ivory);
+      background: rgba(11, 30, 51, 0.35);
+    }
+
+    .btn--ghost-light:hover {
+      background: var(--ivory);
+      color: var(--navy);
+      border-color: var(--ivory);
+    }
+
+    .btn--navy {
+      background: var(--navy);
+      color: var(--ivory);
+    }
+
+    .btn--navy:hover {
+      background: var(--navy-soft);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(11, 30, 51, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-dark);
+      color: var(--ivory);
+    }
+
+    .header-inner {
+      width: var(--container);
+      margin-inline: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 76px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      color: var(--ivory);
+      min-width: 0;
+      flex-shrink: 1;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: clamp(0.98rem, 4vw, 1.25rem);
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 0.58rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--brass-light);
+      margin-top: 0.18rem;
+      white-space: nowrap;
+    }
+
+    @media (min-width: 560px) {
+      .brand {
+        gap: 0.85rem;
+      }
+
+      .brand-mark {
+        width: 42px;
+        height: 42px;
+      }
+
+      .brand-sub {
+        font-size: 0.65rem;
+        letter-spacing: 0.2em;
+      }
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-shrink: 0;
+      background: transparent;
+      color: var(--ivory);
+      border: 1px solid rgba(250, 248, 244, 0.35);
+      border-radius: var(--radius);
+      padding: 0.5rem 0.78rem;
+      font-family: var(--font-body);
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: none;
+    }
+
+    .nav-list.is-open {
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      inset: 76px 0 auto 0;
+      background: var(--navy-deep);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 1.25rem 1.5rem 1.75rem;
+      gap: 0.25rem;
+      box-shadow: 0 18px 40px rgba(7, 21, 37, 0.45);
+    }
+
+    .nav-list a {
+      display: block;
+      padding: 0.7rem 0.25rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(250, 248, 244, 0.9);
+      border-bottom: 1px solid rgba(250, 248, 244, 0.08);
+    }
+
+    .nav-list a:hover {
+      color: var(--brass-light);
+    }
+
+    .nav-cta {
+      color: var(--brass-light) !important;
+      font-weight: 600 !important;
+      border-bottom: none !important;
+    }
+
+    @media (min-width: 960px) {
+      .menu-toggle {
+        display: none;
+      }
+
+      .nav-list,
+      .nav-list.is-open {
+        display: flex;
+        flex-direction: row;
+        position: static;
+        background: transparent;
+        border: 0;
+        padding: 0;
+        box-shadow: none;
+        align-items: center;
+        gap: 1.75rem;
+      }
+
+      .nav-list a {
+        padding: 0.4rem 0;
+        font-size: 0.78rem;
+        border-bottom: 0;
+      }
+
+      .nav-cta {
+        padding: 0.65rem 1.25rem !important;
+        border: 1px solid var(--brass) !important;
+        border-radius: var(--radius);
+        color: var(--brass-light) !important;
+      }
+
+      .nav-cta:hover {
+        background: var(--brass);
+        color: var(--navy-deep) !important;
+      }
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: clamp(540px, 84vh, 780px);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      background: var(--navy-deep);
+      color: var(--ivory);
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 55% 48%;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(7, 21, 37, 0.9) 0%, rgba(11, 30, 51, 0.62) 52%, rgba(7, 21, 37, 0.25) 100%),
+        linear-gradient(0deg, rgba(7, 21, 37, 0.92) 0%, rgba(7, 21, 37, 0.28) 45%, rgba(7, 21, 37, 0.42) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: var(--container);
+      margin-inline: auto;
+      padding: clamp(5rem, 11vw, 8.5rem) 0 clamp(2.5rem, 5vw, 3.75rem);
+    }
+
+    .hero-inner {
+      max-width: 720px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.65rem, 6vw, 4.75rem);
+      font-weight: 500;
+      color: var(--ivory);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-brand-line {
+      font-size: 0.95rem;
+      letter-spacing: 0.06em;
+      color: rgba(250, 248, 244, 0.9);
+      margin: 0 0 0.75rem;
+    }
+
+    .hero-lead {
+      font-size: clamp(1.02rem, 1.45vw, 1.18rem);
+      line-height: 1.65;
+      color: rgba(250, 248, 244, 0.88);
+      margin: 0 0 2rem;
+      max-width: 60ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    /* Key Specs Strip (verbatim site specs only) */
+    .specs-bar {
+      position: relative;
+      z-index: 2;
+      border-top: 1px solid var(--border-dark);
+      background: rgba(7, 21, 37, 0.78);
+      backdrop-filter: blur(6px);
+    }
+
+    .specs-grid {
+      width: var(--container);
+      margin-inline: auto;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1px;
+      background: rgba(250, 248, 244, 0.1);
+    }
+
+    .spec-item {
+      background: rgba(7, 21, 37, 0.9);
+      padding: 1.15rem 1.25rem;
+    }
+
+    .spec-value {
+      font-family: var(--font-display);
+      font-size: clamp(1.7rem, 2.5vw, 2.2rem);
+      font-weight: 600;
+      color: var(--brass-light);
+      line-height: 1;
+    }
+
+    .spec-label {
+      display: block;
+      margin-top: 0.35rem;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(250, 248, 244, 0.8);
+    }
+
+    @media (max-width: 759px) {
+      .spec-item:last-child {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (min-width: 760px) {
+      .specs-grid {
+        grid-template-columns: repeat(5, 1fr);
+      }
+
+      .spec-item {
+        padding: 1.35rem 1.5rem;
+      }
+    }
+
+    /* Sections */
+    .section {
+      padding: clamp(4rem, 7.5vw, 6.5rem) 0;
+    }
+
+    .section--ivory {
+      background: var(--ivory);
+      color: var(--ink);
+    }
+
+    .section--linen {
+      background: var(--linen);
+      color: var(--ink);
+    }
+
+    .section--navy {
+      background: var(--navy);
+      color: var(--ivory);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: clamp(2.25rem, 4vw, 3.25rem);
+    }
+
+    .section-head p {
+      color: var(--ink-muted);
+      margin: 1rem 0 0;
+      font-size: 1.02rem;
+    }
+
+    .section--navy .section-head p {
+      color: rgba(250, 248, 244, 0.82);
+    }
+
+    /* About split */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2rem, 4.5vw, 4rem);
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .about-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+      }
+    }
+
+    .media-frame {
+      margin: 0;
+      position: relative;
+      background: transparent;
+    }
+
+    .media-frame img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .media-caption {
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      margin-top: 0.75rem;
+      padding-left: 0.85rem;
+      border-left: 2px solid var(--brass);
+    }
+
+    .feature-list {
+      list-style: none;
+      margin: 1.75rem 0 0;
+      padding: 0;
+      display: grid;
+      gap: 0.95rem;
+    }
+
+    .feature-list li {
+      display: grid;
+      grid-template-columns: 20px 1fr;
+      gap: 0.75rem;
+      align-items: start;
+      padding-bottom: 0.95rem;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .feature-list li:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .feature-dot {
+      width: 8px;
+      height: 8px;
+      margin-top: 0.55rem;
+      border: 1px solid var(--brass-ink);
+      transform: rotate(45deg);
+    }
+
+    .feature-list strong {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    /* Spaces gallery (dark navy) */
+    .spaces-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+    }
+
+    @media (min-width: 640px) {
+      .spaces-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .space-card {
+      background: var(--navy-soft);
+      border: 1px solid var(--border-dark);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .space-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .space-body {
+      padding: 1.5rem 1.65rem 1.75rem;
+    }
+
+    .space-kicker {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--brass-light);
+      margin-bottom: 0.45rem;
+    }
+
+    .space-body h3 {
+      color: var(--ivory);
+      margin-bottom: 0.65rem;
+    }
+
+    .space-body p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: rgba(250, 248, 244, 0.84);
+    }
+
+    /* Events band */
+    .events-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2rem, 4vw, 3.5rem);
+      align-items: start;
+    }
+
+    @media (min-width: 900px) {
+      .events-layout {
+        grid-template-columns: 1.1fr 0.9fr;
+      }
+    }
+
+    .event-cards {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .event-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-top: 2px solid var(--brass);
+      padding: 1.5rem 1.6rem;
+    }
+
+    .event-card h3 {
+      color: var(--navy);
+      font-size: 1.4rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .event-card p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+
+    .capacities-box {
+      background: var(--navy);
+      color: var(--ivory);
+      padding: clamp(1.75rem, 3vw, 2.5rem);
+      border-radius: var(--radius);
+    }
+
+    .capacities-box h3 {
+      color: var(--ivory);
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .cap-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid rgba(250, 248, 244, 0.1);
+      font-size: 0.94rem;
+    }
+
+    .cap-row:last-child {
+      border-bottom: 0;
+    }
+
+    .cap-val {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--brass-light);
+      white-space: nowrap;
+    }
+
+    .cap-note {
+      margin: 1.25rem 0 0;
+      font-size: 0.85rem;
+      color: rgba(250, 248, 244, 0.78);
+    }
+
+    /* Ports / Escales */
+    .ports-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .ports-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .ports-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .port-card {
+      padding: 1.75rem 1.5rem;
+      border: 1px solid var(--border-light);
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .port-num {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--brass-ink);
+      letter-spacing: 0.08em;
+      margin-bottom: 1rem;
+    }
+
+    .port-card h3 {
+      color: var(--navy);
+      margin-bottom: 0.65rem;
+    }
+
+    .port-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    /* Water sports & decks */
+    .leisure-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2rem, 4.5vw, 4rem);
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .leisure-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+      }
+    }
+
+    .decks-columns {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      margin-top: 1.75rem;
+    }
+
+    @media (min-width: 560px) {
+      .decks-columns {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .deck-col {
+      padding-top: 1rem;
+      border-top: 2px solid var(--brass);
+    }
+
+    .deck-col h4 {
+      margin: 0 0 0.5rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+
+    .deck-col p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      line-height: 1.55;
+    }
+
+    /* Contact band */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2.5rem, 5vw, 4.5rem);
+      align-items: start;
+    }
+
+    @media (min-width: 900px) {
+      .contact-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+      }
+    }
+
+    .contact-details {
+      display: grid;
+      gap: 1.35rem;
+      margin-top: 2rem;
+    }
+
+    .contact-row {
+      padding-bottom: 1.15rem;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .contact-row:last-child {
+      border-bottom: 0;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--brass-light);
+      margin-bottom: 0.3rem;
+    }
+
+    .contact-value {
+      font-size: 1.05rem;
+      color: var(--ivory);
+    }
+
+    .contact-value a:hover {
+      color: var(--brass-light);
+      text-decoration: underline;
+    }
+
+    .inquiry-form {
+      background: var(--navy-soft);
+      border: 1px solid var(--border-dark);
+      padding: clamp(1.75rem, 3.5vw, 2.5rem);
+    }
+
+    .inquiry-form h3 {
+      color: var(--ivory);
+      margin-bottom: 0.45rem;
+    }
+
+    .inquiry-form > p {
+      margin: 0 0 1.5rem;
+      font-size: 0.92rem;
+      color: rgba(250, 248, 244, 0.8);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    @media (min-width: 560px) {
+      .form-grid--2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .field label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(250, 248, 244, 0.88);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 0.75rem 0.9rem;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--ivory);
+      background: var(--navy-deep);
+      border: 1px solid rgba(250, 248, 244, 0.22);
+      border-radius: var(--radius);
+    }
+
+    .field input::placeholder,
+    .field textarea::placeholder {
+      color: rgba(250, 248, 244, 0.45);
+    }
+
+    .form-actions {
+      margin-top: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .form-feedback {
+      margin: 0.75rem 0 0;
+      font-size: 0.88rem;
+      color: var(--brass-light);
+      min-height: 1.3em;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--navy-deep);
+      color: rgba(250, 248, 244, 0.78);
+      border-top: 1px solid var(--border-dark);
+      padding: 2.75rem 0;
+    }
+
+    .footer-inner {
+      width: var(--container);
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 780px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .footer-links a:hover {
+      color: var(--brass-light);
+    }
+
+    .footer-meta {
+      font-size: 0.8rem;
+      color: rgba(250, 248, 244, 0.68);
+      margin: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="AVA Luxury Yacht Charters — Retour en haut">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="44" height="44" stroke="#B8965A" stroke-width="1.2"/>
+          <path d="M24 7L39 24L24 41L9 24L24 7Z" stroke="#B8965A" stroke-width="0.9" stroke-opacity="0.65"/>
+          <text x="24" y="28.5" text-anchor="middle" fill="#FAF8F4" font-family="Cormorant Garamond, Georgia, serif" font-size="14" font-weight="600" letter-spacing="1.5">AVA</text>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">AVA Luxury Yacht Charters</span>
+          <span class="brand-sub">Port de Fontvieille · Monaco</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-menu">
+          Menu
+        </button>
+        <ul class="nav-list" id="primary-menu">
+          <li><a href="#a-bord">À bord</a></li>
+          <li><a href="#espaces">Espaces</a></li>
+          <li><a href="#evenements">Événements</a></li>
+          <li><a href="#escales">Escales</a></li>
+          <li><a href="#loisirs">Loisirs</a></li>
+          <li><a href="#contact" class="nav-cta">Demander un devis</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Présentation AVA Luxury Yacht Charters">
+      <img
+        src="assets/skyview.jpg"
+        alt="Le yacht AVA naviguant en Méditerranée"
+        class="hero-bg"
+        width="1320"
+        height="880"
+        fetchpriority="high"
+      >
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-inner">
+          <p class="eyebrow eyebrow--light">Port de Fontvieille · Monaco</p>
+          <h1>L'art du charter privé en Méditerranée</h1>
+          <p class="hero-brand-line">AVA Luxury Yacht Charters — Sous le commandement du capitaine Jeffrey Pearlman</p>
+          <p class="hero-lead">Location de yacht privé de luxe, croisières sur mesure entre Monaco, Nice, Cannes et Saint-Tropez, et réceptions corporate ou privées à quai.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn--brass">Demander un devis</a>
+            <a href="#a-bord" class="btn btn--ghost-light">Découvrir le yacht</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="specs-bar" aria-label="Caractéristiques principales du yacht">
+        <div class="specs-grid">
+          <div class="spec-item">
+            <span class="spec-value">5</span>
+            <span class="spec-label">Cabines en suite</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-value">11</span>
+            <span class="spec-label">Invités à coucher</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-value">49</span>
+            <span class="spec-label">Invités en mer</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-value">130</span>
+            <span class="spec-label">Invités à quai</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-value">7</span>
+            <span class="spec-label">Membres d'équipage</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ivory" id="a-bord">
+      <div class="container">
+        <div class="about-grid">
+          <figure class="media-frame">
+            <img
+              src="assets/cruisingbow.jpg"
+              alt="Vue panoramique sur la côte de Monaco depuis la proue du yacht AVA"
+              width="1400"
+              height="1050"
+              decoding="async"
+            >
+            <figcaption class="media-caption">Navigation le long du littoral monégasque depuis la proue.</figcaption>
+          </figure>
+
+          <div>
+            <p class="eyebrow">Le navire</p>
+            <h2>Confort marin, boiseries italiennes et réception d'exception</h2>
+            <p style="margin:1.15rem 0 0;color:var(--ink-muted);">Yacht élégant, spacieux et marin, l'AVA accueille aussi bien les charters d'affaires que les séjours privés en famille ou entre amis, dans un cadre raffiné pensé pour la vie en mer et à quai.</p>
+
+            <ul class="feature-list">
+              <li>
+                <span class="feature-dot" aria-hidden="true"></span>
+                <div><strong>Suite armateur sur le pont principal :</strong> lit plus grand qu'un king-size, dressing / bureau séparé convertible en cabine enfant et salle de bain privative.</div>
+              </li>
+              <li>
+                <span class="feature-dot" aria-hidden="true"></span>
+                <div><strong>Quatre cabines invités en suite :</strong> deux suites doubles (dont une avec couchette Pullman dissimulée) en teck et marbre, ainsi que deux cabines twin communicantes en marbre.</div>
+              </li>
+              <li>
+                <span class="feature-dot" aria-hidden="true"></span>
+                <div><strong>Salon &amp; salle à manger sur mesure :</strong> salon refait en merisier par des artisans italiens, bar intégré, système audio/vidéo et salle à manger attenante jusqu'à 12 convives.</div>
+              </li>
+              <li>
+                <span class="feature-dot" aria-hidden="true"></span>
+                <div><strong>Équipage &amp; chef à bord :</strong> sept membres d'équipage professionnels dédiés, service culinaire par le chef à bord et prestations additionnelles sur demande.</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--navy" id="espaces">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow--light">Espaces de vie</p>
+          <h2>Des ponts conçus pour la détente et la réception</h2>
+          <p>Chaque niveau du yacht répond à un moment de la journée : déjeuner en plein air, salon feutré, bain de soleil ou réception nocturne illuminée à quai.</p>
+        </div>
+
+        <div class="spaces-grid">
+          <article class="space-card">
+            <img
+              src="assets/saloon.jpg"
+              alt="Salon intérieur en merisier et salle à manger du yacht AVA"
+              width="600"
+              height="456"
+              decoding="async"
+            >
+            <div class="space-body">
+              <div class="space-kicker">Pont principal</div>
+              <h3>Salon en merisier &amp; salle à manger</h3>
+              <p>Accessible par doubles portes depuis le pont arrière, le salon en merisier d'exécution italienne rassemble bar, grand écran plasma escamotable, sonorisation surround et salle à manger modulable de 12 places.</p>
+            </div>
+          </article>
+
+          <article class="space-card">
+            <img
+              src="assets/aftdeck.jpg"
+              alt="Table de repas en teck sur le pont arrière du yacht AVA face à la côte"
+              width="500"
+              height="376"
+              decoding="async"
+            >
+            <div class="space-body">
+              <div class="space-kicker">Pont arrière</div>
+              <h3>Dîners al fresco &amp; accès à la mer</h3>
+              <p>Le pont arrière étendu accueille jusqu'à 18 convives en service à l'assiette. Un escalier courant sur toute la largeur du navire descend vers la mer pour la baignade, les sports nautiques et l'embarquement sur les annexes.</p>
+            </div>
+          </article>
+
+          <article class="space-card">
+            <img
+              src="assets/sundeck_b.jpg"
+              alt="Pont soleil du yacht AVA avec transats et salon de pont en teck"
+              width="500"
+              height="376"
+              decoding="async"
+            >
+            <div class="space-body">
+              <div class="space-kicker">Pont supérieur</div>
+              <h3>Pont soleil panoramique</h3>
+              <p>Vaste espace de farniente et de réception offrant un salon couvert pouvant accueillir plus de 50 personnes, complété par des zones bains de soleil et un jacuzzi.</p>
+            </div>
+          </article>
+
+          <article class="space-card">
+            <img
+              src="assets/sundeck.jpg"
+              alt="Réception nocturne sur le pont en teck éclairé du yacht AVA"
+              width="500"
+              height="376"
+              decoding="async"
+            >
+            <div class="space-body">
+              <div class="space-kicker">À quai · Soirée</div>
+              <h3>Cocktails &amp; ambiance nocturne</h3>
+              <p>En période hivernale ou en cas d'intempéries, des tentes chauffées peuvent être installées sur le pont soleil afin d'assurer la continuité de vos réceptions et dîners privés.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ivory" id="evenements">
+      <div class="container">
+        <div class="events-layout">
+          <div>
+            <p class="eyebrow">Événements corporate &amp; privés</p>
+            <h2>Un lieu de réception modulable au cœur des grands rendez-vous</h2>
+            <p style="margin:1rem 0 2rem;color:var(--ink-muted);">Grâce à ses espaces extérieurs généreux, ses équipements de communication embarqués et l'expérience du capitaine, l'AVA se prête aussi bien aux conférences et lancements qu'aux réceptions privées sur mesure.</p>
+
+            <div class="event-cards">
+              <div class="event-card">
+                <h3>Configuration quai &amp; tentes attenantes</h3>
+                <p>L'association du yacht et de tentes installées sur le quai du Vieux Port de Monaco permet d'organiser cocktails et dîners assis avec une grande flexibilité de jauge.</p>
+              </div>
+              <div class="event-card">
+                <h3>Restauration &amp; équipes complémentaires</h3>
+                <p>Buffets et service traiteur assurés par le chef à bord. L'équipage peut être renforcé à la demande : barmans, serveurs, hôtesses, guides, musiciens, DJ, photographes ou magiciens.</p>
+              </div>
+              <div class="event-card">
+                <h3>Communications &amp; bureau embarqué</h3>
+                <p>Système téléphonique interne interfacé avec lignes terrestres, mobiles GSM et fax, jusqu'à quatre lignes fixes externes, deux lignes mobiles GSM, téléphone et fax par satellite.</p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="capacities-box" aria-label="Capacités de réception">
+            <h3>Capacités d'accueil</h3>
+            <div class="cap-row">
+              <span>Réception à quai (cocktails &amp; événements)</span>
+              <span class="cap-val">130 pers.</span>
+            </div>
+            <div class="cap-row">
+              <span>Navigation / croisière en mer</span>
+              <span class="cap-val">49 pers.</span>
+            </div>
+            <div class="cap-row">
+              <span>Pont soleil avec salon couvert</span>
+              <span class="cap-val">50+ pers.</span>
+            </div>
+            <div class="cap-row">
+              <span>Pont arrière en service à l'assiette</span>
+              <span class="cap-val">18 pers.</span>
+            </div>
+            <div class="cap-row">
+              <span>Salle à manger formelle</span>
+              <span class="cap-val">12 pers.</span>
+            </div>
+            <div class="cap-row">
+              <span>Hébergement en 5 cabines en suite</span>
+              <span class="cap-val">11 pers.</span>
+            </div>
+            <p class="cap-note">Configuration des couchages : 3 cabines doubles, 2 cabines twin, 1 convertible (1 lit king, 2 lits queen, 5 lits simples et 1 couchette Pullman).</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--linen" id="escales">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Itinéraires &amp; amarrages</p>
+          <h2>Des emplacements privilégiés sur la Côte d'Azur</h2>
+          <p>L'AVA dispose d'emplacements de premier plan dans les principaux ports de la Riviera pour vos croisières, congrès et festivals internationaux.</p>
+        </div>
+
+        <div class="ports-grid">
+          <article class="port-card">
+            <div>
+              <div class="port-num">01 · MONACO</div>
+              <h3>Port de Fontvieille &amp; Port Hercule</h3>
+              <p>Base d'attache Jetée Sud à Fontvieille et accès privilégié au Vieux Port de Monaco pour conférences et événements. Lors du Grand Prix de Formule 1, l'amarrage est situé quasiment sur le circuit.</p>
+            </div>
+          </article>
+
+          <article class="port-card">
+            <div>
+              <div class="port-num">02 · CANNES</div>
+              <h3>Face au Palais des Festivals</h3>
+              <p>Positionnement privilégié devant le centre des congrès pour Midem, Mipim, GSM, Miptv, le Festival du Film, Mipcom, Tax Free et autres événements internationaux.</p>
+            </div>
+          </article>
+
+          <article class="port-card">
+            <div>
+              <div class="port-num">03 · SAINT-TROPEZ</div>
+              <h3>Le Vieux Port</h3>
+              <p>Amarrage de choix sur le Vieux Port de Saint-Tropez, face à Sénéquier et au Café de Paris, au cœur de la vie du port.</p>
+            </div>
+          </article>
+
+          <article class="port-card">
+            <div>
+              <div class="port-num">04 · NICE</div>
+              <h3>Baie des Anges &amp; Côte d'Azur</h3>
+              <p>Escales et départs sur mesure vers Nice et l'ensemble de la Méditerranée selon votre programme de navigation.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ivory" id="loisirs">
+      <div class="container">
+        <div class="leisure-grid">
+          <figure class="media-frame">
+            <img
+              src="assets/waverunner.jpg"
+              alt="Sortie en wave runner au large de la Côte d'Azur depuis le yacht AVA"
+              width="1024"
+              height="768"
+              decoding="async"
+            >
+            <figcaption class="media-caption">Activités nautiques accessibles directement depuis les escaliers arrière descendant à la mer.</figcaption>
+          </figure>
+
+          <div>
+            <p class="eyebrow">Navigation &amp; plans des ponts</p>
+            <h2>Sports nautiques et organisation claire à bord</h2>
+            <p style="margin:1rem 0 0;color:var(--ink-muted);">L'équipement nautique inclut notamment une annexe semi-rigide 21' Novurania ainsi qu'un wave runner pour profiter des mouillages méditerranéens en toute simplicité.</p>
+
+            <div class="decks-columns">
+              <div class="deck-col">
+                <h4>Pont supérieur</h4>
+                <p>Pont soleil, salon / salle à manger, timonerie, bains de soleil avant.</p>
+              </div>
+              <div class="deck-col">
+                <h4>Pont principal</h4>
+                <p>Pont arrière / repas, salon / salle à manger, cuisine, toilettes invités, suite armateur, dressing / bureau, espace baignade, jacuzzi.</p>
+              </div>
+              <div class="deck-col">
+                <h4>Pont inférieur</h4>
+                <p>Cabines invités, salle des machines, quartiers de l'équipage.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--navy" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <p class="eyebrow eyebrow--light">Contact direct</p>
+            <h2>Organiser votre charter ou votre événement</h2>
+            <p style="margin:1rem 0 0;color:rgba(250,248,244,0.82);">Échangez directement avec le capitaine Jeffrey Pearlman pour vérifier les disponibilités, les amarrages événementiels et la composition de votre programme sur mesure.</p>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <span class="contact-label">Commandement</span>
+                <span class="contact-value">Captain Jeffrey Pearlman — AVA Luxury Yacht Charters</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Port d'attache</span>
+                <span class="contact-value">Quai Jean Charles Rey, Jetée Sud<br>Port de Fontvieille, MC 98000 Monaco</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Téléphone</span>
+                <span class="contact-value"><a href="tel:+37797778151">+377 97 77 81 51</a></span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Mobile</span>
+                <span class="contact-value"><a href="tel:+33607710873">+33 6 07 71 08 73</a></span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Courriel</span>
+                <span class="contact-value"><a href="mailto:jpearlman@pearl-yachting.mc">jpearlman@pearl-yachting.mc</a></span>
+              </div>
+            </div>
+          </div>
+
+          <form class="inquiry-form" id="ava-form">
+            <h3>Demande de renseignement</h3>
+            <p>Préparez votre message pour ouvrir directement votre messagerie vers jpearlman@pearl-yachting.mc.</p>
+
+            <div class="form-grid form-grid--2">
+              <div class="field">
+                <label for="ava-name">Nom complet</label>
+                <input id="ava-name" name="name" type="text" placeholder="Votre nom" required>
+              </div>
+              <div class="field">
+                <label for="ava-email">Email</label>
+                <input id="ava-email" name="email" type="email" placeholder="vous@societe.com" required>
+              </div>
+            </div>
+
+            <div class="form-grid form-grid--2" style="margin-top:1rem;">
+              <div class="field">
+                <label for="ava-type">Type de projet</label>
+                <select id="ava-type" name="type">
+                  <option value="Charter privé en Méditerranée">Charter privé en Méditerranée</option>
+                  <option value="Événement corporate / congrès">Événement corporate / congrès</option>
+                  <option value="Réception à quai à Monaco">Réception à quai à Monaco</option>
+                  <option value="Grand Prix de Monaco / Festival de Cannes">Grand Prix de Monaco / Festival de Cannes</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="ava-guests">Nombre d'invités estimé</label>
+                <input id="ava-guests" name="guests" type="text" placeholder="Ex. 10 à 40 personnes">
+              </div>
+            </div>
+
+            <div class="field" style="margin-top:1rem;">
+              <label for="ava-msg">Dates &amp; itinéraire souhaités</label>
+              <textarea id="ava-msg" name="message" rows="4" placeholder="Ports envisagés (Monaco, Nice, Cannes, Saint-Tropez), dates et besoins particuliers..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--brass">Préparer l'email</button>
+              <a href="tel:+37797778151" class="btn btn--ghost-light">Appeler</a>
+            </div>
+            <p class="form-feedback" id="ava-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" style="width:36px;height:36px;">
+          <rect x="2" y="2" width="44" height="44" stroke="#B8965A" stroke-width="1.2"/>
+          <text x="24" y="29" text-anchor="middle" fill="#FAF8F4" font-family="Cormorant Garamond, Georgia, serif" font-size="14" font-weight="600" letter-spacing="1.5">AVA</text>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name" style="font-size:1.1rem;">AVA Luxury Yacht Charters</span>
+          <span class="brand-sub" style="letter-spacing:0.12em;">Quai Jean Charles Rey · MC 98000 Monaco</span>
+        </div>
+      </div>
+
+      <nav class="footer-links" aria-label="Liens de pied de page">
+        <a href="#a-bord">À bord</a>
+        <a href="#espaces">Espaces</a>
+        <a href="#evenements">Événements</a>
+        <a href="#escales">Escales</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <p class="footer-meta">+377 97 77 81 51 · jpearlman@pearl-yachting.mc</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('menu-toggle');
+      var menu = document.getElementById('primary-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var open = menu.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        menu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            menu.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      var form = document.getElementById('ava-form');
+      var feedback = document.getElementById('ava-feedback');
+      if (form && feedback) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = document.getElementById('ava-name').value.trim();
+          var email = document.getElementById('ava-email').value.trim();
+          var type = document.getElementById('ava-type').value;
+          var guests = document.getElementById('ava-guests').value.trim() || 'Non précisé';
+          var msg = document.getElementById('ava-msg').value.trim();
+          var subject = encodeURIComponent('Demande AVA Luxury Yacht Charters — ' + type);
+          var body = encodeURIComponent(
+            'Nom : ' + name + '\n' +
+            'Email : ' + email + '\n' +
+            'Projet : ' + type + '\n' +
+            'Invités : ' + guests + '\n\n' +
+            msg
+          );
+          feedback.textContent = 'Ouverture de votre messagerie vers jpearlman@pearl-yachting.mc…';
+          window.location.href = 'mailto:jpearlman@pearl-yachting.mc?subject=' + subject + '&body=' + body;
+        });
+      }
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="ava-luxury-yacht-charters-monaco" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=ava-luxury-yacht-charters-monaco" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "AVA Luxury Yacht Charters", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=ava-luxury-yacht-charters-monaco", "slug": "ava-luxury-yacht-charters-monaco"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

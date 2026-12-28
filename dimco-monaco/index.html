@@ -1,0 +1,1693 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DIMCO — Cuisines professionnelles sur mesure à Monaco | Groupe Odice</title>
+  <meta name="description" content="Implantée à Monaco depuis 1964, DIMCO (Groupe Odice) conçoit, installe et maintient les cuisines professionnelles pour la restauration commerciale et collective.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400%3B500%3B600&family=Space+Grotesk:wght@500%3B600%3B700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "DIMCO",
+    "description": "DIMCO offre des solutions personnalisées pour la restauration commerciale et collective à Monaco : conception, installation et maintenance de cuisines professionnelles.",
+    "url": "https://www.dimco.mc/",
+    "telephone": "+377 97 97 27 00",
+    "email": "contact@dimco.mc",
+    "logo": "https://www.dimco.mc/templates/captain/img/interface/logo6.png",
+    "image": "https://www.dimco.mc/public/img/medium/MAINTENANCEEQUIPEMENTSSBM9png_66067a3515fc57.65137112.png",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Groupe Odice"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 Rue Baron de Sainte-Suzanne",
+      "postalCode": "98000",
+      "addressLocality": "Monaco",
+      "addressCountry": "MC"
+    },
+    "areaServed": [
+      "Monaco",
+      "Alpes-Maritimes",
+      "Côte d'Azur",
+      "Corse"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --white: #FFFFFF;
+      --paper: #F9FAFB;
+      --steel-tint: #EFF2F5;
+      --midnight: #122031;
+      --midnight-soft: #1B2E46;
+      --ink: #1D2939;
+      --muted: #4C5A6B;
+      --copper: #C05A2B;
+      --copper-text: #A2471E;
+      --copper-soft: #FAF0EB;
+      --line: #DDE3EA;
+      --line-dark: rgba(255, 255, 255, 0.14);
+      --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --radius: 6px;
+      --container: min(1240px, 100% - 2.5rem);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.62;
+      color: var(--ink);
+      background: var(--paper);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--copper-text);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: var(--container);
+      margin-inline: auto;
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100%;
+      inset-inline-start: 1rem;
+      background: var(--midnight);
+      color: var(--white);
+      padding: 0.6rem 1rem;
+      border-radius: var(--radius);
+      z-index: 1000;
+    }
+    .skip-link:focus {
+      inset-block-start: 1rem;
+    }
+
+    /* Utility bar */
+    .utility-bar {
+      background: var(--midnight);
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 0.82rem;
+    }
+
+    .utility-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding-block: 0.48rem;
+      flex-wrap: wrap;
+    }
+
+    .utility-links {
+      display: flex;
+      align-items: center;
+      gap: 1.35rem;
+      flex-wrap: wrap;
+    }
+
+    .utility-links a {
+      font-weight: 500;
+      color: var(--white);
+    }
+
+    .utility-links a:hover {
+      color: #F2B598;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      min-height: 4.8rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      flex-shrink: 0;
+    }
+
+    .brand img {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .brand-divider {
+      width: 1px;
+      height: 26px;
+      background: var(--line);
+    }
+
+    .brand-meta {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--midnight);
+      letter-spacing: 0.03em;
+    }
+
+    .brand-city {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--copper-text);
+    }
+
+    .nav-toggle {
+      display: none;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.48rem 0.8rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      color: var(--midnight);
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 1.65rem;
+    }
+
+    .site-nav a.nav-link {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink);
+      white-space: nowrap;
+      transition: color 0.2s var(--ease);
+    }
+
+    .site-nav a.nav-link:hover {
+      color: var(--copper-text);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.78rem 1.4rem;
+      border-radius: var(--radius);
+      font-family: var(--font-display);
+      font-size: 0.92rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease);
+    }
+
+    .btn-copper {
+      background: var(--copper-text);
+      color: var(--white);
+    }
+
+    .btn-copper:hover {
+      background: #873A18;
+    }
+
+    .btn-midnight {
+      background: var(--midnight);
+      color: var(--white);
+    }
+
+    .btn-midnight:hover {
+      background: var(--midnight-soft);
+    }
+
+    .btn-outline {
+      background: var(--white);
+      color: var(--midnight);
+      border-color: var(--midnight);
+    }
+
+    .btn-outline:hover {
+      background: var(--midnight);
+      color: var(--white);
+    }
+
+    /* Hero */
+    .hero {
+      background:
+        linear-gradient(to right, rgba(18, 32, 49, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(18, 32, 49, 0.04) 1px, transparent 1px),
+        var(--white);
+      background-size: 48px 48px;
+      padding-block: clamp(3rem, 5.5vw, 5rem);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.02fr 1.08fr;
+      gap: clamp(2.25rem, 4.5vw, 4rem);
+      align-items: center;
+    }
+
+    .tag-line {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--copper-text);
+      background: var(--copper-soft);
+      border: 1px solid rgba(192, 90, 43, 0.28);
+      padding: 0.34rem 0.75rem;
+      border-radius: 3px;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.15rem, 4.1vw, 3.45rem);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      color: var(--midnight);
+      margin: 0 0 1.15rem;
+    }
+
+    .hero-lead {
+      font-size: 1.06rem;
+      color: var(--muted);
+      max-width: 52ch;
+      margin: 0 0 1.85rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-bottom: 2.1rem;
+    }
+
+    .hero-coords {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.1rem 1.85rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .hero-coords strong {
+      display: block;
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--midnight);
+      margin-bottom: 0.12rem;
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-frame {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: var(--midnight);
+      aspect-ratio: 800 / 566;
+      box-shadow: 0 28px 60px rgba(18, 32, 49, 0.14);
+    }
+
+    .hero-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background: var(--midnight);
+      color: var(--white);
+      border-radius: var(--radius);
+      margin-top: 1rem;
+      overflow: hidden;
+      border: 1px solid var(--midnight);
+    }
+
+    .stat-box {
+      padding: 1rem 1.1rem;
+      border-left: 1px solid var(--line-dark);
+    }
+
+    .stat-box:first-child {
+      border-left: 0;
+    }
+
+    .stat-num {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.15;
+    }
+
+    .stat-lbl {
+      display: block;
+      font-size: 0.76rem;
+      color: rgba(255, 255, 255, 0.8);
+      margin-top: 0.2rem;
+    }
+
+    /* Pillars band */
+    .pillars-band {
+      background: var(--midnight);
+      color: var(--white);
+      padding-block: 3.25rem;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.25rem;
+    }
+
+    .pillar {
+      padding-left: 1.2rem;
+      border-left: 2px solid var(--copper);
+    }
+
+    .pillar h2 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin: 0 0 0.45rem;
+      color: var(--white);
+    }
+
+    .pillar p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    /* Section base */
+    .section {
+      padding-block: clamp(4rem, 6.5vw, 6rem);
+    }
+
+    .section-white {
+      background: var(--white);
+      border-block: 1px solid var(--line);
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 2rem;
+      margin-bottom: 2.75rem;
+      flex-wrap: wrap;
+    }
+
+    .section-kicker {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--copper-text);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--midnight);
+      margin: 0;
+      max-width: 24ch;
+    }
+
+    .section-desc {
+      margin: 0;
+      max-width: 48ch;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    /* Bento Expertises */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 1.5rem;
+    }
+
+    .bento-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+    }
+
+    .bento-card:hover {
+      border-color: var(--copper);
+      box-shadow: 0 18px 40px rgba(18, 32, 49, 0.08);
+    }
+
+    .span-4 { grid-column: span 4; }
+    .span-6 { grid-column: span 6; }
+
+    .bento-media {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: var(--steel-tint);
+    }
+
+    .span-6 .bento-media {
+      aspect-ratio: 16 / 10;
+    }
+
+    .bento-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 28%;
+    }
+
+    .bento-body {
+      padding: 1.45rem 1.55rem 1.65rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .bento-num {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--copper-text);
+      margin-bottom: 0.45rem;
+    }
+
+    .bento-body h3 {
+      font-family: var(--font-display);
+      font-size: 1.24rem;
+      font-weight: 600;
+      color: var(--midnight);
+      margin: 0 0 0.55rem;
+      line-height: 1.25;
+    }
+
+    .bento-body p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    /* References ledger */
+    .ref-layout {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: clamp(2rem, 4.5vw, 4rem);
+      align-items: center;
+    }
+
+    .portrait-frame {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--line);
+      aspect-ratio: 424 / 600;
+      max-height: 540px;
+      width: 100%;
+      background: var(--steel-tint);
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .ref-list {
+      list-style: none;
+      margin: 1.5rem 0 0;
+      padding: 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .ref-list li {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 1rem;
+      align-items: baseline;
+      padding-block: 1rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .ref-name {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: var(--midnight);
+    }
+
+    .ref-desc {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 0.15rem;
+    }
+
+    .ref-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--copper-text);
+      background: var(--copper-soft);
+      padding: 0.25rem 0.6rem;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+
+    /* SAV Section */
+    .sav-band {
+      background: var(--midnight);
+      color: var(--white);
+      border-block: 1px solid var(--midnight);
+    }
+
+    .sav-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: clamp(2rem, 4.5vw, 4rem);
+      align-items: center;
+    }
+
+    .sav-band .section-kicker {
+      color: #F2B598;
+    }
+
+    .sav-band .section-title {
+      color: var(--white);
+    }
+
+    .sav-band .section-desc {
+      color: rgba(255, 255, 255, 0.82);
+      margin-top: 0.85rem;
+    }
+
+    .sav-features {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .sav-tile {
+      background: var(--midnight-soft);
+      border: 1px solid var(--line-dark);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.25rem;
+    }
+
+    .sav-tile strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1rem;
+      color: var(--white);
+      margin-bottom: 0.3rem;
+    }
+
+    .sav-tile span {
+      display: block;
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .sav-panel {
+      background: var(--white);
+      color: var(--ink);
+      border-radius: var(--radius);
+      padding: 2rem;
+      border-top: 4px solid var(--copper);
+    }
+
+    .sav-panel h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      color: var(--midnight);
+      margin: 0 0 0.5rem;
+    }
+
+    .sav-panel p {
+      margin: 0 0 1.25rem;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .sav-phone {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--midnight);
+      margin-bottom: 0.35rem;
+    }
+
+    .sav-sub {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-bottom: 1.35rem;
+      display: block;
+    }
+
+    /* Agencies */
+    .agencies-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .agency-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.65rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .agency-card.primary {
+      border-top: 3px solid var(--copper);
+      background: var(--white);
+    }
+
+    .agency-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--copper-text);
+    }
+
+    .agency-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.22rem;
+      margin: 0;
+      color: var(--midnight);
+    }
+
+    .agency-card p {
+      margin: 0;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    .agency-phones {
+      margin-top: auto;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 0.28rem;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--midnight);
+    }
+
+    .agency-phones a:hover {
+      color: var(--copper-text);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: clamp(2rem, 4.5vw, 4rem);
+      align-items: start;
+    }
+
+    .direct-box {
+      list-style: none;
+      margin: 1.5rem 0 0;
+      padding: 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .direct-box li {
+      padding-block: 1rem;
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: 7.5rem 1fr;
+      gap: 0.85rem;
+    }
+
+    .direct-key {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--copper-text);
+      padding-top: 0.15rem;
+    }
+
+    .direct-val {
+      font-weight: 500;
+      color: var(--midnight);
+    }
+
+    .direct-val a:hover {
+      color: var(--copper-text);
+      text-decoration: underline;
+    }
+
+    .form-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: clamp(1.65rem, 3vw, 2.35rem);
+    }
+
+    .form-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      color: var(--midnight);
+      margin: 0 0 0.35rem;
+    }
+
+    .form-card > p {
+      margin: 0 0 1.35rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.9rem;
+    }
+
+    .field {
+      margin-bottom: 0.95rem;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--midnight);
+      margin-bottom: 0.32rem;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 0.68rem 0.82rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 0.96rem;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--copper-text);
+      background: var(--white);
+    }
+
+    .field textarea {
+      min-height: 104px;
+      resize: vertical;
+    }
+
+    .form-status {
+      margin-top: 0.75rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--copper-text);
+      min-height: 1.2rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--midnight);
+      color: rgba(255, 255, 255, 0.85);
+      padding-block: 3.25rem 2rem;
+      border-top: 3px solid var(--copper);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr 1fr;
+      gap: 2.25rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .footer-logo-pill {
+      display: inline-flex;
+      align-items: center;
+      background: var(--white);
+      padding: 0.55rem 0.95rem;
+      border-radius: var(--radius);
+      margin-bottom: 0.9rem;
+    }
+
+    .footer-logo-pill img {
+      height: 30px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .footer-col h4 {
+      font-family: var(--font-display);
+      font-size: 0.98rem;
+      color: var(--white);
+      margin: 0 0 0.8rem;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .footer-col li {
+      margin-bottom: 0.42rem;
+      font-size: 0.9rem;
+    }
+
+    .footer-col a:hover {
+      color: #F2B598;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 1.35rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .site-nav {
+        display: none;
+        position: absolute;
+        inset-inline: 0;
+        inset-block-start: 100%;
+        background: var(--white);
+        border-bottom: 1px solid var(--line);
+        padding: 1.2rem 1.25rem 1.5rem;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.8rem;
+        box-shadow: 0 18px 34px rgba(18, 32, 49, 0.12);
+      }
+
+      .site-nav.is-open {
+        display: flex;
+      }
+
+      .site-nav a.nav-link {
+        padding-block: 0.45rem;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .hero-grid,
+      .pillars-grid,
+      .ref-layout,
+      .sav-grid,
+      .agencies-grid,
+      .contact-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .span-4,
+      .span-6 {
+        grid-column: span 12;
+      }
+
+      .portrait-frame {
+        max-height: 440px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        width: min(100% - 1.5rem, 1240px);
+      }
+
+      .brand-divider,
+      .brand-meta {
+        display: none;
+      }
+
+      .stats-strip,
+      .sav-features,
+      .field-row {
+        grid-template-columns: 1fr;
+      }
+
+      .stat-box {
+        border-left: 0;
+        border-top: 1px solid var(--line-dark);
+      }
+
+      .stat-box:first-child {
+        border-top: 0;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .ref-list li {
+        grid-template-columns: 1fr;
+        gap: 0.4rem;
+      }
+
+      .ref-tag {
+        justify-self: start;
+      }
+
+      .btn {
+        white-space: normal;
+        text-align: center;
+      }
+
+      .sav-panel {
+        padding: 1.5rem 1.25rem;
+      }
+
+      .sav-grid > *,
+      .bento-card,
+      .agency-card,
+      .contact-grid > * {
+        min-width: 0;
+      }
+
+      .direct-box li {
+        grid-template-columns: 1fr;
+        gap: 0.2rem;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span>Implantée à Monaco depuis 1964 &middot; Membre du Groupe Odice</span>
+      <div class="utility-links">
+        <a href="tel:+37797972700">Monaco : +377 97 97 27 00</a>
+        <a href="tel:+33469002298">SAV : 04 69 00 22 98</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="DIMCO — Accueil">
+        <img src="https://www.dimco.mc/templates/captain/img/interface/logo6.png" alt="Logo DIMCO Groupe Odice" width="104" height="36">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-meta">
+          <span class="brand-title">DIMCO</span>
+          <span class="brand-city">Monaco &middot; Cuisines Pro</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" id="nav-toggle">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+        <span>Menu</span>
+      </button>
+
+      <nav class="site-nav" id="main-nav" aria-label="Navigation principale">
+        <a class="nav-link" href="#expertises">Expertises</a>
+        <a class="nav-link" href="#realisations">Références</a>
+        <a class="nav-link" href="#sav">Maintenance &amp; SAV</a>
+        <a class="nav-link" href="#agences">Agences</a>
+        <a class="btn btn-copper" href="#contact">Étude de projet</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" id="accueil">
+      <div class="container hero-grid">
+        <div>
+          <span class="tag-line">Restauration commerciale &amp; collective</span>
+          <h1>Cuisines professionnelles sur mesure à Monaco</h1>
+          <p class="hero-lead">
+            DIMCO offre des solutions personnalisées pour la restauration commerciale et collective à Monaco : conception, agencement inox, installation technique et maintenance multi-marques.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-copper" href="#contact">Demander une étude</a>
+            <a class="btn btn-outline" href="#sav">Maintenance &amp; SAV 24/7</a>
+          </div>
+          <div class="hero-coords">
+            <div>
+              <strong>Agence Monaco</strong>
+              9 Rue Baron de Sainte-Suzanne, 98000 Monaco
+            </div>
+            <div>
+              <strong>Zone d'intervention</strong>
+              Monaco, Alpes-Maritimes &amp; Corse
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img
+              src="https://www.dimco.mc/public/img/medium/MAINTENANCEEQUIPEMENTSSBM9png_66067a3515fc57.65137112.png"
+              alt="Cuisine professionnelle en inox sur mesure installée et entretenue par DIMCO à Monaco"
+              width="800"
+              height="566"
+              fetchpriority="high"
+            >
+          </div>
+          <div class="stats-strip" aria-label="Repères clés DIMCO">
+            <div class="stat-box">
+              <span class="stat-num">1964</span>
+              <span class="stat-lbl">Implantée à Monaco</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">15</span>
+              <span class="stat-lbl">Techniciens sur la région</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">24/7</span>
+              <span class="stat-lbl">Astreinte sous contrat</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pillars-band" aria-label="Engagements DIMCO">
+      <div class="container pillars-grid">
+        <div class="pillar">
+          <h2>Attentif</h2>
+          <p>À l'écoute de votre concept, de vos cadences et de votre budget pour concevoir un outil de travail parfaitement adapté à votre brigade.</p>
+        </div>
+        <div class="pillar">
+          <h2>Innovant</h2>
+          <p>Application mobile, outils connectés et GMAO exclusive ODICE PARC pour suivre votre parc matériel et fluidifier chaque intervention.</p>
+        </div>
+        <div class="pillar">
+          <h2>Réactif</h2>
+          <p>Une flotte régionale de 15 techniciens qualifiés, un stock de pièces détachées et un service d'astreinte 24h/24 et 7j/7 sous contrat.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="expertises">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Pôles d'intervention</span>
+            <h2 class="section-title">De la conception technique à l'entretien durable</h2>
+          </div>
+          <p class="section-desc">
+            Maîtrise de toutes les familles d'équipements — froid, chaud, laverie, buanderie, inox sur mesure — en respectant la marche en avant et les règles d'hygiène.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card span-4">
+            <div class="bento-media">
+              <img
+                src="https://www.dimco.mc/public/img/medium/POSTSFC3301242png_6606789d13c763.71479415.png"
+                alt="Chef cuisinant sur un piano de cuisson professionnel installé par DIMCO"
+                width="600"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="bento-body">
+              <span class="bento-num">01</span>
+              <h3>Restauration commerciale</h3>
+              <p>Restaurants gastronomiques et bistronomiques, brasseries, bars, hôtels haut de gamme, pâtisseries, boulangeries, caves à vin et laboratoires.</p>
+            </div>
+          </article>
+
+          <article class="bento-card span-4">
+            <div class="bento-media">
+              <img
+                src="https://www.dimco.mc/public/img/big/18jpg_6584193828639.jpg"
+                alt="Cuisine collective en inox avec hotte d'extraction et fours mixtes"
+                width="850"
+                height="559"
+                loading="lazy"
+              >
+            </div>
+            <div class="bento-body">
+              <span class="bento-num">02</span>
+              <h3>Restauration collective</h3>
+              <p>Écoles, collèges, lycées, cliniques, hôpitaux, CHU, CHR, EHPAD, complexes sportifs et restaurants d'entreprise accompagnés de A à Z.</p>
+            </div>
+          </article>
+
+          <article class="bento-card span-4">
+            <div class="bento-media">
+              <img
+                src="https://www.dimco.mc/public/img/medium/POSTSFC3301241png_6606784f6fb6b0.30737590.png"
+                alt="Îlot de cuisson sur mesure et lampe chauffante en inox dans une cuisine professionnelle"
+                width="600"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="bento-body">
+              <span class="bento-num">03</span>
+              <h3>Conception &amp; agencement</h3>
+              <p>Études d'implantation, ergonomie des postes, rendement, sécurité, règles d'hygiène et respect strict de la « marche en avant ».</p>
+            </div>
+          </article>
+
+          <article class="bento-card span-6">
+            <div class="bento-body">
+              <span class="bento-num">04</span>
+              <h3>Installation technique &amp; chaîne du froid</h3>
+              <p>Nos techniciens de chantier assurent la pose et la mise en service de vos équipements de cuisson, réfrigération, ventilation, laverie et buanderie à Monaco, dans les Alpes-Maritimes et en Corse.</p>
+            </div>
+          </article>
+
+          <article class="bento-card span-6">
+            <div class="bento-body">
+              <span class="bento-num">05</span>
+              <h3>Maintenance et dépannage (SAV dédié)</h3>
+              <p>Entretien préventif et dépannage curatif toutes marques, soutenus par un stock de pièces détachées optimal et l'accompagnement de proximité du Groupe Odice.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="realisations">
+      <div class="container ref-layout">
+        <div class="portrait-frame">
+          <img
+            src="https://www.dimco.mc/public/img/medium/BIGANOS1png_660677264a9a15.83047737.png"
+            alt="Agencement de cuisine professionnelle avec hotte inox et passe chaud éclairé"
+            width="424"
+            height="600"
+            loading="lazy"
+          >
+        </div>
+
+        <div>
+          <span class="section-kicker">Réalisations récentes</span>
+          <h2 class="section-title">La confiance d'établissements emblématiques</h2>
+          <p class="section-desc" style="margin-top:0.75rem;">
+            Quelques projets menés par les équipes DIMCO en restauration commerciale, hôtellerie et collectivités sur la Côte d'Azur et à Monaco.
+          </p>
+
+          <ul class="ref-list">
+            <li>
+              <div>
+                <span class="ref-name">Bâoli Cannes</span>
+                <span class="ref-desc">Refonte majeure de la cuisine professionnelle et des bars.</span>
+              </div>
+              <span class="ref-tag">Restauration</span>
+            </li>
+            <li>
+              <div>
+                <span class="ref-name">La Plage de la Jetée</span>
+                <span class="ref-desc">Installation complète d'une nouvelle cuisine professionnelle à Juan-les-Pins.</span>
+              </div>
+              <span class="ref-tag">Littoral</span>
+            </li>
+            <li>
+              <div>
+                <span class="ref-name">Villa Genesis</span>
+                <span class="ref-desc">Réhabilitation d'une cuisine professionnelle au cœur de Menton.</span>
+              </div>
+              <span class="ref-tag">Hôtellerie</span>
+            </li>
+            <li>
+              <div>
+                <span class="ref-name">Complexe sportif de Peymeinade</span>
+                <span class="ref-desc">Cuisine centrale complète, de la cloison isotherme au dernier équipement.</span>
+              </div>
+              <span class="ref-tag">Collective</span>
+            </li>
+            <li>
+              <div>
+                <span class="ref-name">Collège Saint-Exupéry</span>
+                <span class="ref-desc">Cuisine en inox sur mesure pour les classes SEGPA à Saint-Laurent-du-Var.</span>
+              </div>
+              <span class="ref-tag">Enseignement</span>
+            </li>
+            <li>
+              <div>
+                <span class="ref-name">Amadeus</span>
+                <span class="ref-desc">Installations de cuisines équipées à Sophia Antipolis et Villeneuve-Loubet.</span>
+              </div>
+              <span class="ref-tag">Entreprise</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sav-band" id="sav">
+      <div class="container sav-grid">
+        <div>
+          <span class="section-kicker">Service après-vente &amp; GMAO</span>
+          <h2 class="section-title">Un outil connecté pour sécuriser votre exploitation</h2>
+          <p class="section-desc">
+            La continuité de service est critique en cuisine. DIMCO associe expertise terrain, formation continue et outils numériques Groupe Odice.
+          </p>
+
+          <div class="sav-features">
+            <div class="sav-tile">
+              <strong>ODICE PARC</strong>
+              <span>Extranet et application mobile pour identifier le matériel et déclencher vos demandes d'intervention.</span>
+            </div>
+            <div class="sav-tile">
+              <strong>ODICE ACADEMY</strong>
+              <span>Centre de formation interne pour maintenir nos techniciens SAV à niveau sur toutes les marques.</span>
+            </div>
+            <div class="sav-tile">
+              <strong>Astreinte 24h/24 &amp; 7j/7</strong>
+              <span>Continuité 365 jours par an incluse dans nos contrats de maintenance dédiés.</span>
+            </div>
+            <div class="sav-tile">
+              <strong>Pièces détachées</strong>
+              <span>Stock structuré pour raccourcir les délais d'immobilisation sur chaud, froid et laverie.</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="sav-panel" aria-label="Ligne directe dépannage">
+          <h3>Ligne directe SAV &amp; dépannage</h3>
+          <p>Pour toute demande d'intervention technique sur vos équipements de cuisine professionnelle :</p>
+          <a class="sav-phone" href="tel:+33469002298">04 69 00 22 98</a>
+          <span class="sav-sub">Agence Monaco : <a href="tel:+37797972700" style="text-decoration:underline;">+377 97 97 27 00</a></span>
+          <a class="btn btn-midnight" href="#contact" style="width:100%;">Planifier un contrat de maintenance</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="agences">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Maillage régional</span>
+            <h2 class="section-title">3 agences entre Monaco, la Côte d'Azur et la Corse</h2>
+          </div>
+          <p class="section-desc">
+            La proximité d'une équipe locale adossée au réseau du Groupe Odice sur le sud de la France.
+          </p>
+        </div>
+
+        <div class="agencies-grid">
+          <article class="agency-card primary">
+            <span class="agency-label">Principauté de Monaco</span>
+            <h3>DIMCO — Agence Monaco</h3>
+            <p>9 Rue Baron de Sainte-Suzanne<br>98000 Monaco</p>
+            <div class="agency-phones">
+              <a href="tel:+37797972700">Tél. : +377 97 97 27 00</a>
+              <a href="tel:+33469002298">SAV : 04 69 00 22 98</a>
+            </div>
+          </article>
+
+          <article class="agency-card">
+            <span class="agency-label">Alpes-Maritimes (06)</span>
+            <h3>DIMCO — Agence Saint-Jeannet</h3>
+            <p>218 Route de la Baronne — ZAE FONGÉRIE<br>06640 Saint-Jeannet</p>
+            <div class="agency-phones">
+              <a href="tel:+33493317467">Commercial : 04 93 31 74 67</a>
+              <a href="tel:+33469002298">SAV : 04 69 00 22 98</a>
+            </div>
+          </article>
+
+          <article class="agency-card">
+            <span class="agency-label">Corse</span>
+            <h3>DIMCO — Agence Porto-Vecchio</h3>
+            <p>Route de Palombaggia — Parc de Saint Louis<br>20137 Porto-Vecchio</p>
+            <div class="agency-phones">
+              <a href="tel:+33495521906">Commercial : 04 95 52 19 06</a>
+              <a href="tel:+33493317467">SAV : 04 93 31 74 67</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <span class="section-kicker">Contact</span>
+          <h2 class="section-title">Discutons de votre installation ou contrat SAV</h2>
+          <p class="section-desc" style="margin-top:0.75rem;">
+            Échangez directement avec notre agence monégasque pour une étude d'agencement, un renouvellement de matériel ou un contrat de maintenance.
+          </p>
+
+          <ul class="direct-box">
+            <li>
+              <span class="direct-key">Entreprise</span>
+              <span class="direct-val">DIMCO (Groupe Odice)</span>
+            </li>
+            <li>
+              <span class="direct-key">Adresse</span>
+              <span class="direct-val">9 Rue Baron de Sainte-Suzanne, 98000 Monaco</span>
+            </li>
+            <li>
+              <span class="direct-key">Monaco</span>
+              <span class="direct-val"><a href="tel:+37797972700">+377 97 97 27 00</a></span>
+            </li>
+            <li>
+              <span class="direct-key">Commercial</span>
+              <span class="direct-val"><a href="tel:+33493317467">04 93 31 74 67</a></span>
+            </li>
+            <li>
+              <span class="direct-key">SAV</span>
+              <span class="direct-val"><a href="tel:+33469002298">04 69 00 22 98</a></span>
+            </li>
+            <li>
+              <span class="direct-key">E-mail</span>
+              <span class="direct-val"><a href="mailto:contact@dimco.mc">contact@dimco.mc</a></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <h3>Demande de devis ou rappel technique</h3>
+          <p>Votre messagerie s'ouvrira avec votre brief pré-rempli à destination de contact@dimco.mc.</p>
+          <form id="dimco-form">
+            <div class="field-row">
+              <div class="field">
+                <label for="d-etab">Établissement *</label>
+                <input type="text" id="d-etab" name="etablissement" required placeholder="Nom du restaurant, hôtel ou site">
+              </div>
+              <div class="field">
+                <label for="d-tel">Téléphone *</label>
+                <input type="tel" id="d-tel" name="telephone" autocomplete="tel" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="d-besoin">Objet de la demande</label>
+              <select id="d-besoin" name="besoin">
+                <option>Création / rénovation — Restauration commerciale</option>
+                <option>Création / rénovation — Restauration collective</option>
+                <option>Maintenance &amp; dépannage (contrat SAV)</option>
+                <option>Équipements froid, chaud, laverie ou buanderie</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="d-msg">Précisions *</label>
+              <textarea id="d-msg" name="message" required placeholder="Ville, calendrier souhaité, équipements concernés..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-copper" style="width:100%;">Envoyer ma demande par e-mail</button>
+            <p class="form-status" id="d-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo-pill">
+            <img src="https://www.dimco.mc/templates/captain/img/interface/logo6.png" alt="Logo DIMCO Groupe Odice" width="88" height="30">
+          </div>
+          <p style="margin:0; max-width:34ch; font-size:0.9rem;">
+            DIMCO — Conception, installation et maintenance de cuisines professionnelles à Monaco depuis 1964. Membre du Groupe Odice.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Rubriques</h4>
+          <ul>
+            <li><a href="#expertises">Expertises</a></li>
+            <li><a href="#realisations">Références</a></li>
+            <li><a href="#sav">Maintenance &amp; SAV</a></li>
+            <li><a href="#agences">Nos agences</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Agence Monaco</h4>
+          <ul>
+            <li>9 Rue Baron de Sainte-Suzanne</li>
+            <li>98000 Monaco</li>
+            <li><a href="tel:+37797972700">+377 97 97 27 00</a></li>
+            <li><a href="mailto:contact@dimco.mc">contact@dimco.mc</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 DIMCO — Groupe Odice &middot; Monaco</span>
+        <span>Restauration commerciale &middot; Restauration collective &middot; SAV dédié</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById("nav-toggle");
+      var nav = document.getElementById("main-nav");
+      if (toggle && nav) {
+        toggle.addEventListener("click", function () {
+          var open = nav.classList.toggle("is-open");
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+        nav.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            nav.classList.remove("is-open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      var form = document.getElementById("dimco-form");
+      var status = document.getElementById("d-status");
+      if (form && status) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var etab = document.getElementById("d-etab").value.trim();
+          var tel = document.getElementById("d-tel").value.trim();
+          var besoin = document.getElementById("d-besoin").value;
+          var msg = document.getElementById("d-msg").value.trim();
+          var subject = encodeURIComponent("Demande DIMCO — " + besoin + " (" + etab + ")");
+          var body = encodeURIComponent(
+            "Établissement : " + etab + "\nTéléphone : " + tel + "\nObjet : " + besoin + "\n\nDétails :\n" + msg
+          );
+          status.textContent = "Ouverture de votre messagerie vers contact@dimco.mc…";
+          window.location.href = "mailto:contact@dimco.mc?subject=" + subject + "&body=" + body;
+        });
+      }
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="dimco-monaco" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=dimco-monaco" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "DIMCO", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=dimco-monaco", "slug": "dimco-monaco"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>
