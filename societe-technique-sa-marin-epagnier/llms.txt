@@ -1,0 +1,12 @@
+# Société Technique SA
+
+## Informations principales
+- Activité : menuiserie
+- Type Schema.org : HomeAndConstructionBusiness
+- Ville : Marin-Epagnier
+- Site officiel : http://www.societe-technique.ch/
+
+## Contact
+- Adresse : Rue de la Gare 13, 2074 Marin-Epagnier
+- Téléphone : 032 722 62 62
+- Email : contact@societe-technique.ch

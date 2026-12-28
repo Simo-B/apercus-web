@@ -1,0 +1,15 @@
+# Dini & Associés SA
+
+> Fiduciaire
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Martigny
+- Site officiel : https://www.dini-associes.ch/
+
+## Contact
+- Adresse : Rue du Simplon 7, Case postale 472, 1920 Martigny
+- Téléphone : +41 27 722 64 81
+- Email : info@dini-chappot.ch
+- Horaires : Lundi–vendredi : 07h30–12h00 / 13h30–17h30

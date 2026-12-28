@@ -1,0 +1,14 @@
+# Fiduciaire de la Praille SA
+
+> Notre société Fiduciaire de la Praille vous propose ses services de comptabilité, de fiscalité et de création d'entreprise à Carouge, Genève.
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Carouge (Genève)
+- Site officiel : http://www.fidupraille.ch/
+
+## Contact
+- Adresse : Rue Blavignac 10, 1227 Carouge
+- Téléphone : 022 301 14 90
+- Email : info@fidupraille.ch

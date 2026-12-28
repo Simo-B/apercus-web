@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comptaservice Sàrl — Fiduciaire, comptabilité et fiscalité à Genève</title>
+  <meta name="description" content="Comptaservice Sàrl à Genève : fiduciaire dédiée aux sociétés, indépendants et acteurs culturels. Comptabilité générale et MCH2, fiscalité, TVA, ressources humaines, conseil et formation.">
+  <meta property="og:title" content="Comptaservice Sàrl — Fiduciaire à Genève">
+  <meta property="og:description" content="La comptabilité à votre service. Comptabilité, fiscalité, ressources humaines, conseil, formation et accompagnement du secteur culturel à Genève.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CH">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400%3B0,700%3B1,400&family=Work+Sans:wght@400%3B500%3B600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "Comptaservice Sàrl",
+    "url": "https://www.comptaservice.ch/",
+    "email": "info@comptaservice.ch",
+    "logo": "https://www.comptaservice.ch/images/Logo.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "c/o bonnefouspartners sa, Rue du Cendrier 24, Case postale 1219",
+      "postalCode": "1211",
+      "addressLocality": "Genève",
+      "addressCountry": "CH"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Genève"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      /* Spacing scale (strict 4 / 8px system) */
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-6: 24px;
+      --space-8: 32px;
+      --space-12: 48px;
+      --space-16: 64px;
+      --space-24: 96px;
+
+      /* Palette: Terracotta sourd, sable pâle & encre charbon */
+      --surface: #F7F3EC;
+      --surface-alt: #EFE9DF;
+      --surface-card: #FFFFFF;
+      --ink: #211F1D;
+      --ink-muted: #57504A;
+      --ink-on-dark: #F7F3EC;
+      --ink-muted-on-dark: #D5CCC0;
+      --border: #D8CFC2;
+      --border-strong: #8F8275;
+      --accent: #8F412C;
+      --accent-hover: #713221;
+      --accent-ink: #FAF7F2;
+
+      /* Typography (2 families, exactly 5 sizes) */
+      --font-serif: "Libre Baskerville", Georgia, "Times New Roman", serif;
+      --font-sans: "Work Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --text-sm: 0.875rem;
+      --text-base: 1rem;
+      --text-lg: 1.25rem;
+      --text-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+      --text-2xl: clamp(2rem, 1.4rem + 2.4vw, 3rem);
+
+      /* Single architectural radius */
+      --radius: 2px;
+      --container: 1160px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: var(--text-base);
+      line-height: 1.6;
+      color: var(--ink);
+      background-color: var(--surface);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      color: var(--ink);
+      text-wrap: balance;
+    }
+
+    p {
+      margin: 0;
+      max-width: 65ch;
+      text-wrap: pretty;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 0.2em;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    :where(a:any-link, button, summary):focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .dark-band :where(a:any-link):focus-visible {
+      outline-color: var(--ink-on-dark);
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100%;
+      inset-inline-start: var(--space-4);
+      z-index: 100;
+      padding: var(--space-3) var(--space-4);
+      background-color: var(--ink);
+      color: var(--ink-on-dark);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: var(--radius);
+    }
+
+    .skip-link:focus {
+      inset-block-start: var(--space-4);
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: var(--space-6);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--surface-card);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-6);
+      padding-block: var(--space-3);
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      flex-shrink: 0;
+      text-decoration: none;
+      background-color: var(--surface-card);
+      padding-block: var(--space-1);
+    }
+
+    .brand-logo {
+      width: 186px;
+      height: auto;
+      aspect-ratio: 400 / 86;
+      object-fit: contain;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+    }
+
+    .nav-list {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: var(--space-1);
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      padding-inline: var(--space-3);
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+      border-radius: var(--radius);
+    }
+
+    .nav-link:hover {
+      background-color: var(--surface);
+      color: var(--accent);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-block-size: 44px;
+      min-inline-size: 44px;
+      padding: var(--space-3) var(--space-6);
+      font-family: var(--font-sans);
+      font-size: var(--text-base);
+      font-weight: 600;
+      line-height: 1.2;
+      text-decoration: none;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: var(--accent-ink);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--surface-alt);
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .btn-header {
+      font-size: var(--text-sm);
+      padding: var(--space-2) var(--space-4);
+    }
+
+    .btn-on-dark {
+      background-color: var(--accent-ink);
+      color: var(--ink);
+      border-color: var(--accent-ink);
+    }
+
+    .btn-on-dark:hover {
+      background-color: var(--surface-alt);
+      color: var(--ink);
+      border-color: var(--surface-alt);
+    }
+
+    /* Eyebrow label */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      font-family: var(--font-sans);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .eyebrow::before {
+      content: "";
+      display: inline-block;
+      width: 24px;
+      height: 1px;
+      background-color: var(--accent);
+    }
+
+    /* Hero */
+    .hero {
+      padding-block: var(--space-16) var(--space-16);
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--space-8) var(--space-6);
+      align-items: start;
+    }
+
+    .hero-main {
+      grid-column: span 7;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-6);
+      padding-block-start: var(--space-2);
+    }
+
+    .hero-title {
+      font-size: var(--text-2xl);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-tagline {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: var(--text-lg);
+      line-height: 1.45;
+      color: var(--accent);
+    }
+
+    .hero-lead {
+      font-size: var(--text-base);
+      line-height: 1.65;
+      color: var(--ink-muted);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      padding-block-start: var(--space-2);
+    }
+
+    .hero-location {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4) var(--space-6);
+      padding-block-start: var(--space-6);
+      border-top: 1px solid var(--border);
+      font-size: var(--text-sm);
+      color: var(--ink-muted);
+    }
+
+    .hero-location strong {
+      display: block;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Right editorial ledger panel */
+    .hero-ledger {
+      grid-column: span 5;
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    .ledger-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      padding-block-end: var(--space-3);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .ledger-heading {
+      font-family: var(--font-sans);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .ledger-index {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ledger-index li {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .ledger-index li:last-child {
+      border-bottom: 0;
+    }
+
+    .ledger-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      min-block-size: 44px;
+      padding-block: var(--space-2);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: var(--text-base);
+      font-weight: 500;
+    }
+
+    .ledger-link:hover {
+      color: var(--accent);
+    }
+
+    .ledger-num {
+      font-family: var(--font-serif);
+      font-size: var(--text-sm);
+      color: var(--accent);
+      margin-inline-end: var(--space-3);
+    }
+
+    .ledger-label {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .ledger-arrow {
+      color: var(--ink-muted);
+      flex-shrink: 0;
+    }
+
+    /* Sections */
+    .section {
+      padding-block: var(--space-16);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-alt {
+      background-color: var(--surface-alt);
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      margin-block-end: var(--space-12);
+    }
+
+    .section-title {
+      font-size: var(--text-xl);
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    .section-intro {
+      color: var(--ink-muted);
+      font-size: var(--text-base);
+    }
+
+    /* 6 Domains Grid (3 cols desktop -> 2 tablet -> 1 mobile) */
+    .domains-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-6);
+    }
+
+    .domain-card {
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    .domain-media {
+      margin: 0;
+      width: 100%;
+      max-width: 300px;
+      aspect-ratio: 300 / 175;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .domain-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .domain-meta {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+
+    .domain-title {
+      font-size: var(--text-lg);
+      line-height: 1.3;
+    }
+
+    .domain-desc {
+      font-size: var(--text-base);
+      color: var(--ink-muted);
+    }
+
+    /* Detailed Ledgers (Comptabilité & Fiscalité) */
+    .detail-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-6);
+      align-items: stretch;
+    }
+
+    .detail-panel {
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--ink);
+      border-radius: var(--radius);
+      padding: var(--space-8);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-6);
+    }
+
+    .detail-panel--accent {
+      border-top-color: var(--accent);
+    }
+
+    .detail-panel h3 {
+      font-size: var(--text-lg);
+      line-height: 1.3;
+    }
+
+    .detail-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+
+    .detail-list li {
+      position: relative;
+      padding-inline-start: var(--space-6);
+      color: var(--ink);
+      font-size: var(--text-base);
+      line-height: 1.55;
+    }
+
+    .detail-list li::before {
+      content: "";
+      position: absolute;
+      inset-inline-start: 0;
+      inset-block-start: 0.68em;
+      width: 12px;
+      height: 1px;
+      background-color: var(--accent);
+    }
+
+    /* Publics band (3 typographic columns) */
+    .audience-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-6);
+    }
+
+    .audience-item {
+      padding-block-start: var(--space-6);
+      border-top: 2px solid var(--accent);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+
+    .audience-item h3 {
+      font-size: var(--text-lg);
+      line-height: 1.3;
+    }
+
+    .audience-item p {
+      color: var(--ink-muted);
+    }
+
+    /* Contact band */
+    .contact-section {
+      padding-block: var(--space-16);
+      background-color: var(--ink);
+      color: var(--ink-on-dark);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--space-8) var(--space-6);
+      align-items: start;
+    }
+
+    .contact-intro {
+      grid-column: span 7;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    .contact-intro .eyebrow {
+      color: var(--ink-muted-on-dark);
+    }
+
+    .contact-intro .eyebrow::before {
+      background-color: var(--ink-muted-on-dark);
+    }
+
+    .contact-intro h2 {
+      color: var(--ink-on-dark);
+      font-size: var(--text-xl);
+      line-height: 1.25;
+    }
+
+    .contact-intro p {
+      color: var(--ink-muted-on-dark);
+    }
+
+    .contact-card {
+      grid-column: span 5;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+      background-color: rgba(255, 255, 255, 0.04);
+    }
+
+    .contact-row {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-1);
+    }
+
+    .contact-label {
+      font-size: var(--text-sm);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-muted-on-dark);
+    }
+
+    .contact-value {
+      font-size: var(--text-base);
+      color: var(--ink-on-dark);
+      overflow-wrap: break-word;
+    }
+
+    .contact-value a {
+      color: var(--ink-on-dark);
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+    }
+
+    .contact-value a:hover {
+      color: var(--surface-alt);
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--ink);
+      color: var(--ink-muted-on-dark);
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding-block: var(--space-6);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      font-size: var(--text-sm);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+    }
+
+    .footer-links a {
+      color: var(--ink-muted-on-dark);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-block-size: 44px;
+      min-inline-size: 44px;
+      padding-inline: var(--space-2);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--ink-on-dark);
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-main,
+      .hero-ledger,
+      .contact-intro,
+      .contact-card {
+        grid-column: span 12;
+      }
+
+      .domains-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .detail-grid,
+      .audience-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-list {
+        display: none;
+      }
+
+      .header-inner {
+        padding-block: var(--space-2);
+        gap: var(--space-3);
+      }
+
+      .brand-logo {
+        width: 156px;
+      }
+
+      .hero,
+      .section,
+      .contact-section {
+        padding-block: var(--space-12);
+      }
+
+      .section-header {
+        margin-block-end: var(--space-8);
+      }
+
+      .domains-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .domain-media {
+        max-width: 100%;
+      }
+
+      .detail-panel {
+        padding: var(--space-6);
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media (forced-colors: active) {
+      .domain-card,
+      .detail-panel,
+      .hero-ledger,
+      .contact-card {
+        border: 1px solid CanvasText;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#accueil" aria-label="Comptaservice Sàrl — Retour en haut">
+        <img
+          class="brand-logo"
+          src="https://www.comptaservice.ch/images/Logo.jpg"
+          alt="Logo Comptaservice Sàrl"
+          width="400"
+          height="86"
+        >
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#prestations">Prestations</a></li>
+          <li><a class="nav-link" href="#comptabilite-fiscalite">Détails</a></li>
+          <li><a class="nav-link" href="#publics">Clientèle</a></li>
+        </ul>
+        <a class="btn btn-primary btn-header" href="mailto:info@comptaservice.ch">Nous écrire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-main">
+          <span class="eyebrow">Fiduciaire à Genève</span>
+          <h1 class="hero-title">Comptaservice Sàrl</h1>
+          <p class="hero-tagline">La comptabilité à votre service</p>
+          <p class="hero-lead">
+            Fiduciaire genevoise spécialisée dans la mise en place et la tenue de comptabilités pour les sociétés, les indépendants et les activités artistiques ou culturelles. Une approche structurée couvrant comptabilité, fiscalité, salaires, conseil et formation.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:info@comptaservice.ch">Contacter par e-mail</a>
+            <a class="btn btn-secondary" href="#prestations">Découvrir nos prestations</a>
+          </div>
+          <div class="hero-location">
+            <div>
+              <strong>Adresse postale</strong>
+              Rue du Cendrier 24, Case postale 1219, 1211 Genève 1
+            </div>
+            <div>
+              <strong>Courriel</strong>
+              info@comptaservice.ch
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-ledger" aria-label="Sommaire des domaines d'intervention">
+          <div class="ledger-head">
+            <span class="ledger-heading">Six domaines d'intervention</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14" stroke="#8F412C" stroke-width="1.5"/>
+              <path d="M8 9h8M8 13h8M8 17h5" stroke="#211F1D" stroke-width="1.5" stroke-linecap="square"/>
+            </svg>
+          </div>
+          <ul class="ledger-index">
+            <li>
+              <a class="ledger-link" href="#domaine-comptabilite">
+                <span class="ledger-label"><span class="ledger-num">01</span>Comptabilité</span>
+                <svg class="ledger-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="ledger-link" href="#domaine-fiscalite">
+                <span class="ledger-label"><span class="ledger-num">02</span>Fiscalité</span>
+                <svg class="ledger-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="ledger-link" href="#domaine-rh">
+                <span class="ledger-label"><span class="ledger-num">03</span>Ressources humaines</span>
+                <svg class="ledger-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="ledger-link" href="#domaine-conseil">
+                <span class="ledger-label"><span class="ledger-num">04</span>Conseil</span>
+                <svg class="ledger-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="ledger-link" href="#domaine-formation">
+                <span class="ledger-label"><span class="ledger-num">05</span>Formation</span>
+                <svg class="ledger-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="ledger-link" href="#domaine-culture">
+                <span class="ledger-label"><span class="ledger-num">06</span>Culture</span>
+                <svg class="ledger-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+              </a>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="prestations" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Nos prestations</span>
+          <h2 class="section-title">Un accompagnement complet, structuré autour de six pôles</h2>
+          <p class="section-intro">
+            Chaque mandat s'adapte à la taille de votre structure, à votre activité et au niveau d'autonomie souhaité dans votre gestion administrative et comptable.
+          </p>
+        </div>
+
+        <div class="domains-grid">
+          <article id="domaine-comptabilite" class="domain-card">
+            <figure class="domain-media">
+              <img
+                src="https://www.comptaservice.ch/images/Comptabilit%c3%a9_p.png"
+                alt="Grand livre comptable manuscrit"
+                width="300"
+                height="175"
+                loading="lazy"
+              >
+            </figure>
+            <div class="domain-meta">01</div>
+            <h3 class="domain-title">Comptabilité</h3>
+            <p class="domain-desc">
+              Pour une gestion saine de votre entreprise ou de votre activité indépendante.
+            </p>
+          </article>
+
+          <article id="domaine-fiscalite" class="domain-card">
+            <figure class="domain-media">
+              <img
+                src="https://www.comptaservice.ch/images/Fiscalit%c3%a9_p.png"
+                alt="Dossiers fiscaux, calculatrice et justificatifs"
+                width="300"
+                height="175"
+                loading="lazy"
+              >
+            </figure>
+            <div class="domain-meta">02</div>
+            <h3 class="domain-title">Fiscalité</h3>
+            <p class="domain-desc">
+              Pour une fiscalité optimale adaptée à votre capacité contributive.
+            </p>
+          </article>
+
+          <article id="domaine-rh" class="domain-card">
+            <figure class="domain-media">
+              <img
+                src="https://www.comptaservice.ch/images/RH_p.png"
+                alt="Pièces d'échecs illustrant la gestion des ressources humaines"
+                width="300"
+                height="175"
+                loading="lazy"
+              >
+            </figure>
+            <div class="domain-meta">03</div>
+            <h3 class="domain-title">Ressources humaines</h3>
+            <p class="domain-desc">
+              Pour une gestion correcte des salaires et des assurances sociales.
+            </p>
+          </article>
+
+          <article id="domaine-conseil" class="domain-card">
+            <figure class="domain-media">
+              <img
+                src="https://www.comptaservice.ch/images/Conseil_p.png"
+                alt="Tableau de conseil et de questions stratégiques"
+                width="300"
+                height="175"
+                loading="lazy"
+              >
+            </figure>
+            <div class="domain-meta">04</div>
+            <h3 class="domain-title">Conseil</h3>
+            <p class="domain-desc">
+              Pour des conseils sur la manière de gérer votre entreprise et sur les objectifs à atteindre.
+            </p>
+          </article>
+
+          <article id="domaine-formation" class="domain-card">
+            <figure class="domain-media">
+              <img
+                src="https://www.comptaservice.ch/images/Formation_p.png"
+                alt="Session de formation administrative et comptable"
+                width="300"
+                height="175"
+                loading="lazy"
+              >
+            </figure>
+            <div class="domain-meta">05</div>
+            <h3 class="domain-title">Formation</h3>
+            <p class="domain-desc">
+              Pour effectuer soi-même certaines tâches administratives et comptables.
+            </p>
+          </article>
+
+          <article id="domaine-culture" class="domain-card">
+            <figure class="domain-media">
+              <img
+                src="https://www.comptaservice.ch/images/Culture_p.png"
+                alt="Ensemble de violoncelles et chœur illustrant le secteur culturel"
+                width="300"
+                height="175"
+                loading="lazy"
+              >
+            </figure>
+            <div class="domain-meta">06</div>
+            <h3 class="domain-title">Culture</h3>
+            <p class="domain-desc">
+              Pour une organisation facile de l'activité artistique sans soucis administratifs ou comptables.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="comptabilite-fiscalite" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Cœur de métier</span>
+          <h2 class="section-title">Travaux comptables et fiscaux pris en charge</h2>
+          <p class="section-intro">
+            Extrait détaillé de nos prestations courantes pour les sociétés et les indépendants à Genève.
+          </p>
+        </div>
+
+        <div class="detail-grid">
+          <article class="detail-panel">
+            <div>
+              <span class="domain-meta">01 — Comptabilité</span>
+              <h3>Mise en place et tenue de comptabilité</h3>
+            </div>
+            <ul class="detail-list">
+              <li>Tenue de la comptabilité générale (standard ou MCH2)</li>
+              <li>Tenue de la comptabilité analytique</li>
+              <li>Saisie de paiements</li>
+              <li>Gestion comptable des salaires</li>
+              <li>Aide à la tenue d'un budget</li>
+              <li>Bouclements trimestriels, semestriels ou annuels selon les besoins</li>
+              <li>Établissement des états financiers selon les normes légales</li>
+              <li>Collaboration avec l'organe de révision</li>
+              <li>Tenue de l'assemblée annuelle et du procès-verbal de l'assemblée</li>
+            </ul>
+          </article>
+
+          <article class="detail-panel detail-panel--accent">
+            <div>
+              <span class="domain-meta">02 — Fiscalité</span>
+              <h3>Intégration complète de la fiscalité dans la comptabilité</h3>
+            </div>
+            <ul class="detail-list">
+              <li>Décomptes TVA trimestriels ou semestriels</li>
+              <li>Déclarations fiscales et professionnelles pour les sociétés et les indépendants</li>
+              <li>Vérifications des bordereaux</li>
+              <li>Intégration complète de la fiscalité dans la comptabilité</li>
+            </ul>
+            <p class="domain-desc">
+              La tenue régulière des comptes permet de préparer sereinement vos déclarations fiscales et d'assurer leur cohérence avec les états financiers établis selon les normes légales.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="publics" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Clientèle</span>
+          <h2 class="section-title">Des mandats adaptés à votre profil</h2>
+        </div>
+
+        <div class="audience-grid">
+          <div class="audience-item">
+            <h3>Sociétés</h3>
+            <p>
+              Tenue de comptabilité générale ou analytique, états financiers, collaboration avec l'organe de révision, assemblée annuelle et procès-verbal.
+            </p>
+          </div>
+          <div class="audience-item">
+            <h3>Indépendants</h3>
+            <p>
+              Suivi comptable et budgétaire adapté à votre activité indépendante, décomptes TVA et déclarations fiscales et professionnelles.
+            </p>
+          </div>
+          <div class="audience-item">
+            <h3>Activités culturelles</h3>
+            <p>
+              Accompagnement dédié à l'organisation de l'activité artistique afin de vous libérer des contraintes administratives et comptables.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section dark-band">
+      <div class="container contact-grid">
+        <div class="contact-intro">
+          <span class="eyebrow">Nous contacter</span>
+          <h2>Échanger sur vos besoins comptables ou fiscaux</h2>
+          <p>
+            Pour toute question sur nos prestations ou pour nous présenter votre situation, adressez-nous directement un message par courriel ou écrivez à notre adresse postale genevoise.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-on-dark" href="mailto:info@comptaservice.ch">Envoyer un e-mail</a>
+          </div>
+        </div>
+
+        <address class="contact-card" style="font-style: normal;">
+          <div class="contact-row">
+            <span class="contact-label">Raison sociale</span>
+            <span class="contact-value">Comptaservice Sàrl</span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">Adresse</span>
+            <span class="contact-value">
+              c/o bonnefouspartners sa<br>
+              Rue du Cendrier 24<br>
+              Case postale 1219<br>
+              1211 Genève 1
+            </span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">Courriel</span>
+            <span class="contact-value">
+              <a href="mailto:info@comptaservice.ch">info@comptaservice.ch</a>
+            </span>
+          </div>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer dark-band">
+    <div class="container footer-inner">
+      <span>&copy; Comptaservice Sàrl — Tous droits réservés</span>
+      <div class="footer-links">
+        <a href="#prestations">Prestations</a>
+        <a href="#comptabilite-fiscalite">Comptabilité &amp; Fiscalité</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="comptaservice-sarl-geneve" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=comptaservice-sarl-geneve" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Comptaservice Sàrl", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=comptaservice-sarl-geneve", "slug": "comptaservice-sarl-geneve"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

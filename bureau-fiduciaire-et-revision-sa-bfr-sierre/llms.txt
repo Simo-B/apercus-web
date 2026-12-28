@@ -1,0 +1,15 @@
+# Bureau Fiduciaire et Révision SA (BFR)
+
+> Le Bureau Fiduciaire et Révision SA à Sierre gère la comptabilité, la fiscalité, les révisions, les conseils économiques et fiscaux.
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Sierre
+- Site officiel : http://www.bfrsa.ch/
+
+## Contact
+- Adresse : Route de Sion 63, 3960 Sierre
+- Téléphone : 027 452 30 30
+- Email : bfrsa@netplus.ch
+- Horaires : Du lundi au vendredi 08h00–12h00 / 13h30–17h00

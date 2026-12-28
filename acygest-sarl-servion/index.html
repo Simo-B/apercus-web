@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acygest Sàrl — Fiduciaire, audit et solutions digitales à Servion</title>
+  <meta name="description" content="Acygest Sàrl à Servion (Vaud) : comptabilité, gestion RH, fiscalité des personnes morales et physiques (Fisca-Plus), audit et révision (Revisco) et solutions comptables digitalisées Odoo et MEGA ERP.">
+  <meta property="og:title" content="Acygest Sàrl — Fiduciaire à Servion">
+  <meta property="og:description" content="La comptabilité, notre métier. Quatre pôles complémentaires à Servion : Acygest, Revisco, Digital et Fisca-Plus.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CH">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400%3B500%3B600%3B700&family=Spectral:wght@500%3B600%3B700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "Acygest Sàrl",
+    "url": "https://www.acygest.ch/",
+    "telephone": "+41 21 903 52 52",
+    "email": "info@acygest.ch",
+    "logo": "https://www.acygest.ch/web/image/website/1/logo/My%20Website?unique=269fb54",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Route Cantonale 8",
+      "postalCode": "1077",
+      "addressLocality": "Servion",
+      "addressCountry": "CH"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "12:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "13:30",
+        "closes": "17:00"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      /* Spacing scale (strict 4 / 8px system) */
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-6: 24px;
+      --space-8: 32px;
+      --space-12: 48px;
+      --space-16: 64px;
+      --space-24: 96px;
+
+      /* Palette: Épicéa vaudois, gris perle & ocre doux */
+      --surface: #F4F5F3;
+      --surface-alt: #E9ECE8;
+      --surface-card: #FFFFFF;
+      --ink: #1A2622;
+      --ink-muted: #475751;
+      --border: #CBD2CC;
+      --border-strong: #748279;
+      --accent: #1F4A3D;
+      --accent-hover: #16362C;
+      --accent-ink: #F7F8F6;
+      --ochre: #B8863B;
+      --ochre-text: #7A5218;
+      --ochre-on-dark: #E5C17B;
+
+      /* Typography (2 families, exactly 5 sizes) */
+      --font-serif: "Spectral", Georgia, "Times New Roman", serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --text-sm: 0.875rem;
+      --text-base: 1rem;
+      --text-lg: 1.25rem;
+      --text-xl: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+      --text-2xl: clamp(2.125rem, 1.5rem + 2.4vw, 3.25rem);
+
+      /* Single radius */
+      --radius: 6px;
+      --container: 1160px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: var(--text-base);
+      line-height: 1.6;
+      color: var(--ink);
+      background-color: var(--surface);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-weight: 600;
+      color: var(--ink);
+      text-wrap: balance;
+    }
+
+    p {
+      margin: 0;
+      max-width: 65ch;
+      text-wrap: pretty;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 0.2em;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    :where(a:any-link, button, summary):focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .on-spruce :where(a:any-link):focus-visible {
+      outline-color: var(--ochre-on-dark);
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100%;
+      inset-inline-start: var(--space-4);
+      z-index: 100;
+      padding: var(--space-3) var(--space-4);
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: var(--radius);
+    }
+
+    .skip-link:focus {
+      inset-block-start: var(--space-4);
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: var(--space-6);
+    }
+
+    /* Utility bar */
+    .utility-bar {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-size: var(--text-sm);
+    }
+
+    .utility-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-2) var(--space-6);
+      padding-block: 0;
+    }
+
+    .utility-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-2) var(--space-6);
+      padding-block: var(--space-2);
+    }
+
+    .utility-link {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      min-inline-size: 44px;
+      padding-inline: var(--space-2);
+      color: var(--accent-ink);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .utility-link:hover {
+      color: var(--ochre-on-dark);
+      text-decoration: underline;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--surface-card);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-6);
+      padding-block: var(--space-3);
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-3);
+      min-block-size: 44px;
+      text-decoration: none;
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      width: 162px;
+      height: auto;
+      aspect-ratio: 1753 / 390;
+      object-fit: contain;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+    }
+
+    .nav-list {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: var(--space-1);
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      padding-inline: var(--space-3);
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+      border-radius: var(--radius);
+    }
+
+    .nav-link:hover {
+      background-color: var(--surface);
+      color: var(--accent);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-block-size: 44px;
+      min-inline-size: 44px;
+      padding: var(--space-3) var(--space-6);
+      font-family: var(--font-sans);
+      font-size: var(--text-base);
+      font-weight: 600;
+      line-height: 1.2;
+      text-decoration: none;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: var(--accent-ink);
+    }
+
+    .btn-secondary {
+      background-color: var(--surface-card);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--surface-alt);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-header {
+      font-size: var(--text-sm);
+      padding: var(--space-2) var(--space-4);
+    }
+
+    /* Eyebrow */
+    .eyebrow {
+      font-size: var(--text-sm);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ochre-text);
+    }
+
+    /* Hero */
+    .hero {
+      padding-block: var(--space-16) var(--space-12);
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-top {
+      max-width: 780px;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+      margin-block-end: var(--space-12);
+    }
+
+    .hero-title {
+      font-size: var(--text-2xl);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-serif);
+      font-size: var(--text-lg);
+      line-height: 1.45;
+      color: var(--accent);
+    }
+
+    .hero-lead {
+      color: var(--ink-muted);
+      font-size: var(--text-base);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      padding-block-start: var(--space-2);
+    }
+
+    /* 4-pillar horizontal strip directly inside hero */
+    .pillar-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-4);
+    }
+
+    .pillar-tab {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-1);
+      padding: var(--space-4);
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius);
+      text-decoration: none;
+      color: var(--ink);
+      min-block-size: 44px;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .pillar-tab:hover {
+      border-color: var(--accent);
+      background-color: var(--surface-alt);
+      color: var(--ink);
+    }
+
+    .pillar-num {
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--ochre-text);
+    }
+
+    .pillar-name {
+      font-family: var(--font-serif);
+      font-size: var(--text-lg);
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    .pillar-hint {
+      font-size: var(--text-sm);
+      color: var(--ink-muted);
+    }
+
+    /* Sections */
+    .section {
+      padding-block: var(--space-16);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-alt {
+      background-color: var(--surface-alt);
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      margin-block-end: var(--space-12);
+    }
+
+    .section-title {
+      font-size: var(--text-xl);
+      line-height: 1.22;
+      letter-spacing: -0.01em;
+    }
+
+    .section-intro {
+      color: var(--ink-muted);
+    }
+
+    /* 2x2 Divisions Grid */
+    .divisions-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-6);
+    }
+
+    .division-card {
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    .division-plate {
+      margin: 0;
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      aspect-ratio: 21 / 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .division-plate img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .division-body {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+
+    .division-kicker {
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ochre-text);
+    }
+
+    .division-title {
+      font-size: var(--text-lg);
+      line-height: 1.3;
+    }
+
+    .service-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+
+    .service-list li {
+      display: flex;
+      align-items: baseline;
+      gap: var(--space-3);
+      font-size: var(--text-base);
+      color: var(--ink-muted);
+    }
+
+    .service-list li::before {
+      content: "";
+      flex-shrink: 0;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--ochre);
+    }
+
+    /* Digital ERP section */
+    .erp-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--space-6);
+      align-items: stretch;
+    }
+
+    .erp-card {
+      grid-column: span 6;
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-8);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-6);
+    }
+
+    .erp-card--featured {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .erp-card--featured h3,
+    .erp-card--featured p {
+      color: var(--accent-ink);
+    }
+
+    .erp-card--featured .eyebrow {
+      color: var(--ochre-on-dark);
+    }
+
+    .erp-card h3 {
+      font-size: var(--text-lg);
+      line-height: 1.3;
+    }
+
+    .module-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-3);
+    }
+
+    .module-box {
+      padding: var(--space-4);
+      background-color: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: var(--radius);
+      font-size: var(--text-base);
+      font-weight: 600;
+      color: var(--accent-ink);
+    }
+
+    .odoo-points {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      padding-block-start: var(--space-4);
+      border-top: 1px solid var(--border);
+    }
+
+    .odoo-point {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    /* Revisco Audit callout band */
+    .audit-band {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--space-8) var(--space-6);
+      align-items: center;
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-inline-start: 4px solid var(--ochre);
+      border-radius: var(--radius);
+      padding: var(--space-8);
+    }
+
+    .audit-copy {
+      grid-column: span 7;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    .audit-copy h2 {
+      font-size: var(--text-xl);
+      line-height: 1.25;
+    }
+
+    .audit-copy p {
+      color: var(--ink-muted);
+    }
+
+    .audit-specs {
+      grid-column: span 5;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+
+    .audit-specs li {
+      padding: var(--space-3) var(--space-4);
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    /* Contact section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--space-6);
+      align-items: stretch;
+    }
+
+    .contact-lead {
+      grid-column: span 5;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    .contact-lead h2 {
+      font-size: var(--text-xl);
+      line-height: 1.25;
+    }
+
+    .contact-lead p {
+      color: var(--ink-muted);
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      padding-block-start: var(--space-2);
+    }
+
+    .contact-details {
+      grid-column: span 7;
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-8);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-6);
+    }
+
+    .detail-block {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+
+    .detail-label {
+      font-size: var(--text-sm);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ochre-text);
+    }
+
+    .detail-value {
+      font-size: var(--text-base);
+      color: var(--ink);
+      overflow-wrap: break-word;
+    }
+
+    .detail-value a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .detail-value a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      padding-block: var(--space-6);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      font-size: var(--text-sm);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+    }
+
+    .footer-links a {
+      color: var(--accent-ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-block-size: 44px;
+      min-inline-size: 44px;
+      padding-inline: var(--space-2);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--ochre-on-dark);
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .pillar-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .erp-card,
+      .audit-copy,
+      .audit-specs,
+      .contact-lead,
+      .contact-details {
+        grid-column: span 12;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .utility-bar {
+        display: none;
+      }
+
+      .nav-list {
+        display: none;
+      }
+
+      .header-inner {
+        padding-block: var(--space-2);
+        gap: var(--space-3);
+      }
+
+      .brand-logo {
+        width: 140px;
+      }
+
+      .hero,
+      .section {
+        padding-block: var(--space-12);
+      }
+
+      .section-header,
+      .hero-top {
+        margin-block-end: var(--space-8);
+      }
+
+      .pillar-strip,
+      .divisions-grid,
+      .module-grid,
+      .contact-details {
+        grid-template-columns: 1fr;
+      }
+
+      .erp-card,
+      .audit-band,
+      .contact-details {
+        padding: var(--space-6);
+      }
+
+      .hero-actions .btn,
+      .contact-actions .btn {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media (forced-colors: active) {
+      .pillar-tab,
+      .division-card,
+      .erp-card,
+      .audit-band,
+      .contact-details,
+      .module-box {
+        border: 1px solid CanvasText;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <div class="utility-bar on-spruce">
+    <div class="container utility-inner">
+      <div class="utility-meta">
+        <span>Route Cantonale 8, 1077 Servion</span>
+        <span>Lun–Ven : 08h00–12h00 / 13h30–17h00</span>
+      </div>
+      <a class="utility-link" href="tel:+41219035252">+41 21 903 52 52</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#accueil" aria-label="Acygest Sàrl — Retour en haut">
+        <img
+          class="brand-logo"
+          src="https://www.acygest.ch/web/image/website/1/logo/My%20Website?unique=269fb54"
+          alt="Acygest Sàrl — Acygest, Revisco, Digital, Fisca+"
+          width="1753"
+          height="390"
+        >
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#poles">Pôles</a></li>
+          <li><a class="nav-link" href="#digital">Digital &amp; ERP</a></li>
+          <li><a class="nav-link" href="#audit">Audit</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-header" href="tel:+41219035252">Appeler</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="accueil" class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <span class="eyebrow">Fiduciaire à Servion · Canton de Vaud</span>
+          <h1 class="hero-title">Acygest Sàrl</h1>
+          <p class="hero-subtitle">La comptabilité&nbsp;: notre métier — une équipe locale dédiée aux PME et aux particuliers.</p>
+          <p class="hero-lead">
+            Organisée autour de quatre pôles spécialisés, Acygest Sàrl accompagne votre entreprise à chaque étape&nbsp;: tenue comptable, fiscalité, audit légal selon le Code des obligations et solutions comptables digitalisées sur Odoo et MEGA ERP.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+41219035252">Appeler le +41 21 903 52 52</a>
+            <a class="btn btn-secondary" href="mailto:info@acygest.ch">Écrire à info@acygest.ch</a>
+          </div>
+        </div>
+
+        <nav class="pillar-strip" aria-label="Accès direct aux quatre pôles">
+          <a class="pillar-tab" href="#pole-acygest">
+            <span class="pillar-num">01</span>
+            <span class="pillar-name">Acygest</span>
+            <span class="pillar-hint">Fiduciaire &amp; fiscalité PM</span>
+          </a>
+          <a class="pillar-tab" href="#pole-revisco">
+            <span class="pillar-num">02</span>
+            <span class="pillar-name">Revisco</span>
+            <span class="pillar-hint">Audit &amp; contrôle restreint</span>
+          </a>
+          <a class="pillar-tab" href="#pole-digital">
+            <span class="pillar-num">03</span>
+            <span class="pillar-name">Digital</span>
+            <span class="pillar-hint">Solutions Odoo &amp; MEGA ERP</span>
+          </a>
+          <a class="pillar-tab" href="#pole-fisca">
+            <span class="pillar-num">04</span>
+            <span class="pillar-name">Fisca-Plus</span>
+            <span class="pillar-hint">Déclarations d'impôt PP</span>
+          </a>
+        </nav>
+      </div>
+    </section>
+
+    <section id="poles" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Nos quatre pôles</span>
+          <h2 class="section-title">Une structure claire pour chaque besoin fiduciaire</h2>
+          <p class="section-intro">
+            Comptabilité quotidienne, révision statutaire, digitalisation des flux ou déclaration fiscale&nbsp;: chaque entité intervient avec rigueur et confidentialité.
+          </p>
+        </div>
+
+        <div class="divisions-grid">
+          <article id="pole-acygest" class="division-card">
+            <figure class="division-plate">
+              <img
+                src="https://www.acygest.ch/web/image/1742-6f502547/ACGEST_LOGO_ACYGEST.webp"
+                alt="Logo du pôle Acygest — Fiduciaire et comptabilité"
+                width="690"
+                height="431"
+                loading="lazy"
+              >
+            </figure>
+            <div class="division-body">
+              <span class="division-kicker">01 — Fiduciaire &amp; fiscalité</span>
+              <h3 class="division-title">Acygest</h3>
+              <ul class="service-list">
+                <li>Tenue de comptabilité</li>
+                <li>Gestion RH</li>
+                <li>Assistance au bouclement</li>
+                <li>Fiscalité des personnes morales (PM)</li>
+              </ul>
+            </div>
+          </article>
+
+          <article id="pole-revisco" class="division-card">
+            <figure class="division-plate">
+              <img
+                src="https://www.acygest.ch/web/image/1741-9a9632eb/ACGEST_LOGO_REVISCO.webp"
+                alt="Logo du pôle Acygest Revisco — Audit et révision"
+                width="690"
+                height="431"
+                loading="lazy"
+              >
+            </figure>
+            <div class="division-body">
+              <span class="division-kicker">02 — Audit &amp; révision</span>
+              <h3 class="division-title">Acygest Revisco</h3>
+              <ul class="service-list">
+                <li>Contrôle restreint</li>
+                <li>Vérification des apports</li>
+                <li>Contrôles spéciaux</li>
+                <li>Rapport d'organe de révision</li>
+              </ul>
+            </div>
+          </article>
+
+          <article id="pole-digital" class="division-card">
+            <figure class="division-plate">
+              <img
+                src="https://www.acygest.ch/web/image/1743-d73075d0/ACGEST_LOGO_DIGITAL.webp"
+                alt="Logo du pôle Acygest Digital — Solutions digitalisées"
+                width="690"
+                height="431"
+                loading="lazy"
+              >
+            </figure>
+            <div class="division-body">
+              <span class="division-kicker">03 — Solutions digitalisées</span>
+              <h3 class="division-title">Acygest Digital</h3>
+              <ul class="service-list">
+                <li>Solutions comptables « on-line »</li>
+                <li>Gestion d'entreprise ERP avec MEGA</li>
+                <li>Déploiement Odoo (Forfait DIGI-PACK)</li>
+              </ul>
+            </div>
+          </article>
+
+          <article id="pole-fisca" class="division-card">
+            <figure class="division-plate">
+              <img
+                src="https://www.acygest.ch/web/image/1834-5652d223/ACGEST_LOGO_FISCA%2B.png"
+                alt="Logo du pôle Acygest Fisca-Plus — Déclarations d'impôt"
+                width="1920"
+                height="1200"
+                loading="lazy"
+              >
+            </figure>
+            <div class="division-body">
+              <span class="division-kicker">04 — Fiscalité des particuliers</span>
+              <h3 class="division-title">Acygest Fisca-Plus</h3>
+              <ul class="service-list">
+                <li>Votre déclaration d'impôt en toute simplicité</li>
+                <li>Fiscalité des personnes physiques (PP)</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="digital" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Acygest Digital</span>
+          <h2 class="section-title">Des solutions comptables entièrement digitalisées</h2>
+          <p class="section-intro">
+            Deux plateformes complémentaires déployées selon l'organisation de votre PME, avec une spécialisation affirmée en comptabilité et en gestion financière.
+          </p>
+        </div>
+
+        <div class="erp-grid">
+          <article class="erp-card erp-card--featured on-spruce">
+            <span class="eyebrow">Logiciel 100 % suisse pour PME</span>
+            <h3>MEGA ERP</h3>
+            <p>
+              La suite MEGA ERP se décline en quatre modules distincts qui se complètent pour une gestion intégrée et performante de votre entreprise.
+            </p>
+            <div class="module-grid">
+              <div class="module-box">MEGA Gestion</div>
+              <div class="module-box">MEGA Paie</div>
+              <div class="module-box">MEGA Comptabilité</div>
+              <div class="module-box">MEGA GED</div>
+            </div>
+          </article>
+
+          <article class="erp-card">
+            <span class="eyebrow">Plateforme open source tout-en-un</span>
+            <h3>Odoo · Forfait DIGI-PACK</h3>
+            <p>
+              Un écosystème complet d'applications professionnelles, accompagné par une équipe locale dédiée pour structurer durablement votre comptabilité et votre gestion financière.
+            </p>
+            <div class="odoo-points">
+              <div class="odoo-point">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="#1F4A3D" stroke-width="2" stroke-linecap="square"/></svg>
+                <span>Solution comptable « on-line »</span>
+              </div>
+              <div class="odoo-point">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="#1F4A3D" stroke-width="2" stroke-linecap="square"/></svg>
+                <span>Forfait DIGI-PACK dédié aux PME</span>
+              </div>
+              <div class="odoo-point">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="#1F4A3D" stroke-width="2" stroke-linecap="square"/></svg>
+                <span>Accompagnement comptable et financier local</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="audit" class="section section-alt">
+      <div class="container">
+        <div class="audit-band">
+          <div class="audit-copy">
+            <span class="eyebrow">Revisco · Organe de révision</span>
+            <h2>Audit et révision des comptes annuels de sociétés</h2>
+            <p>
+              Contrôle de la conformité des comptes annuels selon les dispositions légales (art. 727 et suivants du Code des obligations) et statutaires, jusqu'à l'établissement du rapport d'organe de révision.
+            </p>
+          </div>
+          <ul class="audit-specs">
+            <li>Contrôle restreint</li>
+            <li>Vérification des apports</li>
+            <li>Contrôles spéciaux</li>
+            <li>Rapport d'organe de révision (art. 727 ss CO)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-lead">
+          <span class="eyebrow">Contact</span>
+          <h2>Prendre rendez-vous à Servion</h2>
+          <p>
+            N'hésitez pas à nous contacter par téléphone ou par courriel pour toute question relative à notre fiduciaire ou à l'un de nos quatre pôles.
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="tel:+41219035252">+41 21 903 52 52</a>
+            <a class="btn btn-secondary" href="mailto:info@acygest.ch">Envoyer un e-mail</a>
+          </div>
+        </div>
+
+        <address class="contact-details" style="font-style: normal;">
+          <div class="detail-block">
+            <span class="detail-label">Adresse</span>
+            <span class="detail-value">
+              Acygest Sàrl<br>
+              Route Cantonale 8<br>
+              CH - 1077 Servion<br>
+              Suisse
+            </span>
+          </div>
+          <div class="detail-block">
+            <span class="detail-label">Horaires d'ouverture</span>
+            <span class="detail-value">
+              Du lundi au vendredi<br>
+              08h00 à 12h00<br>
+              13h30 à 17h00
+            </span>
+          </div>
+          <div class="detail-block">
+            <span class="detail-label">Téléphone</span>
+            <span class="detail-value">
+              <a href="tel:+41219035252">+41 21 903 52 52</a>
+            </span>
+          </div>
+          <div class="detail-block">
+            <span class="detail-label">Courriel</span>
+            <span class="detail-value">
+              <a href="mailto:info@acygest.ch">info@acygest.ch</a>
+            </span>
+          </div>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-spruce">
+    <div class="container footer-inner">
+      <span>&copy; Acygest Sàrl — Servion, Suisse</span>
+      <div class="footer-links">
+        <a href="#poles">Pôles</a>
+        <a href="#digital">Digital &amp; ERP</a>
+        <a href="#audit">Audit</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="acygest-sarl-servion" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=acygest-sarl-servion" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Acygest Sàrl", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=acygest-sarl-servion", "slug": "acygest-sarl-servion"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

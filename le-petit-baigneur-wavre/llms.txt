@@ -1,0 +1,14 @@
+# Le Petit Baigneur
+
+> Découvrez nos réalisations de piscines design, couloirs de nage et bassins sur mesure. Construction, entretien et accessoires à Wavre.
+
+## Informations principales
+- Activité : pisciniste
+- Type Schema.org : LocalBusiness
+- Ville : Wavre
+- Site officiel : https://www.lepetitbaigneur.be/
+
+## Contact
+- Adresse : 76 Rue Charles Jaumotte, 1300 Wavre
+- Téléphone : +32 498 17 25 64
+- Email : info@lepetitbaigneur.be

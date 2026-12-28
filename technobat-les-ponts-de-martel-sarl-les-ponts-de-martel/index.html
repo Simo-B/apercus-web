@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technobat Les Ponts-de-Martel Sàrl — Chauffage, sanitaire et toiture à Neuchâtel</title>
+  <meta name="description" content="Technobat Les Ponts-de-Martel Sàrl, fondée en 1985 : chauffage, solaire, pompes à chaleur, installations sanitaires, ferblanterie, couverture et menuiserie dans le canton de Neuchâtel.">
+  <meta property="og:title" content="Technobat Les Ponts-de-Martel Sàrl — Technique et enveloppe du bâtiment">
+  <meta property="og:description" content="Entreprise fondée en 1985 par Gérard Soguel. Chauffage, solaire, pompes à chaleur, installations sanitaires et toiture partout dans le canton de Neuchâtel.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CH">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400%3B500%3B600%3B700&family=Sora:wght@500%3B600%3B700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HVACBusiness",
+    "name": "Technobat Les Ponts-de-Martel Sàrl",
+    "url": "https://www.technobat.ch/",
+    "telephone": "+41 32 937 13 37",
+    "email": "technobat@bluewin.ch",
+    "foundingDate": "1985",
+    "founder": {
+      "@type": "Person",
+      "name": "Gérard Soguel"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Marais Rouges 3",
+      "postalCode": "2316",
+      "addressLocality": "Les Ponts-de-Martel",
+      "addressCountry": "CH"
+    },
+    "areaServed": {
+      "@type": "AdministrativeArea",
+      "name": "Canton de Neuchâtel"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "07:00",
+        "closes": "12:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "13:00",
+        "closes": "17:00"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      /* Spacing scale (strict 4 / 8px system) */
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-6: 24px;
+      --space-8: 32px;
+      --space-12: 48px;
+      --space-16: 64px;
+      --space-24: 96px;
+
+      /* Palette: Acier jurassien, cuivre thermique & blanc minéral */
+      --surface: #F6F7F9;
+      --surface-alt: #ECEFF3;
+      --surface-card: #FFFFFF;
+      --steel-dark: #18212C;
+      --ink: #18212C;
+      --ink-muted: #475464;
+      --ink-on-dark: #F6F7F9;
+      --ink-muted-on-dark: #C9D3DF;
+      --border: #CDD4DE;
+      --border-strong: #7A8491;
+      --accent: #9A4624;
+      --accent-hover: #7C361A;
+      --accent-ink: #FFFFFF;
+      --copper-light: #E89670;
+
+      /* Typography (2 families, exactly 5 sizes) */
+      --font-display: "Sora", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --text-sm: 0.875rem;
+      --text-base: 1rem;
+      --text-lg: 1.25rem;
+      --text-xl: clamp(1.5rem, 1.2rem + 1.1vw, 2rem);
+      --text-2xl: clamp(1.875rem, 1.35rem + 2.2vw, 2.875rem);
+
+      /* Single radius */
+      --radius: 4px;
+      --container: 1160px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: var(--text-base);
+      line-height: 1.6;
+      color: var(--ink);
+      background-color: var(--surface);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 600;
+      color: var(--ink);
+      text-wrap: balance;
+    }
+
+    p {
+      margin: 0;
+      max-width: 65ch;
+      text-wrap: pretty;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 0.2em;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    :where(a:any-link, button, summary):focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .on-steel :where(a:any-link):focus-visible {
+      outline-color: var(--copper-light);
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100%;
+      inset-inline-start: var(--space-4);
+      z-index: 100;
+      padding: var(--space-3) var(--space-4);
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: var(--radius);
+    }
+
+    .skip-link:focus {
+      inset-block-start: var(--space-4);
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: var(--space-6);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--surface-card);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-6);
+      padding-block: var(--space-3);
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-3);
+      min-block-size: 44px;
+      text-decoration: none;
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: var(--text-base);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .brand-sub {
+      font-size: var(--text-sm);
+      color: var(--ink-muted);
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+    }
+
+    .nav-list {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: var(--space-1);
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      padding-inline: var(--space-3);
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+      border-radius: var(--radius);
+    }
+
+    .nav-link:hover {
+      background-color: var(--surface-alt);
+      color: var(--accent);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-block-size: 44px;
+      min-inline-size: 44px;
+      padding: var(--space-3) var(--space-6);
+      font-family: var(--font-sans);
+      font-size: var(--text-base);
+      font-weight: 600;
+      line-height: 1.2;
+      text-decoration: none;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: var(--accent-ink);
+    }
+
+    .btn-outline-dark {
+      background-color: transparent;
+      color: var(--ink-on-dark);
+      border-color: var(--ink-muted-on-dark);
+    }
+
+    .btn-outline-dark:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+      color: var(--ink-on-dark);
+      border-color: var(--ink-on-dark);
+    }
+
+    .btn-outline-light {
+      background-color: var(--surface-card);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-outline-light:hover {
+      background-color: var(--surface-alt);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .btn-header {
+      font-size: var(--text-sm);
+      padding: var(--space-2) var(--space-4);
+    }
+
+    /* Steel Hero */
+    .hero-steel {
+      background-color: var(--steel-dark);
+      color: var(--ink-on-dark);
+      padding-block: var(--space-16) var(--space-12);
+    }
+
+    .hero-layout {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--space-8) var(--space-6);
+      align-items: end;
+      margin-block-end: var(--space-12);
+    }
+
+    .hero-copy {
+      grid-column: span 8;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    .eyebrow {
+      font-size: var(--text-sm);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .eyebrow-dark {
+      color: var(--copper-light);
+    }
+
+    .hero-title {
+      color: var(--ink-on-dark);
+      font-size: var(--text-2xl);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-lead {
+      color: var(--ink-muted-on-dark);
+      font-size: var(--text-lg);
+      line-height: 1.5;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      padding-block-start: var(--space-2);
+    }
+
+    .hero-facts {
+      grid-column: span 4;
+      border-inline-start: 2px solid var(--copper-light);
+      padding-inline-start: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    .fact-item {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-1);
+    }
+
+    .fact-label {
+      font-size: var(--text-sm);
+      color: var(--ink-muted-on-dark);
+    }
+
+    .fact-value {
+      font-weight: 600;
+      color: var(--ink-on-dark);
+    }
+
+    /* Panoramic LCP Hero Frame */
+    .hero-visual {
+      margin: 0;
+      background-color: var(--surface-card);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .hero-visual img {
+      width: 100%;
+      aspect-ratio: 870 / 288;
+      object-fit: cover;
+    }
+
+    .hero-caption {
+      padding: var(--space-3) var(--space-4);
+      font-size: var(--text-sm);
+      color: var(--ink-muted);
+      background-color: var(--surface-card);
+      border-top: 1px solid var(--border);
+    }
+
+    /* Trades bar */
+    .trades-band {
+      background-color: var(--surface-card);
+      border-bottom: 1px solid var(--border);
+      padding-block: var(--space-8);
+    }
+
+    .trades-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: var(--space-4);
+    }
+
+    .trade-cell {
+      padding: var(--space-3);
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      font-weight: 600;
+      font-size: var(--text-sm);
+      color: var(--ink);
+    }
+
+    .trade-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* Sections */
+    .section {
+      padding-block: var(--space-16);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-alt {
+      background-color: var(--surface-alt);
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      margin-block-end: var(--space-12);
+    }
+
+    .section-title {
+      font-size: var(--text-xl);
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    .section-intro {
+      color: var(--ink-muted);
+    }
+
+    /* Panoramic Department Modules */
+    .departments-stack {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-8);
+    }
+
+    .dept-card {
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .dept-media {
+      margin: 0;
+      background-color: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .dept-media img {
+      width: 100%;
+      aspect-ratio: 870 / 289;
+      object-fit: cover;
+    }
+
+    .dept-content {
+      padding: var(--space-8);
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--space-6);
+      align-items: start;
+    }
+
+    .dept-heading-col {
+      grid-column: span 5;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+
+    .dept-heading-col h3 {
+      font-size: var(--text-lg);
+      line-height: 1.3;
+    }
+
+    .dept-text-col {
+      grid-column: span 7;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+      color: var(--ink-muted);
+    }
+
+    .dept-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+
+    .dept-list li {
+      position: relative;
+      padding-inline-start: var(--space-6);
+      color: var(--ink);
+    }
+
+    .dept-list li::before {
+      content: "";
+      position: absolute;
+      inset-inline-start: 0;
+      inset-block-start: 0.65em;
+      width: 12px;
+      height: 2px;
+      background-color: var(--accent);
+    }
+
+    .dept-card--simple {
+      border-inline-start: 4px solid var(--accent);
+    }
+
+    /* About / History */
+    .history-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--space-8) var(--space-6);
+      align-items: start;
+    }
+
+    .history-main {
+      grid-column: span 7;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    .history-main p {
+      color: var(--ink-muted);
+    }
+
+    .history-aside {
+      grid-column: span 5;
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--steel-dark);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    .history-row {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-1);
+      padding-block-end: var(--space-4);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .history-row:last-child {
+      padding-block-end: 0;
+      border-bottom: 0;
+    }
+
+    .history-key {
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .history-val {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Contact & Hours */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--space-6);
+      align-items: stretch;
+    }
+
+    .contact-card {
+      grid-column: span 7;
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-8);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-6);
+    }
+
+    .contact-lines {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-6);
+    }
+
+    .contact-item {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-1);
+    }
+
+    .contact-label {
+      font-size: var(--text-sm);
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .contact-val {
+      color: var(--ink);
+      overflow-wrap: break-word;
+    }
+
+    .contact-val a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-val a:hover {
+      text-decoration: underline;
+    }
+
+    .hours-card {
+      grid-column: span 5;
+      background-color: var(--steel-dark);
+      color: var(--ink-on-dark);
+      border-radius: var(--radius);
+      padding: var(--space-8);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-6);
+    }
+
+    .hours-card h3 {
+      color: var(--ink-on-dark);
+      font-size: var(--text-lg);
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .hours-table td {
+      padding-block: var(--space-3);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: var(--text-base);
+      vertical-align: top;
+    }
+
+    .hours-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .hours-day {
+      font-weight: 600;
+      color: var(--ink-on-dark);
+    }
+
+    .hours-time {
+      text-align: end;
+      color: var(--ink-muted-on-dark);
+    }
+
+    .contact-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--steel-dark);
+      color: var(--ink-muted-on-dark);
+      padding-block: var(--space-6);
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      font-size: var(--text-sm);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+    }
+
+    .footer-links a {
+      color: var(--ink-muted-on-dark);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-block-size: 44px;
+      min-inline-size: 44px;
+      padding-inline: var(--space-2);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--ink-on-dark);
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-copy,
+      .hero-facts,
+      .dept-heading-col,
+      .dept-text-col,
+      .history-main,
+      .history-aside,
+      .contact-card,
+      .hours-card {
+        grid-column: span 12;
+      }
+
+      .hero-facts {
+        border-inline-start: 0;
+        border-top: 2px solid var(--copper-light);
+        padding-inline-start: 0;
+        padding-block-start: var(--space-4);
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: var(--space-6);
+      }
+
+      .trades-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-list,
+      .brand-sub {
+        display: none;
+      }
+
+      .header-inner {
+        padding-block: var(--space-2);
+        gap: var(--space-3);
+      }
+
+      .hero-steel,
+      .section {
+        padding-block: var(--space-12);
+      }
+
+      .section-header,
+      .hero-layout {
+        margin-block-end: var(--space-8);
+      }
+
+      .trades-grid,
+      .contact-lines {
+        grid-template-columns: 1fr;
+      }
+
+      .dept-content,
+      .contact-card,
+      .hours-card {
+        padding: var(--space-6);
+      }
+
+      .hero-visual img,
+      .dept-media img {
+        aspect-ratio: 2 / 1;
+      }
+
+      .hero-actions .btn,
+      .contact-buttons .btn {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media (forced-colors: active) {
+      .dept-card,
+      .trade-cell,
+      .history-aside,
+      .contact-card,
+      .hours-card,
+      .hero-visual {
+        border: 1px solid CanvasText;
+      }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#accueil" aria-label="Technobat Les Ponts-de-Martel Sàrl — Retour en haut">
+        <svg class="brand-mark" width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="4" fill="#18212C"/>
+          <path d="M8 21L20 11L32 21" stroke="#E89670" stroke-width="2.5" stroke-linecap="square"/>
+          <path d="M12 21V30H28V21" stroke="#F6F7F9" stroke-width="2" stroke-linecap="square"/>
+          <path d="M16 26C17.5 24 22.5 24 24 26" stroke="#E89670" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Technobat</span>
+          <span class="brand-sub">Les Ponts-de-Martel</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#expertises">Expertises</a></li>
+          <li><a class="nav-link" href="#entreprise">Entreprise</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-header" href="tel:+41329371337">032 937 13 37</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="accueil" class="hero-steel on-steel">
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <span class="eyebrow eyebrow-dark">Technique et enveloppe du bâtiment <span style="white-space: nowrap;">· Neuchâtel</span></span>
+            <h1 class="hero-title">Technobat Les Ponts-de-Martel Sàrl</h1>
+            <p class="hero-lead">
+              Des solutions écologiques pour vous chauffer — panneaux solaires et pompes à chaleur — ainsi que vos installations sanitaires, la ferblanterie et la couverture dans tout le canton de Neuchâtel.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="tel:+41329371337">Appeler le 032 937 13 37</a>
+              <a class="btn btn-outline-dark" href="mailto:technobat@bluewin.ch">Écrire par e-mail</a>
+            </div>
+          </div>
+
+          <div class="hero-facts">
+            <div class="fact-item">
+              <span class="fact-label">Fondation</span>
+              <span class="fact-value">Depuis 1985</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-label">Zone d'intervention</span>
+              <span class="fact-value">Canton de Neuchâtel</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-label">Horaires d'ouverture</span>
+              <span class="fact-value">Lun–Ven : 7:00–12:00 / 13:00–17:00</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-visual">
+          <img
+            src="https://le-de.cdn-website.com/cf36e1c6fcc5409098fad456fffcfa10/dms3rep/multi/opt/82465762c6414a20aab6afa3669de803-871w.jpg"
+            alt="Panneaux solaires photovoltaïques et thermiques posés sur une toiture en tuiles terre cuite"
+            width="870"
+            height="288"
+            fetchpriority="high"
+          >
+          <figcaption class="hero-caption">
+            Énergies renouvelables &amp; enveloppe du bâtiment — panneaux solaires intégrés sur toiture.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="trades-band" aria-label="Corps de métiers intégrés">
+      <div class="container">
+        <div class="trades-grid">
+          <div class="trade-cell"><span class="trade-dot" aria-hidden="true"></span>Chauffagistes</div>
+          <div class="trade-cell"><span class="trade-dot" aria-hidden="true"></span>Installateurs sanitaires</div>
+          <div class="trade-cell"><span class="trade-dot" aria-hidden="true"></span>Couvreurs</div>
+          <div class="trade-cell"><span class="trade-dot" aria-hidden="true"></span>Ferblantiers</div>
+          <div class="trade-cell"><span class="trade-dot" aria-hidden="true"></span>Menuisiers</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="expertises" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Nos départements</span>
+          <h2 class="section-title">Chauffage, sanitaire et enveloppe de votre bâtiment</h2>
+          <p class="section-intro">
+            Une équipe pluridisciplinaire réunie sous un même toit pour installer ou rénover votre immeuble ou appartement partout dans le canton de Neuchâtel.
+          </p>
+        </div>
+
+        <div class="departments-stack">
+          <article class="dept-card dept-card--simple">
+            <div class="dept-content">
+              <div class="dept-heading-col">
+                <span class="eyebrow">01 — Chauffage &amp; énergies renouvelables</span>
+                <h3>Solaire et pompes à chaleur</h3>
+              </div>
+              <div class="dept-text-col">
+                <p>
+                  Sensibles à la protection de l'environnement, nous vous proposons des solutions écologiques pour chauffer votre habitation ou votre immeuble.
+                </p>
+                <ul class="dept-list">
+                  <li>Installation et rénovation de systèmes de chauffage</li>
+                  <li>Panneaux solaires</li>
+                  <li>Pompes à chaleur</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="dept-card">
+            <figure class="dept-media">
+              <img
+                src="https://le-de.cdn-website.com/cf36e1c6fcc5409098fad456fffcfa10/dms3rep/multi/opt/8e25280e135f473cb27d094e27fa9486-871w.jpg"
+                alt="Intervention d'un installateur sanitaire sur un robinet chromé de salle de bains"
+                width="870"
+                height="289"
+                loading="lazy"
+              >
+            </figure>
+            <div class="dept-content">
+              <div class="dept-heading-col">
+                <span class="eyebrow">02 — Plomberie &amp; sanitaires</span>
+                <h3>Installations sanitaires et salles de bains</h3>
+              </div>
+              <div class="dept-text-col">
+                <p>
+                  Nos installateurs sanitaires se déplacent dans le canton de Neuchâtel pour créer, transformer ou réparer votre salle de bains et votre cuisine de A à Z.
+                </p>
+                <ul class="dept-list">
+                  <li>Installation et remplacement de conduites d'eau</li>
+                  <li>Fourniture et pose d'appareils sanitaires de toutes marques</li>
+                  <li>Installations d'eau de citerne et récupération d'eau de pluie</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="dept-card">
+            <figure class="dept-media">
+              <img
+                src="https://le-de.cdn-website.com/cf36e1c6fcc5409098fad456fffcfa10/dms3rep/multi/opt/111f578c6fd6456486e62918cf4aad52-871w.jpg"
+                alt="Toiture en tuiles terre cuite alignées sous un ciel dégagé"
+                width="870"
+                height="289"
+                loading="lazy"
+              >
+            </figure>
+            <div class="dept-content">
+              <div class="dept-heading-col">
+                <span class="eyebrow">03 — Enveloppe du bâtiment</span>
+                <h3>Toiture, ferblanterie et couverture</h3>
+              </div>
+              <div class="dept-text-col">
+                <p>
+                  Grâce à nos couvreurs, ferblantiers et menuisiers internes, Technobat assure la protection et la rénovation complète de l'enveloppe de votre bâtiment.
+                </p>
+                <ul class="dept-list">
+                  <li>Travaux de couverture</li>
+                  <li>Travaux de ferblanterie</li>
+                  <li>Compétences de menuiserie complémentaires</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="entreprise" class="section">
+      <div class="container history-grid">
+        <div class="history-main">
+          <span class="eyebrow">Notre entreprise</span>
+          <h2 class="section-title">Un atelier local fondé en 1985</h2>
+          <p>
+            Fondée en 1985 par Gérard Soguel, la société Technobat Les Ponts-de-Martel Sàrl intervient partout dans le canton de Neuchâtel pour installer ou rénover le chauffage, les installations sanitaires, la ferblanterie ou la couverture de votre immeuble ou appartement.
+          </p>
+          <p>
+            Entreprise diversifiée, elle emploie des spécialistes dans chacun de ses départements : chauffagistes, installateurs sanitaires, couvreurs, ferblantiers et menuisiers.
+          </p>
+        </div>
+
+        <aside class="history-aside" aria-label="Repères de l'entreprise">
+          <div class="history-row">
+            <span class="history-key">Création</span>
+            <span class="history-val">1985 — par Gérard Soguel</span>
+          </div>
+          <div class="history-row">
+            <span class="history-key">Atelier</span>
+            <span class="history-val">Marais Rouges 3, 2316 Les Ponts-de-Martel</span>
+          </div>
+          <div class="history-row">
+            <span class="history-key">Territoire</span>
+            <span class="history-val">Tout le canton de Neuchâtel</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Infos pratiques</span>
+          <h2 class="section-title">Contacter notre équipe</h2>
+          <p class="section-intro">
+            Disponible par téléphone ou par courriel pour toute demande d'installation, de rénovation ou de renseignement technique.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <address class="contact-card" style="font-style: normal;">
+            <div class="contact-lines">
+              <div class="contact-item">
+                <span class="contact-label">Téléphone atelier</span>
+                <span class="contact-val"><a href="tel:+41329371337">032 937 13 37</a></span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Téléphone mobile</span>
+                <span class="contact-val"><a href="tel:+41794417315">079 441 73 15</a></span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Courriel</span>
+                <span class="contact-val"><a href="mailto:technobat@bluewin.ch">technobat@bluewin.ch</a></span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Adresse</span>
+                <span class="contact-val">Marais Rouges 3<br>2316 Les Ponts-de-Martel</span>
+              </div>
+            </div>
+            <div class="contact-buttons">
+              <a class="btn btn-primary" href="tel:+41329371337">Appeler l'atelier</a>
+              <a class="btn btn-outline-light" href="mailto:technobat@bluewin.ch">Envoyer un e-mail</a>
+            </div>
+          </address>
+
+          <div class="hours-card on-steel">
+            <h3>Horaires d'ouverture</h3>
+            <table class="hours-table">
+              <tbody>
+                <tr>
+                  <td class="hours-day">Lundi – Vendredi</td>
+                  <td class="hours-time">7:00 – 12:00<br>13:00 – 17:00</td>
+                </tr>
+                <tr>
+                  <td class="hours-day">Samedi – Dimanche</td>
+                  <td class="hours-time">Fermé</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-steel">
+    <div class="container footer-inner">
+      <span>&copy; Technobat Les Ponts-de-Martel Sàrl — Marais Rouges 3, 2316 Les Ponts-de-Martel</span>
+      <div class="footer-links">
+        <a href="#expertises">Expertises</a>
+        <a href="#entreprise">Entreprise</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="technobat-les-ponts-de-martel-sarl-les-ponts-de-martel" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=technobat-les-ponts-de-martel-sarl-les-ponts-de-martel" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "Technobat Les Ponts-de-Martel Sàrl", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=technobat-les-ponts-de-martel-sarl-les-ponts-de-martel", "slug": "technobat-les-ponts-de-martel-sarl-les-ponts-de-martel"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

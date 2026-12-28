@@ -1,0 +1,14 @@
+# Cochet Piscines
+
+> Cochet Piscines – Constructeur de piscines sur mesure à Ciplet (Belgique). Piscines en béton, kits, rénovation, spas, saunas, hammams et accessoires.
+
+## Informations principales
+- Activité : pisciniste
+- Type Schema.org : LocalBusiness
+- Ville : Ciplet (Liège)
+- Site officiel : https://www.cochetpiscines.be/
+
+## Contact
+- Adresse : Route de Namur 12, 4260 Ciplet
+- Téléphone : +32 19 69 95 08
+- Email : info@cochetpiscines.be

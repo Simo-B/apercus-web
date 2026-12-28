@@ -1,0 +1,11 @@
+# Comptaservice Sàrl
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Genève
+- Site officiel : https://www.comptaservice.ch/
+
+## Contact
+- Adresse : Rue du Cendrier 24, Case postale 1219, 1211 Genève 1
+- Email : info@comptaservice.ch
