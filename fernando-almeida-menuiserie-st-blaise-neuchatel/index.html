@@ -789,6 +789,175 @@
         align-items: center;
       }
     }
+
+    /* Contact Form (Static Preview) */
+    .wf-form-card {
+      margin-block-start: var(--space-8);
+      background-color: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      min-width: 0;
+    }
+
+    .wf-form-head {
+      margin-block-end: var(--space-6);
+    }
+
+    .wf-form-head h3 {
+      color: var(--ink);
+      font-size: var(--fs-md);
+      margin-block-end: var(--space-2);
+    }
+
+    .wf-form-head p {
+      color: var(--ink-muted);
+      font-size: var(--fs-sm);
+    }
+
+    .wf-contact-form {
+      display: grid;
+      gap: var(--space-4);
+      min-width: 0;
+    }
+
+    .wf-form-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-4);
+      min-width: 0;
+    }
+
+    .wf-field {
+      display: grid;
+      gap: var(--space-2);
+      min-width: 0;
+      align-content: start;
+    }
+
+    .wf-field label {
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .wf-req {
+      color: var(--accent);
+    }
+
+    .wf-contact-form input,
+    .wf-contact-form textarea {
+      box-sizing: border-box;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      min-height: 44px;
+      padding: var(--space-3) var(--space-4);
+      font: inherit;
+      font-size: max(1rem, 1em);
+      line-height: 1.45;
+      color: var(--ink);
+      background-color: var(--surface);
+      border: 1px solid #606F76;
+      border-radius: var(--radius);
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .wf-contact-form textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .wf-contact-form input::placeholder,
+    .wf-contact-form textarea::placeholder {
+      color: #56646B;
+      opacity: 1;
+    }
+
+    .wf-contact-form input:focus-visible,
+    .wf-contact-form textarea:focus-visible,
+    .wf-submit-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-color: var(--accent);
+    }
+
+    .wf-contact-form input:user-invalid,
+    .wf-contact-form textarea:user-invalid {
+      border-color: #8E2420;
+      background-color: #FDF3F2;
+    }
+
+    .wf-form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-4);
+      min-width: 0;
+      margin-block-start: var(--space-2);
+    }
+
+    .wf-submit-btn {
+      box-sizing: border-box;
+      min-width: 0;
+      max-width: 100%;
+      min-height: 44px;
+      white-space: normal;
+      text-align: center;
+    }
+
+    .wf-form-note {
+      font-size: var(--fs-sm);
+      color: var(--ink-muted);
+    }
+
+    .wf-form-status {
+      margin: 0;
+      font-size: var(--fs-sm);
+      font-weight: 500;
+      line-height: 1.5;
+      min-height: 0;
+      max-inline-size: none;
+    }
+
+    .wf-form-status:empty {
+      display: none;
+    }
+
+    .wf-form-status.is-error {
+      color: #8E2420;
+      padding: var(--space-3) var(--space-4);
+      background-color: #FDF3F2;
+      border: 1px solid #8E2420;
+      border-radius: var(--radius);
+    }
+
+    .wf-form-status.is-success {
+      color: #1B5E3C;
+      padding: var(--space-3) var(--space-4);
+      background-color: #F0F8F3;
+      border: 1px solid #1B5E3C;
+      border-radius: var(--radius);
+    }
+
+    .site-footer {
+      padding-block-end: 84px;
+    }
+
+    @media (min-width: 860px) {
+      .wf-form-card {
+        padding: var(--space-8);
+      }
+    }
+
+    @media (max-width: 679px) {
+      .wf-form-row {
+        grid-template-columns: 1fr;
+      }
+      .wf-submit-btn {
+        width: 100%;
+      }
+    }
   </style>
   <meta name="robots" content="noindex, nofollow" />
 </head>
@@ -1095,6 +1264,46 @@
           </div>
         </aside>
       </div>
+
+      <div class="container">
+        <div class="wf-form-card">
+          <div class="wf-form-head">
+            <p class="eyebrow">Formulaire</p>
+            <h3 id="contact-form-title">Demande de devis par écrit</h3>
+            <p>Décrivez votre projet d'agencement, de cuisine ou de menuiserie dans le canton de Neuchâtel. Les champs marqués d'un * sont obligatoires.</p>
+          </div>
+
+          <form id="contact-form" class="wf-contact-form" aria-labelledby="contact-form-title" novalidate>
+            <div class="wf-form-row">
+              <div class="wf-field">
+                <label for="cf-name">Nom / Entreprise <span class="wf-req" aria-hidden="true">*</span></label>
+                <input id="cf-name" name="name" type="text" required autocomplete="name" aria-invalid="false">
+              </div>
+              <div class="wf-field">
+                <label for="cf-email">E-mail <span class="wf-req" aria-hidden="true">*</span></label>
+                <input id="cf-email" name="email" type="email" required autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" aria-invalid="false">
+              </div>
+            </div>
+
+            <div class="wf-field">
+              <label for="cf-phone">Téléphone (optionnel)</label>
+              <input id="cf-phone" name="phone" type="tel" autocomplete="tel" aria-invalid="false">
+            </div>
+
+            <div class="wf-field">
+              <label for="cf-message">Votre projet ou demande <span class="wf-req" aria-hidden="true">*</span></label>
+              <textarea id="cf-message" name="message" rows="4" required aria-invalid="false"></textarea>
+            </div>
+
+            <div class="wf-form-actions">
+              <button type="submit" class="btn btn-primary wf-submit-btn">Envoyer ma demande de devis</button>
+              <span class="wf-form-note">Réponse par e-mail ou téléphone · Canton de Neuchâtel</span>
+            </div>
+
+            <p id="contact-form-status" class="wf-form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
     </section>
   </main>
 
@@ -1128,6 +1337,54 @@
         }
       });
     });
+
+    (() => {
+      const form = document.getElementById("contact-form");
+      const status = document.getElementById("contact-form-status");
+      if (!form || !status) return;
+      const fields = form.querySelectorAll("input, textarea");
+
+      const syncFieldAria = (el) => {
+        if (!el.matches("input, textarea")) return;
+        const invalid = el.matches(":user-invalid") || (el.dataset.submitted === "true" && !el.validity.valid);
+        el.setAttribute("aria-invalid", invalid ? "true" : "false");
+      };
+
+      fields.forEach((el) => {
+        el.addEventListener("blur", () => syncFieldAria(el));
+        el.addEventListener("input", () => {
+          if (el.getAttribute("aria-invalid") === "true" || el.dataset.submitted === "true") {
+            el.setAttribute("aria-invalid", el.validity.valid ? "false" : "true");
+          }
+        });
+        el.addEventListener("invalid", () => {
+          el.dataset.submitted = "true";
+          el.setAttribute("aria-invalid", "true");
+        });
+      });
+
+      form.addEventListener("reset", () => {
+        fields.forEach((el) => {
+          delete el.dataset.submitted;
+          el.setAttribute("aria-invalid", "false");
+        });
+      });
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+          status.textContent = "Veuillez renseigner votre nom, une adresse e-mail valide et votre message.";
+          status.classList.remove("is-success");
+          status.classList.add("is-error");
+          form.reportValidity();
+          return;
+        }
+        status.textContent = "Mode aperçu : à la mise en ligne sur votre domaine, votre demande sera transmise directement à menuiserie.almeida@gmail.com (formulaire statique sécurisé, 0 €/mois).";
+        status.classList.remove("is-error");
+        status.classList.add("is-success");
+        form.reset();
+      });
+    })();
   </script>
 
 <!-- Website Factory Floating Preview Banner -->

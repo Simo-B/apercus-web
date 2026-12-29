@@ -743,6 +743,173 @@
         animation-duration: 0.01ms !important;
       }
     }
+
+    /* Contact Form (Static Preview) */
+    .wf-form-card {
+      margin-block-end: var(--space-12);
+      padding: var(--space-8);
+      background: #17232F;
+      border: 1px solid var(--border-dark);
+      border-block-start: 3px solid var(--accent);
+      border-radius: var(--radius);
+      min-width: 0;
+    }
+
+    .wf-form-head {
+      margin-block-end: var(--space-6);
+    }
+
+    .wf-form-head h3 {
+      color: #FFFFFF;
+      margin-block-end: var(--space-2);
+    }
+
+    .wf-form-head p {
+      color: var(--ink-on-dark-muted);
+      font-size: var(--fs-meta);
+    }
+
+    .wf-contact-form {
+      display: grid;
+      gap: var(--space-4);
+      min-width: 0;
+      color-scheme: dark;
+    }
+
+    .wf-form-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-4);
+      min-width: 0;
+    }
+
+    .wf-field {
+      display: grid;
+      gap: var(--space-2);
+      min-width: 0;
+      align-content: start;
+    }
+
+    .wf-field label {
+      font-size: var(--fs-meta);
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+
+    .wf-req {
+      color: #79C2F2;
+    }
+
+    .wf-contact-form input,
+    .wf-contact-form textarea {
+      box-sizing: border-box;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      min-height: 44px;
+      padding: var(--space-3) var(--space-4);
+      font: inherit;
+      font-size: max(1rem, 1em);
+      line-height: 1.45;
+      color: #FFFFFF;
+      background-color: #0C131A;
+      border: 1px solid #768B9E;
+      border-radius: var(--radius);
+      transition: border-color 160ms ease, background-color 160ms ease;
+    }
+
+    .wf-contact-form textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .wf-contact-form input::placeholder,
+    .wf-contact-form textarea::placeholder {
+      color: #A8B7C5;
+      opacity: 1;
+    }
+
+    .wf-contact-form input:focus-visible,
+    .wf-contact-form textarea:focus-visible,
+    .wf-submit-btn:focus-visible {
+      outline: 2px solid #6DB8EB;
+      outline-offset: 2px;
+      border-color: #6DB8EB;
+    }
+
+    .wf-contact-form input:user-invalid,
+    .wf-contact-form textarea:user-invalid {
+      border-color: #F8A5A5;
+      background-color: #2A191B;
+    }
+
+    .wf-form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-4);
+      min-width: 0;
+      margin-block-start: var(--space-2);
+    }
+
+    .wf-submit-btn {
+      box-sizing: border-box;
+      min-width: 0;
+      max-width: 100%;
+      min-height: 44px;
+      white-space: normal;
+      text-align: center;
+    }
+
+    .wf-form-note {
+      font-size: var(--fs-meta);
+      color: var(--ink-on-dark-muted);
+    }
+
+    .wf-form-status {
+      margin: 0;
+      font-size: var(--fs-meta);
+      font-weight: 500;
+      line-height: 1.5;
+      min-height: 0;
+      max-inline-size: none;
+    }
+
+    .wf-form-status:empty {
+      display: none;
+    }
+
+    .wf-form-status.is-error {
+      color: #F8B4B4;
+      padding: var(--space-3) var(--space-4);
+      background-color: #2A191B;
+      border: 1px solid #F8A5A5;
+      border-radius: var(--radius);
+    }
+
+    .wf-form-status.is-success {
+      color: #A6E9C3;
+      padding: var(--space-3) var(--space-4);
+      background-color: #122921;
+      border: 1px solid #72C899;
+      border-radius: var(--radius);
+    }
+
+    .contact-section {
+      padding-block-end: 88px;
+    }
+
+    @media (max-width: 679px) {
+      .wf-form-card {
+        padding: var(--space-6);
+      }
+      .wf-form-row {
+        grid-template-columns: 1fr;
+      }
+      .wf-submit-btn {
+        width: 100%;
+      }
+    }
   </style>
   <meta name="robots" content="noindex, nofollow" />
 </head>
@@ -1030,6 +1197,44 @@
         </div>
       </div>
 
+      <div class="wf-form-card">
+        <div class="wf-form-head">
+          <p class="eyebrow">Demande écrite</p>
+          <h3 id="contact-form-title">Demande de devis par écrit</h3>
+          <p>Portes industrielles, portes privées, portails, maintenance ou fenêtres aluminium (St-Légier-La Chiésaz &amp; Treyvaux). Les champs marqués d'un * sont obligatoires.</p>
+        </div>
+
+        <form id="contact-form" class="wf-contact-form" aria-labelledby="contact-form-title" novalidate>
+          <div class="wf-form-row">
+            <div class="wf-field">
+              <label for="cf-name">Nom / Entreprise <span class="wf-req" aria-hidden="true">*</span></label>
+              <input id="cf-name" name="name" type="text" required autocomplete="name" aria-invalid="false">
+            </div>
+            <div class="wf-field">
+              <label for="cf-email">E-mail <span class="wf-req" aria-hidden="true">*</span></label>
+              <input id="cf-email" name="email" type="email" required autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" aria-invalid="false">
+            </div>
+          </div>
+
+          <div class="wf-field">
+            <label for="cf-phone">Téléphone (optionnel)</label>
+            <input id="cf-phone" name="phone" type="tel" autocomplete="tel" aria-invalid="false">
+          </div>
+
+          <div class="wf-field">
+            <label for="cf-message">Votre projet ou demande <span class="wf-req" aria-hidden="true">*</span></label>
+            <textarea id="cf-message" name="message" rows="4" required aria-invalid="false"></textarea>
+          </div>
+
+          <div class="wf-form-actions">
+            <button type="submit" class="btn btn-primary wf-submit-btn">Envoyer ma demande de devis</button>
+            <span class="wf-form-note">Devis sans engagement · Vaud &amp; Fribourg</span>
+          </div>
+
+          <p id="contact-form-status" class="wf-form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
       <div class="footer-bar">
         <span>© Portematic SA — St-Légier-La Chiésaz &amp; Treyvaux</span>
         <span>Portes industrielles · Portes pour privés · Portails · Fenêtres aluminium</span>
@@ -1078,6 +1283,53 @@
           try { menu.hidePopover(); } catch (_) {}
         }
       });
+
+      const form = document.getElementById('contact-form');
+      const status = document.getElementById('contact-form-status');
+      if (form && status) {
+        const fields = form.querySelectorAll('input, textarea');
+
+        const syncFieldAria = (el) => {
+          if (!el.matches('input, textarea')) return;
+          const invalid = el.matches(':user-invalid') || (el.dataset.submitted === 'true' && !el.validity.valid);
+          el.setAttribute('aria-invalid', invalid ? 'true' : 'false');
+        };
+
+        fields.forEach((el) => {
+          el.addEventListener('blur', () => syncFieldAria(el));
+          el.addEventListener('input', () => {
+            if (el.getAttribute('aria-invalid') === 'true' || el.dataset.submitted === 'true') {
+              el.setAttribute('aria-invalid', el.validity.valid ? 'false' : 'true');
+            }
+          });
+          el.addEventListener('invalid', () => {
+            el.dataset.submitted = 'true';
+            el.setAttribute('aria-invalid', 'true');
+          });
+        });
+
+        form.addEventListener('reset', () => {
+          fields.forEach((el) => {
+            delete el.dataset.submitted;
+            el.setAttribute('aria-invalid', 'false');
+          });
+        });
+
+        form.addEventListener('submit', (event) => {
+          event.preventDefault();
+          if (!form.checkValidity()) {
+            status.textContent = 'Veuillez renseigner votre nom, une adresse e-mail valide et votre message.';
+            status.classList.remove('is-success');
+            status.classList.add('is-error');
+            form.reportValidity();
+            return;
+          }
+          status.textContent = 'Mode aperçu : à la mise en ligne sur votre domaine, votre demande sera transmise directement à info@portematic.ch (formulaire statique sécurisé, 0 €/mois).';
+          status.classList.remove('is-error');
+          status.classList.add('is-success');
+          form.reset();
+        });
+      }
     })();
   </script>
 
