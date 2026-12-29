@@ -1,0 +1,14 @@
+# Menuiserie-Ebénisterie Colette & Associés Sàrl
+
+> Bienvenue sur le site internet de la Menuierie et Ebénisterie Colette &amp; Associés Sàrl située à Neuchâtel.
+
+## Informations principales
+- Activité : menuiserie
+- Type Schema.org : HomeAndConstructionBusiness
+- Ville : Neuchâtel
+- Site officiel : https://www.menuiserie-colette.ch/
+
+## Contact
+- Adresse : Chemin de la Justice 15, 2000 Neuchâtel
+- Téléphone : 032 724 66 00
+- Email : info@menuiserie-colette.ch

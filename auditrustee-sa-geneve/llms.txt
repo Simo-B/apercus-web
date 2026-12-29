@@ -1,0 +1,14 @@
+# Auditrustee SA
+
+> AUDITRUSTEE SA, PARTENAIRE DE CONFIANCE AU CŒUR DE LA RADE, COMPÉTENTE ET PROCHE DE CHACUN
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Genève
+- Site officiel : https://www.auditrustee-fiduciaire.ch/
+
+## Contact
+- Adresse : Quai Gustave-Ador 18, 1207 Genève
+- Téléphone : 022 735 91 51
+- Email : info@auditrustee.ch

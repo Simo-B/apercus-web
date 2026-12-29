@@ -1,0 +1,14 @@
+# Dr Charles Albi Cabinet Dentaire
+
+> Découvrez les services dentaires de pointe proposés par le Dr Charles Albi au Luxembourg. Dentiste.
+
+## Informations principales
+- Activité : cabinet dentaire
+- Type Schema.org : Dentist
+- Ville : Mamer
+- Site officiel : https://www.dralbicharles.lu/
+
+## Contact
+- Adresse : 52, Route d'Arlon, L-8210 Mamer
+- Téléphone : +352 26 36 28 83
+- Email : secretariat@dralbicharles.lu

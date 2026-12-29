@@ -1,0 +1,14 @@
+# Cabinet dentaire Dr Rafik Damardji
+
+> Bienvenue sur le site internet de la société Rafik Damardji située à Nyon.
+
+## Informations principales
+- Activité : cabinet dentaire
+- Type Schema.org : Dentist
+- Ville : Nyon
+- Site officiel : https://www.dentiste-damardji.ch/
+
+## Contact
+- Adresse : Rue Saint-Jean 12, 1260 Nyon
+- Téléphone : 022 361 66 25
+- Email : rafik.damardji@gmail.com

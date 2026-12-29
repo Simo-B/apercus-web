@@ -1,0 +1,14 @@
+# F. Pierini Sàrl
+
+> Bienvenue sur le site internet de la société Pierini F. Sàrl spécialisée en installations sanitaires et chauffage à Echallens située à Echallens.
+
+## Informations principales
+- Activité : sanitaire
+- Type Schema.org : LocalBusiness
+- Ville : Echallens
+- Site officiel : https://www.pierini-sanitaire.ch/
+
+## Contact
+- Adresse : Chemin de la Clopette 14, 1040 Echallens
+- Téléphone : 021 881 66 33
+- Email : info@pierini.ch

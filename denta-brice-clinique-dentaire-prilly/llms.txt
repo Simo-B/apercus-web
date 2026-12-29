@@ -1,0 +1,14 @@
+# Denta Brice Clinique Dentaire
+
+> Nous offrons les prestations dentaires courantes et spécialisées dans les domaines de l’orthodontie et de l’implantologie. Prenez rendez-vous maintenant!
+
+## Informations principales
+- Activité : cabinet dentaire
+- Type Schema.org : Dentist
+- Ville : Prilly
+- Site officiel : https://www.denta-brice-clinique-dentaire.ch/
+
+## Contact
+- Adresse : Route de Cossonay 28 B, 1008 Prilly
+- Téléphone : 021 624 66 66
+- Email : admin@dentabrice.ch

@@ -1,0 +1,14 @@
+# BEFI SA
+
+> BEFI SA est spécialisée dans la gestion immobilière et de portefeuilles d'immeubles locatifs et commerciaux, ainsi que de copropriétés et de lots PPE loués.
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Genève
+- Site officiel : https://www.befi.ch/
+
+## Contact
+- Adresse : Rue du Rhône 118, 1204 Genève
+- Téléphone : 022 736 66 55
+- Email : contact@befi.ch

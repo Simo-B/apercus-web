@@ -1,0 +1,14 @@
+# Sanimmo Nika SA
+
+> Vous souhaitez donner un coup de neuf à votre salle de bains ? Votre évier fuit ? Votre carrelage présente des fissures ? Faites appel à SanImmo Nika SA.
+
+## Informations principales
+- Activité : sanitaire
+- Type Schema.org : LocalBusiness
+- Ville : Lavigny
+- Site officiel : https://www.sanimmonika-sanitaire-chauffage.ch/
+
+## Contact
+- Adresse : Route du Vignoble 26, 1175 Lavigny
+- Téléphone : 021 807 06 08
+- Email : info@sanimmo.ch

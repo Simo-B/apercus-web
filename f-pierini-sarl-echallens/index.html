@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>F. Pierini Sàrl — Sanitaire à Echallens</title>
+  <meta name="description" content="F. Pierini Sàrl réalise vos installations neuves, rénovations de salles de bains et travaux eau et gaz dans le canton de Vaud." />
+  <meta property="og:title" content="F. Pierini Sàrl — Sanitaire à Echallens" />
+  <meta property="og:description" content="F. Pierini Sàrl réalise vos installations neuves, rénovations de salles de bains et travaux eau et gaz dans le canton de Vaud." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600%3B700&amp;family=DM+Sans:wght@400%3B500%3B600%3B700&amp;display=swap" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "F. Pierini Sàrl",
+  "url": "https://www.pierini-sanitaire.ch/",
+  "email": "info@pierini.ch",
+  "telephone": "021 881 66 33",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Chemin de la Clopette 14, 1040 Echallens",
+    "addressLocality": "Echallens"
+  },
+  "description": "Bienvenue sur le site internet de la société Pierini F. Sàrl spécialisée en installations sanitaires et chauffage à Echallens située à Echallens."
+}
+  </script>
+  <style>
+:root {
+      --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+      --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px; --space-9: 96px;
+      --surface: #F6F8FB;
+      --surface-alt: #EBF0F6;
+      --surface-card: #FFFFFF;
+      --surface-dark: #101D2D;
+      --surface-dark-card: #192B41;
+      --ink: #122030;
+      --ink-muted: #435469;
+      --ink-on-dark: #F7FAFC;
+      --ink-muted-on-dark: #C2D2E3;
+      --border: #CFD9E5;
+      --border-dark: #2D435C;
+      --accent: #0E548A;
+      --accent-ink: #FFFFFF;
+      --accent-soft: #E3EEF8;
+      --accent-on-dark: #8DC6F2;
+      --input-border: #5D7085;
+      --input-border-dark: #7C97B3;
+      --error-fg: #8F1D1D;
+      --success-fg: #14533C;
+      --error-on-dark: #FCA5A5;
+      --success-on-dark: #A3E6C3;
+      --radius: 6px;
+      --font-display: 'Sora', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --container: 1160px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--surface);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; }
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 var(--space-5);
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: var(--space-2);
+      background: var(--accent);
+      color: var(--accent-ink);
+      padding: var(--space-2) var(--space-4);
+      border-radius: var(--radius);
+      z-index: 1000;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .skip-link:focus { left: var(--space-4); }
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .on-dark :focus-visible {
+      outline-color: var(--accent-on-dark);
+    }
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--surface-card);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      padding-top: var(--space-2);
+      padding-bottom: var(--space-2);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-3);
+      text-decoration: none;
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+    .brand-logo-wrap {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      max-width: 180px;
+      max-height: 52px;
+    }
+    .brand-logo-wrap.is-light {
+      background: var(--surface-dark);
+      padding: 6px 10px;
+      border-radius: var(--radius);
+    }
+    .brand-logo {
+      max-height: 44px;
+      max-width: 160px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+    .brand-monogram {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius);
+      background: var(--accent);
+      color: var(--accent-ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+    .brand-text {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--ink);
+      overflow-wrap: anywhere;
+    }
+    .brand-meta {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.02em;
+    }
+    .nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: var(--space-5);
+      flex-shrink: 0;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: var(--space-5);
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      padding: var(--space-2) 0;
+      transition: color 150ms ease;
+    }
+    .nav-links a:hover { color: var(--accent); }
+    .mobile-menu { display: none; }
+    .mobile-menu summary {
+      list-style: none;
+      cursor: pointer;
+      min-width: 44px;
+      min-height: 44px;
+      padding: var(--space-2) var(--space-3);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ink);
+      background: var(--surface);
+    }
+    .mobile-menu summary::-webkit-details-marker { display: none; }
+    .mobile-drawer {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 100%;
+      background: var(--surface-card);
+      border-bottom: 1px solid var(--border);
+      padding: var(--space-4) var(--space-5) var(--space-5);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+    .mobile-drawer a {
+      text-decoration: none;
+      font-weight: 600;
+      padding: var(--space-3) var(--space-2);
+      border-bottom: 1px solid var(--border);
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+    }
+    .mobile-drawer a:last-child { border-bottom: none; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-height: 46px;
+      min-width: 0;
+      padding: 11px 22px;
+      border-radius: var(--radius);
+      font-family: var(--font-body);
+      font-size: 0.94rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: normal;
+      text-align: center;
+      line-height: 1.25;
+      transition: opacity 150ms ease, transform 150ms ease;
+    }
+    .btn:hover { opacity: 0.92; }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+    .on-dark .btn-primary {
+      background: var(--accent-on-dark);
+      color: var(--surface-dark);
+      border-color: var(--accent-on-dark);
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--input-border);
+    }
+    .on-dark .btn-secondary {
+      background: transparent;
+      color: var(--ink-on-dark);
+      border-color: var(--input-border-dark);
+    }
+    .btn-sm { min-height: 44px; padding: 9px 16px; font-size: 0.88rem; }
+
+    /* Shared section rhythm */
+    .section {
+      padding: var(--space-8) 0;
+      scroll-margin-top: 84px;
+    }
+    .section-alt { background: var(--surface-alt); }
+    .on-dark {
+      background: var(--surface-dark);
+      color: var(--ink-on-dark);
+    }
+    .eyebrow {
+      margin: 0 0 var(--space-3);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .on-dark .eyebrow { color: var(--accent-on-dark); }
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      margin: 0;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      overflow-wrap: break-word;
+    }
+    h1 { font-size: clamp(2.1rem, 4.4vw, 3.45rem); }
+    h2 { font-size: clamp(1.65rem, 3vw, 2.35rem); }
+    h3 { font-size: 1.18rem; line-height: 1.3; }
+    p { margin: 0; max-width: 68ch; }
+    .muted { color: var(--ink-muted); }
+    .on-dark .muted { color: var(--ink-muted-on-dark); }
+
+    /* Hero */
+    .hero {
+      padding: var(--space-8) 0 var(--space-8);
+      border-bottom: 1px solid var(--border-dark);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+      gap: var(--space-7);
+      align-items: center;
+    }
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+      min-width: 0;
+    }
+    .hero-biz {
+      display: inline-block;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--accent-on-dark);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .hero-sub {
+      font-size: 1.08rem;
+      line-height: 1.6;
+      color: var(--ink-muted-on-dark);
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      padding-top: var(--space-2);
+    }
+    .hero-media {
+      min-width: 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border-dark);
+      background: var(--surface-dark-card);
+    }
+    .hero-media img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+    }
+    .hero-ledger {
+      min-width: 0;
+      background: var(--surface-dark-card);
+      border: 1px solid var(--border-dark);
+      border-top: 3px solid var(--accent-on-dark);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+    .ledger-title {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--accent-on-dark);
+    }
+    .ledger-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+    .ledger-list li {
+      padding-bottom: var(--space-3);
+      border-bottom: 1px solid var(--border-dark);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-size: 0.94rem;
+      overflow-wrap: anywhere;
+    }
+    .ledger-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .ledger-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--ink-muted-on-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: var(--space-7);
+      align-items: start;
+    }
+    .about-body {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+      min-width: 0;
+      color: var(--ink-muted);
+      font-size: 1.03rem;
+    }
+
+    /* Services */
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      margin-bottom: var(--space-6);
+      max-width: 68ch;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: var(--space-5);
+    }
+    .service-card {
+      min-width: 0;
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+    .arch-technical .service-card {
+      border-top: 3px solid var(--accent);
+    }
+    .arch-editorial .services-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 var(--space-7);
+    }
+    .arch-editorial .service-card {
+      background: transparent;
+      border: none;
+      border-top: 1px solid var(--border);
+      border-radius: 0;
+      padding: var(--space-5) 0;
+    }
+    .arch-architectural .service-card {
+      border-left: 2px solid var(--accent);
+      background: var(--surface-card);
+    }
+    .wf-icon-wrap {
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius);
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .wf-icon { width: 22px; height: 22px; }
+    .service-card p { color: var(--ink-muted); font-size: 0.96rem; }
+
+    /* Pillars */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-5);
+    }
+    .pillar-card {
+      min-width: 0;
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--space-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+    .pillar-step {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+    }
+    .pillar-card p { color: var(--ink-muted); font-size: 0.94rem; }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: var(--space-5);
+    }
+    .gallery-grid.is-single {
+      grid-template-columns: minmax(0, 560px);
+    }
+    .gallery-card {
+      min-width: 0;
+      margin: 0;
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .gallery-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+    }
+    .gallery-grid.is-single .gallery-card img {
+      max-height: 400px;
+    }
+    .gallery-card figcaption {
+      padding: var(--space-3) var(--space-4);
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    /* Contact & Footer */
+    .contact-section {
+      padding: var(--space-8) 0 100px;
+      scroll-margin-top: 84px;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: var(--space-7);
+      align-items: start;
+    }
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+      min-width: 0;
+    }
+    .coord-card {
+      background: var(--surface-dark-card);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius);
+      padding: var(--space-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+    .arch-clinical .contact-section {
+      background: var(--surface-alt);
+      color: var(--ink);
+    }
+    .arch-clinical .contact-section .eyebrow { color: var(--accent); }
+    .arch-clinical .contact-section .muted { color: var(--ink-muted); }
+    .arch-clinical .coord-card {
+      background: var(--surface-card);
+      border-color: var(--border);
+      color: var(--ink);
+    }
+    .coord-row {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-bottom: var(--space-3);
+      border-bottom: 1px solid var(--border-dark);
+      overflow-wrap: anywhere;
+    }
+    .arch-clinical .coord-row { border-bottom-color: var(--border); }
+    .coord-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .coord-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted-on-dark);
+      font-weight: 600;
+    }
+    .arch-clinical .coord-label { color: var(--ink-muted); }
+    .coord-value {
+      font-size: 1rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .coord-value:hover { text-decoration: underline; }
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+    }
+
+    /* Form */
+    .wf-form-card {
+      min-width: 0;
+      background: var(--surface-dark-card);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius);
+      padding: var(--space-6);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+    .arch-clinical .wf-form-card {
+      background: var(--surface-card);
+      border-color: var(--border);
+      color: var(--ink);
+    }
+    .wf-contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+      min-width: 0;
+    }
+    .wf-form-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-4);
+      min-width: 0;
+    }
+    .wf-field {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      min-width: 0;
+    }
+    .wf-field label {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink-on-dark);
+    }
+    .arch-clinical .wf-field label { color: var(--ink); }
+    .wf-req { color: var(--accent-on-dark); }
+    .arch-clinical .wf-req { color: var(--accent); }
+    .wf-field input,
+    .wf-field textarea {
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      min-height: 44px;
+      padding: 10px 12px;
+      font-family: var(--font-body);
+      font-size: 0.96rem;
+      color: var(--ink-on-dark);
+      background: var(--surface-dark);
+      border: 1px solid var(--input-border-dark);
+      border-radius: var(--radius);
+      color-scheme: dark;
+    }
+    .arch-clinical .wf-field input,
+    .arch-clinical .wf-field textarea {
+      color: var(--ink);
+      background: var(--surface);
+      border-color: var(--input-border);
+      color-scheme: light;
+    }
+    .wf-field textarea { min-height: 112px; resize: vertical; }
+    .wf-field input:user-invalid,
+    .wf-field textarea:user-invalid {
+      border-color: var(--error-on-dark);
+    }
+    .arch-clinical .wf-field input:user-invalid,
+    .arch-clinical .wf-field textarea:user-invalid {
+      border-color: var(--error-fg);
+    }
+    .wf-field-error {
+      display: none;
+      font-size: 0.82rem;
+      color: var(--error-on-dark);
+    }
+    .arch-clinical .wf-field-error { color: var(--error-fg); }
+    .wf-field input:user-invalid + .wf-field-error,
+    .wf-field textarea:user-invalid + .wf-field-error {
+      display: block;
+    }
+    .wf-submit-btn {
+      width: 100%;
+      justify-self: stretch;
+    }
+    .wf-form-status {
+      margin: 0;
+      font-size: 0.9rem;
+      font-weight: 600;
+      min-height: 1.4em;
+      line-height: 1.45;
+    }
+    .wf-form-status.is-error { color: var(--error-on-dark); }
+    .wf-form-status.is-success { color: var(--success-on-dark); }
+    .arch-clinical .wf-form-status.is-error { color: var(--error-fg); }
+    .arch-clinical .wf-form-status.is-success { color: var(--success-fg); }
+    .wf-form-note {
+      font-size: 0.82rem;
+      color: var(--ink-muted-on-dark);
+    }
+    .arch-clinical .wf-form-note { color: var(--ink-muted); }
+
+    .footer-bar {
+      margin-top: var(--space-7);
+      padding-top: var(--space-5);
+      border-top: 1px solid var(--border-dark);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-3);
+      font-size: 0.84rem;
+      color: var(--ink-muted-on-dark);
+    }
+    .arch-clinical .footer-bar {
+      border-top-color: var(--border);
+      color: var(--ink-muted);
+    }
+
+    /* Archetype-specific refinements */
+    .arch-craft .hero-media img { aspect-ratio: 16 / 10; }
+    .arch-architectural .hero {
+      background: var(--surface-alt);
+      padding-top: var(--space-8);
+      padding-bottom: var(--space-8);
+    }
+    .arch-architectural .eyebrow { letter-spacing: 0.16em; }
+    .arch-clinical .hero { background: var(--surface); }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about-grid,
+      .contact-grid,
+      .pillars-grid {
+        grid-template-columns: 1fr;
+      }
+      .arch-editorial .services-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 760px) {
+      .nav-desktop { display: none; }
+      .mobile-menu { display: block; }
+      .container { padding: 0 var(--space-4); }
+      .hero { padding: var(--space-6) 0; }
+      .section { padding: var(--space-7) 0; }
+      .wf-form-row { grid-template-columns: 1fr; }
+      .hero-media img,
+      .arch-craft .hero-media img { aspect-ratio: 4 / 3; min-height: 0; }
+      .hero-actions .btn,
+      .contact-actions .btn { width: 100%; }
+      .contact-section { padding: var(--space-7) 0 128px; }
+      .brand-name { font-size: 0.96rem; }
+      .wf-form-card, .coord-card, .hero-ledger { padding: var(--space-5); }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body class="arch-technical">
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="F. Pierini Sàrl — accueil">
+        <span class="brand-logo-wrap"><img class="brand-logo" src="assets/logo.png" alt="Logo F. Pierini Sàrl" width="280" height="172" decoding="sync" /></span>
+        <span class="brand-text">
+          <span class="brand-name">F. Pierini Sàrl</span>
+          <span class="brand-meta">Sanitaire · Echallens</span>
+        </span>
+      </a>
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <ul class="nav-links"><li><a href="#presentation">Présentation</a></li><li><a href="#services">Prestations</a></li><li><a href="#realisations">Aperçu</a></li><li><a href="#contact">Contact</a></li></ul>
+        <a class="btn btn-primary btn-sm" href="#contact">Demander un devis</a>
+      </nav>
+      <details class="mobile-menu">
+        <summary aria-label="Ouvrir le menu">Menu</summary>
+        <nav class="mobile-drawer" aria-label="Navigation mobile">
+          <a href="#presentation">Présentation</a><a href="#services">Prestations</a><a href="#realisations">Aperçu</a><a href="#contact">Contact</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero on-dark">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Installateur sanitaire &amp; chauffage · Echallens</p>
+          <span class="hero-biz">F. Pierini Sàrl</span>
+          <h1>Sanitaires, salles de bains et chauffage à Echallens</h1>
+          <p class="hero-sub">F. Pierini Sàrl réalise vos installations neuves, rénovations de salles de bains et travaux eau et gaz dans le canton de Vaud.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Demander un devis</a>
+            <a class="btn btn-secondary" href="tel:0218816633">Appeler</a>
+          </div>
+        </div>
+        <div class="hero-media"><img src="assets/hero.jpg" alt="F. Pierini Sàrl — sanitaire à Echallens" width="1400" height="902" fetchpriority="high" decoding="sync" /></div>
+      </div>
+    </section>
+
+    <section id="presentation" class="section">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">Présentation</p>
+          <h2>Concessionnaire eau et gaz de proximité</h2>
+        </div>
+        <div class="about-body">
+          <p>Située Chemin de la Clopette 14 à Echallens, F. Pierini Sàrl accompagne particuliers, communes vaudoises et professionnels pour tous travaux sanitaires, de chauffage et de gaz.</p><p>De la réfection complète d&#x27;une salle de bains à l&#x27;installation technique, l&#x27;équipe privilégie un travail propre et durable.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Prestations</p>
+          <h2>Nos prestations</h2>
+          <p class="muted">Des installations fiables pensées pour votre confort quotidien.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card"><div class="wf-icon-wrap"><svg class="wf-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div><h3>Sanitaires &amp; salles de bains</h3><p>Création et rénovation complète de salles de bains et équipements sanitaires.</p></article><article class="service-card"><div class="wf-icon-wrap"><svg class="wf-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c2.5 3 6 6 6 10a6 6 0 0 1-12 0c0-2.4 1.3-4.3 2.5-5.5.2 1.8 1.2 2.5 2 2.5-.2-2.6.5-5 1.5-7z"/></svg></div><h3>Chauffage et gaz</h3><p>Installations et mises en service pour une température intérieure idéale toute l&#x27;année.</p></article><article class="service-card"><div class="wf-icon-wrap"><svg class="wf-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2-2 2.6-2.6z"/></svg></div><h3>Eau &amp; gaz communal</h3><p>Concessionnaire eau et gaz intervenant pour les communes vaudoises.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="methode" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Approche</p>
+          <h2>Engagements métier</h2>
+        </div>
+        <div class="pillars-grid">
+          <article class="pillar-card"><div class="pillar-step">01</div><h3>Concessionnaire reconnu</h3><p>Intervention conforme aux règles techniques eau et gaz du canton de Vaud.</p></article><article class="pillar-card"><div class="pillar-step">02</div><h3>Finitions soignées</h3><p>Accompagnement attentif dans chaque rénovation de salle de bains.</p></article><article class="pillar-card"><div class="pillar-step">03</div><h3>Ancrage à Echallens</h3><p>Proximité et réactivité dans tout le Gros-de-Vaud.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="realisations" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Réalisations &amp; environnement</p>
+          <h2>Réalisations</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card"><img src="assets/photo_1.jpg" alt="F. Pierini Sàrl — Echallens" width="1000" height="680" decoding="sync" /><figcaption>F. Pierini Sàrl — Echallens</figcaption></figure><figure class="gallery-card"><img src="assets/photo_2.jpg" alt="F. Pierini Sàrl — Echallens" width="1000" height="666" decoding="sync" /><figcaption>F. Pierini Sàrl — Echallens</figcaption></figure><figure class="gallery-card"><img src="assets/photo_3.jpg" alt="F. Pierini Sàrl — Echallens" width="720" height="480" decoding="sync" /><figcaption>F. Pierini Sàrl — Echallens</figcaption></figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="contact-section on-dark">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Contacter F. Pierini Sàrl</h2>
+          </div>
+          <p class="muted">Décrivez votre projet sanitaire ou chauffage par écrit ou appelez notre bureau d&#x27;Echallens.</p>
+          <div class="coord-card">
+            <div class="coord-row"><span class="coord-label">Adresse</span><a class="coord-value" href="https://www.google.com/maps/search/?api=1&amp;query=F.%20Pierini%20S%C3%A0rl%20Chemin%20de%20la%20Clopette%2014%2C%201040%20Echallens" target="_blank" rel="noopener noreferrer">Chemin de la Clopette 14, 1040 Echallens</a></div><div class="coord-row"><span class="coord-label">Téléphone</span><a class="coord-value" href="tel:0218816633">021 881 66 33</a></div><div class="coord-row"><span class="coord-label">E-mail</span><a class="coord-value" href="mailto:info@pierini.ch">info@pierini.ch</a></div><div class="coord-row"><span class="coord-label">Zone</span><span class="coord-value">Echallens, Gros-de-Vaud et canton de Vaud</span></div>
+          </div>
+          <div class="contact-actions"><a class="btn btn-secondary btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=F.%20Pierini%20S%C3%A0rl%20Chemin%20de%20la%20Clopette%2014%2C%201040%20Echallens" target="_blank" rel="noopener noreferrer">Itinéraire Google Maps</a></div>
+        </div>
+        
+        <div class="wf-form-card">
+          <h3>Demande de devis</h3>
+          <form id="contact-form" class="wf-contact-form" novalidate>
+            <div class="wf-form-row">
+              <div class="wf-field">
+                <label for="cf-name">Nom / Entreprise <span class="wf-req" aria-hidden="true">*</span></label>
+                <input id="cf-name" name="name" type="text" required autocomplete="name" data-error="cf-name-err" />
+                <span id="cf-name-err" class="wf-field-error">Veuillez indiquer votre nom ou entreprise.</span>
+              </div>
+              <div class="wf-field">
+                <label for="cf-email">E-mail <span class="wf-req" aria-hidden="true">*</span></label>
+                <input id="cf-email" name="email" type="email" required autocomplete="email" data-error="cf-email-err" />
+                <span id="cf-email-err" class="wf-field-error">Veuillez saisir une adresse e-mail valide.</span>
+              </div>
+            </div>
+            <div class="wf-field">
+              <label for="cf-phone">Téléphone (optionnel)</label>
+              <input id="cf-phone" name="phone" type="tel" autocomplete="tel" />
+            </div>
+            <div class="wf-field">
+              <label for="cf-message">Votre projet ou demande <span class="wf-req" aria-hidden="true">*</span></label>
+              <textarea id="cf-message" name="message" rows="4" required data-error="cf-msg-err"></textarea>
+              <span id="cf-msg-err" class="wf-field-error">Veuillez décrire brièvement votre demande.</span>
+            </div>
+            <button type="submit" class="btn btn-primary wf-submit-btn">Envoyer ma demande de devis</button>
+            <p id="contact-form-status" class="wf-form-status" role="status" aria-live="polite"></p>
+            <p class="wf-form-note">Formulaire statique accessible — relié directement à info@pierini.ch lors de la mise en ligne (0&nbsp;€/mois).</p>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bar">
+        <span>© F. Pierini Sàrl · Echallens</span>
+        <span>Sanitaire · Echallens, Gros-de-Vaud et canton de Vaud</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const form = document.getElementById("contact-form");
+      const status = document.getElementById("contact-form-status");
+      if (!form || !status) return;
+      const syncFieldAria = (el) => {
+        if (!el || !el.matches || !el.matches("input, textarea, select")) return;
+        let invalid = false;
+        try { invalid = el.matches(":user-invalid"); } catch (_e) { invalid = !el.validity.valid; }
+        const errId = el.dataset ? el.dataset.error : "";
+        el.setAttribute("aria-invalid", invalid ? "true" : "false");
+        if (errId) {
+          if (invalid) el.setAttribute("aria-describedby", errId);
+          else el.removeAttribute("aria-describedby");
+        }
+      };
+      form.querySelectorAll("input, textarea").forEach((el) => el.setAttribute("aria-invalid", "false"));
+      form.addEventListener("blur", (ev) => syncFieldAria(ev.target), true);
+      form.addEventListener("input", (ev) => {
+        if (ev.target && ev.target.getAttribute("aria-invalid") === "true") syncFieldAria(ev.target);
+      });
+      form.addEventListener("invalid", (ev) => syncFieldAria(ev.target), true);
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+          status.textContent = "Veuillez renseigner votre nom, une adresse e-mail valide et votre message.";
+          status.className = "wf-form-status is-error";
+          form.querySelectorAll("input, textarea").forEach((el) => {
+            if (!el.validity.valid) el.setAttribute("aria-invalid", "true");
+          });
+          form.reportValidity();
+          return;
+        }
+        status.textContent = "Mode aperçu : à la mise en ligne sur votre domaine, votre demande sera transmise directement à " + "info@pierini.ch" + " (formulaire statique sécurisé, 0 €/mois).";
+        status.className = "wf-form-status is-success";
+        form.reset();
+        form.querySelectorAll("input, textarea").forEach((el) => {
+          el.setAttribute("aria-invalid", "false");
+          el.removeAttribute("aria-describedby");
+        });
+      });
+    })();
+  </script>
+
+<!-- Website Factory Floating Preview Banner -->
+<div id="wf-preview-banner-host" data-prospect="f-pierini-sarl-echallens" data-cta-href="https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter&amp;prospect=f-pierini-sarl-echallens" data-cta-label="WhatsApp / Tél : 06 68 98 86 77"></div>
+<script>
+(() => {
+  const cfg = {"businessName": "F. Pierini Sàrl", "ctaLabel": "WhatsApp / Tél : 06 68 98 86 77", "ctaHref": "https://wa.me/33668988677?text=Bonjour%2C%20j%27ai%20consult%C3%A9%20l%27aper%C3%A7u%20de%20mon%20site%20et%20je%20souhaite%20en%20discuter\u0026prospect=f-pierini-sarl-echallens", "slug": "f-pierini-sarl-echallens"};
+  const host = document.getElementById("wf-preview-banner-host");
+  if (!host || host.shadowRoot) return;
+  const root = host.attachShadow({ mode: "open" });
+  root.innerHTML = `
+    <style>
+      :host {
+        all: initial;
+      }
+      .bar {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        max-width: 920px;
+        margin: 0 auto;
+        z-index: 2147483640;
+        background: rgba(20, 26, 29, 0.94);
+        color: #F8F6F2;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 12px;
+        padding: 10px 14px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        line-height: 1.35;
+        box-sizing: border-box;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(226, 198, 153, 0.18);
+        color: #E2C699;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+      .copy {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      a.cta {
+        background: #E2C699;
+        color: #141A1D;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 13px;
+        border-radius: 8px;
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      button.close {
+        background: transparent;
+        border: none;
+        color: rgba(248, 246, 242, 0.7);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 4px 6px;
+        line-height: 1;
+      }
+      @media (max-width: 600px) {
+        .bar {
+          left: 8px;
+          right: 8px;
+          bottom: 8px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 8px;
+          padding: 10px 12px;
+        }
+        .actions {
+          justify-content: space-between;
+        }
+        a.cta {
+          flex: 1 1 auto;
+          text-align: center;
+          white-space: normal;
+        }
+      }
+    </style>
+    <div class="bar" role="region" aria-label="Aperçu de démonstration">
+      <div class="copy">
+        <span class="badge">Maquette dédiée</span>
+        Aperçu réalisé sur-mesure pour <strong id="wf-biz"></strong>
+      </div>
+      <div class="actions">
+        <a class="cta" id="wf-cta" target="_blank" rel="noopener noreferrer"></a>
+        <button class="close" type="button" aria-label="Masquer le bandeau">×</button>
+      </div>
+    </div>
+  `;
+  root.getElementById("wf-biz").textContent = cfg.businessName;
+  const ctaEl = root.getElementById("wf-cta");
+  ctaEl.textContent = cfg.ctaLabel;
+  ctaEl.href = cfg.ctaHref;
+  root.querySelector("button.close").addEventListener("click", () => host.remove());
+})();
+</script>
+</body>
+</html>

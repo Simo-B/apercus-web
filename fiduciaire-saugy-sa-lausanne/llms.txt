@@ -1,0 +1,14 @@
+# Fiduciaire Saugy SA
+
+> Expertises comptables et conseils en fiscalité à Lausanne: la Fiduciaire Saugy SA est un partenaire de confiance! Contactez-nous du lundi au vendredi.
+
+## Informations principales
+- Activité : fiduciaire
+- Type Schema.org : AccountingService
+- Ville : Lausanne
+- Site officiel : https://www.fiduciaire-saugy.ch/
+
+## Contact
+- Adresse : Chemin des Aubépines 33, 1004 Lausanne
+- Téléphone : +41 21 643 10 60
+- Email : info@fiduciairesaugy.ch

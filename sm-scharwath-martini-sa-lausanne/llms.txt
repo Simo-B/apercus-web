@@ -1,0 +1,14 @@
+# SM Scharwath-Martini SA
+
+> Le bureau d’architecte de SM Scharwath-Martini SA rénove, transforme et construit des bâtiments labellisées « Minergie ». Apprenez-en plus sur notre bureau d’architecte.
+
+## Informations principales
+- Activité : architecte
+- Type Schema.org : ProfessionalService
+- Ville : Lausanne
+- Site officiel : https://www.sm-architectes.ch/
+
+## Contact
+- Adresse : Escaliers du Marché 13, 1003 Lausanne
+- Téléphone : 021 312 90 42
+- Email : scharwath@sm-architectes.ch

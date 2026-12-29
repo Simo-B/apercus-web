@@ -1,0 +1,14 @@
+# THETAZ Ingénieurs civils SA
+
+> Spécialisé dans les travaux de génie civil, la conception de plans, les études parasismiques, l'eau et l'environnement. Découvrez nos actualités!
+
+## Informations principales
+- Activité : ingénieur civil
+- Type Schema.org : LocalBusiness
+- Ville : Martigny
+- Site officiel : https://www.thetaz-ingenieurs.ch/
+
+## Contact
+- Adresse : Chemin du Milieu 104 B, 1920 Martigny
+- Téléphone : 027 722 22 17
+- Email : info@thetaz-ingenieurs.ch

@@ -1,0 +1,14 @@
+# Cabinet dentaire Pascal Guerne
+
+> Pascal Guerne | Rue de Lausanne 25,1950,Sion,CH
+
+## Informations principales
+- Activité : cabinet dentaire
+- Type Schema.org : Dentist
+- Ville : Sion
+- Site officiel : https://www.cabinet-dentaire-guerne.ch/
+
+## Contact
+- Adresse : Rue de Lausanne 25, 1950 Sion
+- Téléphone : +41 27 322 30 25
+- Email : cabguerne@bluewin.ch

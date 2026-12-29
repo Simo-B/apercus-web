@@ -1,0 +1,14 @@
+# Thierry Schopfer Sàrl
+
+> Basée à Rougemont, l'entreprise Thierry SCHOPFER Sàrl met son savoir-faire au service de vos projets en ferblanterie, couverture et isolation.
+
+## Informations principales
+- Activité : menuiserie
+- Type Schema.org : HomeAndConstructionBusiness
+- Ville : Rougemont
+- Site officiel : https://www.thierry-schopfer.ch/
+
+## Contact
+- Adresse : Rue du Village 7, 1659 Rougemont
+- Téléphone : 079 283 91 08
+- Email : thierry.schopfer@bluewin.ch

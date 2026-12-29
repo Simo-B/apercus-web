@@ -1,0 +1,14 @@
+# Genesa
+
+> Genesa : société de nettoyage professionnel & écologique reconnue au Luxembourg. Prestations rapides et ultra efficaces. Demandez un devis dès maintenant !
+
+## Informations principales
+- Activité : nettoyage professionnel
+- Type Schema.org : LocalBusiness
+- Ville : Bertrange
+- Site officiel : https://www.genesa.lu/
+
+## Contact
+- Adresse : 177, Rue de Luxembourg, L-8077 Bertrange
+- Téléphone : +352 26 55 681
+- Email : contact@genesa.lu

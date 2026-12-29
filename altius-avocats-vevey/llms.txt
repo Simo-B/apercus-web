@@ -1,0 +1,14 @@
+# Altius Avocats
+
+> Faites appel à Altius Avocats pour vous aider à prendre les meilleures décisions juridiques pour vous même ou votre entreprise en Suisse.
+
+## Informations principales
+- Activité : avocat
+- Type Schema.org : LegalService
+- Ville : Vevey
+- Site officiel : https://www.altius-avocats.ch/
+
+## Contact
+- Adresse : Passage du Pont-de-Danse 1, 1800 Vevey
+- Téléphone : 021 923 39 39
+- Email : ducret@altius-avocats.ch
