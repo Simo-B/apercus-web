@@ -1,0 +1,20 @@
+# Audiovision Luxembourg Sàrl
+
+> Ingénierie audiovisuelle, location, conseil et maintenance au Luxembourg et en Belgique
+
+## Informations principales
+- Activité : audiovisuel professionnel
+- Type Schema.org : LocalBusiness
+- Ville : Leudelange
+- Site officiel : https://audio-vision2.jimdofree.com/
+
+## Prestations
+- Ingénierie audiovisuelle : intégration avant, pendant et après installation
+- Location de parc vidéo, son et lumière pour événements professionnels
+- Consulting et études de solutions audiovisuelles sur mesure
+- Contrats de maintenance pour installations audiovisuelles fixes
+
+## Contact
+- Adresse : 4, rue de la Poudrerie, L-3364 Leudelange
+- Téléphone : +352 49 55 49 55
+- Email : info@audiovision.lu
